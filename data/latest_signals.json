@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-11-21T07:00:20.623701+00:00",
+  "fetched_at": "2026-11-21T18:41:31.820670+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 15,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "nexu-io/open-design — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motio",
-      "url": "https://github.com/nexu-io/open-design",
-      "score": 108733,
+      "title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 265156,
+      "topic": "Automation & Workflows",
+      "summary": "The agent that grows with you"
+    },
+    {
+      "source": "GitHub",
+      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "url": "https://github.com/stablyai/orca",
+      "score": 131805,
       "topic": "AI & LLM APIs",
-      "summary": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha"
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "source": "GitHub",
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 69235,
+      "topic": "Automation & Workflows",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "source": "GitHub",
+      "title": "dosco/deeporg — DeepORG (formerly GraphJin) — one AI agent for your whole organization: databases, APIs, f",
+      "url": "https://github.com/dosco/deeporg",
+      "score": 3238,
+      "topic": "AI & LLM APIs",
+      "summary": "DeepORG (formerly GraphJin) — one AI agent for your whole organization: databases, APIs, files, and code over MCP"
+    },
+    {
+      "source": "GitHub",
+      "title": "snapotter-hq/SnapOtter — Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, ",
+      "url": "https://github.com/snapotter-hq/SnapOtter",
+      "score": 2999,
+      "topic": "AI & LLM APIs",
+      "summary": "Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, remove backgrounds and transcribe on your own server with one Docker command. 200+ tools, local AI, REST API. "
     },
     {
       "source": "Hacker News",
       "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
       "url": "https://alpo.ge/remark.pdf",
-      "score": 2523,
+      "score": 2820,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (1742 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (1990 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "JosssphZhou/poki — Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, read",
+      "url": "https://github.com/JosssphZhou/poki",
+      "score": 1737,
+      "topic": "AI & LLM APIs",
+      "summary": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account."
     },
     {
       "source": "Hacker News",
-      "title": "Hurried Announcement: Alessandro Masullo GRH",
-      "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
-      "score": 1868,
+      "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
+      "score": 502,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (859 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (162 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 470,
+      "topic": "AI & LLM APIs",
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
-      "title": "Inkling 2 Mini",
-      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
-      "score": 893,
+      "title": "Lean verification of the Riemann Hypothesis",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "score": 469,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (164 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (376 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "pavrus117/ai-os-maps-guide — Free MAPS guide: set up your own AI operating system on Claude Code (Memory, Agent, Pulse,",
+      "url": "https://github.com/pavrus117/ai-os-maps-guide",
+      "score": 378,
+      "topic": "AI & LLM APIs",
+      "summary": "Free MAPS guide: set up your own AI operating system on Claude Code (Memory, Agent, Pulse, Screen) — one prompt per layer"
     },
     {
       "source": "Hacker News",
-      "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-      "score": 248,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (515 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "NINLIVE: The Nine Inch Nails live archive",
-      "url": "https://ninlive.com/",
-      "score": 211,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (56 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "SandyPandyMandy/ai--manus — AI Manus is a general-purpose AI Agent system that supports running various tools and oper",
-      "url": "https://github.com/SandyPandyMandy/ai--manus",
-      "score": 201,
-      "topic": "AI & LLM APIs",
-      "summary": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment."
-    },
-    {
-      "source": "GitHub",
-      "title": "stancaedy10-glitch/manus--ai — AI Manus is a general-purpose AI Agent system that supports running various tools and oper",
-      "url": "https://github.com/stancaedy10-glitch/manus--ai",
-      "score": 201,
-      "topic": "AI & LLM APIs",
-      "summary": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment. "
-    },
-    {
-      "source": "GitHub",
-      "title": "SandyPandyMandy/manus--ai — AI Manus is a general-purpose AI Agent system that supports running various tools and oper",
-      "url": "https://github.com/SandyPandyMandy/manus--ai",
-      "score": 201,
-      "topic": "AI & LLM APIs",
-      "summary": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment. "
-    },
-    {
-      "source": "GitHub",
-      "title": "python001-dev/manus--ai — AI Manus is a general-purpose AI Agent system that supports running various tools and oper",
-      "url": "https://github.com/python001-dev/manus--ai",
-      "score": 201,
-      "topic": "AI & LLM APIs",
-      "summary": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment. "
-    },
-    {
-      "source": "GitHub",
-      "title": "WLfear/ai--manus — AI Manus is a general-purpose AI Agent system that supports running various tools and oper",
-      "url": "https://github.com/WLfear/ai--manus",
-      "score": 201,
-      "topic": "AI & LLM APIs",
-      "summary": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment."
-    },
-    {
-      "source": "GitHub",
-      "title": "kazim768/manus--ai — AI Manus is a general-purpose AI Agent system that supports running various tools and oper",
-      "url": "https://github.com/kazim768/manus--ai",
-      "score": 201,
-      "topic": "AI & LLM APIs",
-      "summary": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment. "
-    },
-    {
-      "source": "GitHub",
-      "title": "kazim768/ai--manus — AI Manus is a general-purpose AI Agent system that supports running various tools and oper",
-      "url": "https://github.com/kazim768/ai--manus",
-      "score": 201,
-      "topic": "AI & LLM APIs",
-      "summary": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Why the Airbus A321XLR often gets stuck climbing for first few hours of flight",
-      "url": "https://simpleflying.com/airbus-a321xlr-often-stuck-climbing-1st-few-hours-flight/",
-      "score": 107,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (72 comments) relevant to developer builders."
+      "title": "Detonating a pile of lead azide",
+      "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
+      "score": 360,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (225 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "ClawDOS – An AI coding agent for DOS",
       "url": "http://ricapar.net/ClawDOS/",
-      "score": 14,
+      "score": 138,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (43 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "LLMs can read and write executables byte by byte from a hex dump",
+      "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/",
+      "score": 110,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (80 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "PostgreSQL Extensions in Go",
+      "url": "https://jespino.github.io/gopgext/",
+      "score": 45,
+      "topic": "Serverless Databases",
+      "summary": "Trending HN discussion (1 comments) relevant to developer builders."
     }
   ]
 }
