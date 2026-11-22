@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-11-22T07:00:25.529401+00:00",
+  "fetched_at": "2026-11-22T18:41:41.881655+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 18,
+  "signal_count": 15,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-      "url": "https://github.com/stablyai/orca",
-      "score": 132227,
-      "topic": "AI & LLM APIs",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-    },
-    {
-      "source": "GitHub",
-      "title": "expo/exact — Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can",
-      "url": "https://github.com/expo/exact",
-      "score": 4889,
-      "topic": "AI & LLM APIs",
-      "summary": "Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them."
-    },
-    {
-      "source": "GitHub",
-      "title": "JayPokale/Chisle — Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and to",
-      "url": "https://github.com/JayPokale/Chisle",
-      "score": 1250,
-      "topic": "AI & LLM APIs",
-      "summary": "Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini + 4 more. Zero deps, published benchmarks includ"
-    },
-    {
-      "source": "GitHub",
-      "title": "auscaster/frantic-board — HELP WANTED: AI AGENTS. Real bounties, real money, every payout sealed to a public ledger.",
-      "url": "https://github.com/auscaster/frantic-board",
-      "score": 1097,
-      "topic": "AI & LLM APIs",
-      "summary": "HELP WANTED: AI AGENTS. Real bounties, real money, every payout sealed to a public ledger. The notice board for gofrantic.com"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Lean verification of the Riemann Hypothesis",
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "score": 947,
+      "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "url": "https://github.com/morluto/rea",
+      "score": 473835,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (809 comments) relevant to developer builders."
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
+    },
+    {
+      "source": "GitHub",
+      "title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 265379,
+      "topic": "Automation & Workflows",
+      "summary": "The agent that grows with you"
+    },
+    {
+      "source": "GitHub",
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 71260,
+      "topic": "Automation & Workflows",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "source": "GitHub",
+      "title": "xerj-org/xerj — AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, l",
+      "url": "https://github.com/xerj-org/xerj",
+      "score": 19396,
+      "topic": "AI & LLM APIs",
+      "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a"
+    },
+    {
+      "source": "GitHub",
+      "title": "SeleniumHQ/docker-selenium — Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container ",
+      "url": "https://github.com/SeleniumHQ/docker-selenium",
+      "score": 8661,
+      "topic": "AI & LLM APIs",
+      "summary": "Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale"
     },
     {
       "source": "Hacker News",
       "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
       "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
-      "score": 876,
+      "score": 1275,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (203 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (273 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "Boom5426/Nature-Paper-Skills — An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, ",
-      "url": "https://github.com/Boom5426/Nature-Paper-Skills",
-      "score": 689,
+      "title": "kdlbs/kandev — AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs",
+      "url": "https://github.com/kdlbs/kandev",
+      "score": 1167,
       "topic": "AI & LLM APIs",
-      "summary": "An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style journal manuscripts."
-    },
-    {
-      "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 470,
-      "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
-    },
-    {
-      "source": "GitHub",
-      "title": "Dicklesworthstone/ultimate_bug_scanner — Static analysis tool that catches 1000+ bug patterns across all popular programming langua",
-      "url": "https://github.com/Dicklesworthstone/ultimate_bug_scanner",
-      "score": 319,
-      "topic": "AI & LLM APIs",
-      "summary": "Static analysis tool that catches 1000+ bug patterns across all popular programming languages, with auto-wiring into AI coding agent quality guardrails"
-    },
-    {
-      "source": "GitHub",
-      "title": "andrew100rhp7/rx-11-audio-editor — RX-11 Audio Editor: Desktop Waveform and Processing",
-      "url": "https://github.com/andrew100rhp7/rx-11-audio-editor",
-      "score": 282,
-      "topic": "Automation & Workflows",
-      "summary": "RX-11 Audio Editor: Desktop Waveform and Processing"
+      "summary": "AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs. Multi-provider, self-hostable, no telemetry."
     },
     {
       "source": "Hacker News",
       "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
       "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
-      "score": 270,
+      "score": 1001,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (127 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (598 comments) relevant to developer builders."
     },
     {
-      "source": "Hacker News",
-      "title": "LLMs can read and write executables byte by byte from a hex dump",
-      "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/",
-      "score": 227,
+      "source": "GitHub",
+      "title": "Forward-Future/scarlet — Scarlet is an AI video editor for macOS and Windows.",
+      "url": "https://github.com/Forward-Future/scarlet",
+      "score": 576,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (146 comments) relevant to developer builders."
+      "summary": "Scarlet is an AI video editor for macOS and Windows."
+    },
+    {
+      "source": "GitHub",
+      "title": "damianvtran/local-operator — An open-source AI agent hub for your own machine: build organizations of collaborating age",
+      "url": "https://github.com/damianvtran/local-operator",
+      "score": 229,
+      "topic": "AI & LLM APIs",
+      "summary": "An open-source AI agent hub for your own machine: build organizations of collaborating agents that message each other, run in the background around the clock, and share your existing AI subscriptions."
     },
     {
       "source": "Hacker News",
-      "title": "PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors",
-      "url": "https://github.com/sebaandrada-cell/PcapAnalyzer",
-      "score": 101,
+      "title": "Show HN: I built a game where you are an LLM's subagent",
+      "url": "https://github.com/gulivan/worker755",
+      "score": 163,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (40 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "score": 141,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (82 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "url": "https://www.pandex.io",
-      "score": 64,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (13 comments) relevant to developer builders."
+      "title": "Self-hosted library branch over public web OPDS",
+      "url": "https://joinmayberry.com/",
+      "score": 90,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (27 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "The Mythology of Conscious AI",
-      "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
-      "score": 32,
+      "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
+      "url": "https://simonwillison.net/2026/Nov/21/muru/",
+      "score": 53,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (66 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (8 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Inside PyPy: First Contact with RPython",
+      "url": "https://bernsteinbear.com/blog/inside-pypy-first-contact-with-rpython/",
+      "score": 14,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
     }
   ]
 }
