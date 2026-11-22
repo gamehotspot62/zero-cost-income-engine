@@ -1,72 +1,64 @@
 {
-  "fetched_at": "2026-11-21T18:41:31.820670+00:00",
+  "fetched_at": "2026-11-22T07:00:25.529401+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 18,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "NousResearch/hermes-agent — The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 265156,
-      "topic": "Automation & Workflows",
-      "summary": "The agent that grows with you"
-    },
-    {
-      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 131805,
+      "score": 132227,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 69235,
-      "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "title": "expo/exact — Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can",
+      "url": "https://github.com/expo/exact",
+      "score": 4889,
+      "topic": "AI & LLM APIs",
+      "summary": "Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them."
     },
     {
       "source": "GitHub",
-      "title": "dosco/deeporg — DeepORG (formerly GraphJin) — one AI agent for your whole organization: databases, APIs, f",
-      "url": "https://github.com/dosco/deeporg",
-      "score": 3238,
+      "title": "JayPokale/Chisle — Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and to",
+      "url": "https://github.com/JayPokale/Chisle",
+      "score": 1250,
       "topic": "AI & LLM APIs",
-      "summary": "DeepORG (formerly GraphJin) — one AI agent for your whole organization: databases, APIs, files, and code over MCP"
+      "summary": "Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini + 4 more. Zero deps, published benchmarks includ"
     },
     {
       "source": "GitHub",
-      "title": "snapotter-hq/SnapOtter — Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, ",
-      "url": "https://github.com/snapotter-hq/SnapOtter",
-      "score": 2999,
+      "title": "auscaster/frantic-board — HELP WANTED: AI AGENTS. Real bounties, real money, every payout sealed to a public ledger.",
+      "url": "https://github.com/auscaster/frantic-board",
+      "score": 1097,
       "topic": "AI & LLM APIs",
-      "summary": "Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, remove backgrounds and transcribe on your own server with one Docker command. 200+ tools, local AI, REST API. "
+      "summary": "HELP WANTED: AI AGENTS. Real bounties, real money, every payout sealed to a public ledger. The notice board for gofrantic.com"
     },
     {
       "source": "Hacker News",
-      "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
-      "url": "https://alpo.ge/remark.pdf",
-      "score": 2820,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (1990 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "JosssphZhou/poki — Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, read",
-      "url": "https://github.com/JosssphZhou/poki",
-      "score": 1737,
-      "topic": "AI & LLM APIs",
-      "summary": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account."
+      "title": "Lean verification of the Riemann Hypothesis",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "score": 947,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (809 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Brazil's tax authority open-sources its tax calculator on GitHub under MIT",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria",
-      "score": 502,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (162 comments) relevant to developer builders."
+      "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+      "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+      "score": 876,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (203 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "Boom5426/Nature-Paper-Skills — An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, ",
+      "url": "https://github.com/Boom5426/Nature-Paper-Skills",
+      "score": 689,
+      "topic": "AI & LLM APIs",
+      "summary": "An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style journal manuscripts."
     },
     {
       "source": "GitHub",
@@ -77,52 +69,60 @@
       "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
-      "source": "Hacker News",
-      "title": "Lean verification of the Riemann Hypothesis",
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "score": 469,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (376 comments) relevant to developer builders."
+      "source": "GitHub",
+      "title": "Dicklesworthstone/ultimate_bug_scanner — Static analysis tool that catches 1000+ bug patterns across all popular programming langua",
+      "url": "https://github.com/Dicklesworthstone/ultimate_bug_scanner",
+      "score": 319,
+      "topic": "AI & LLM APIs",
+      "summary": "Static analysis tool that catches 1000+ bug patterns across all popular programming languages, with auto-wiring into AI coding agent quality guardrails"
     },
     {
       "source": "GitHub",
-      "title": "pavrus117/ai-os-maps-guide — Free MAPS guide: set up your own AI operating system on Claude Code (Memory, Agent, Pulse,",
-      "url": "https://github.com/pavrus117/ai-os-maps-guide",
-      "score": 378,
-      "topic": "AI & LLM APIs",
-      "summary": "Free MAPS guide: set up your own AI operating system on Claude Code (Memory, Agent, Pulse, Screen) — one prompt per layer"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Detonating a pile of lead azide",
-      "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
-      "score": 360,
+      "title": "andrew100rhp7/rx-11-audio-editor — RX-11 Audio Editor: Desktop Waveform and Processing",
+      "url": "https://github.com/andrew100rhp7/rx-11-audio-editor",
+      "score": 282,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (225 comments) relevant to developer builders."
+      "summary": "RX-11 Audio Editor: Desktop Waveform and Processing"
     },
     {
       "source": "Hacker News",
-      "title": "ClawDOS – An AI coding agent for DOS",
-      "url": "http://ricapar.net/ClawDOS/",
-      "score": 138,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (43 comments) relevant to developer builders."
+      "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
+      "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
+      "score": 270,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (127 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "LLMs can read and write executables byte by byte from a hex dump",
       "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/",
-      "score": 110,
+      "score": 227,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (80 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (146 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "PostgreSQL Extensions in Go",
-      "url": "https://jespino.github.io/gopgext/",
-      "score": 45,
-      "topic": "Serverless Databases",
-      "summary": "Trending HN discussion (1 comments) relevant to developer builders."
+      "title": "PcapAnalyzer – self-hosted pcap analyzer with 27 problem detectors",
+      "url": "https://github.com/sebaandrada-cell/PcapAnalyzer",
+      "score": 101,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Pandex – Official European Law for AI Agents, over MCP",
+      "url": "https://www.pandex.io",
+      "score": 64,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (13 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Mythology of Conscious AI",
+      "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
+      "score": 32,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (66 comments) relevant to developer builders."
     }
   ]
 }
