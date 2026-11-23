@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-22T18:41:41.881655+00:00",
+  "fetched_at": "2026-11-23T07:27:22.238844+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 15,
   "errors": [],
@@ -8,7 +8,7 @@
       "source": "GitHub",
       "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
       "url": "https://github.com/morluto/rea",
-      "score": 473835,
+      "score": 474554,
       "topic": "Automation & Workflows",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
     },
@@ -16,113 +16,113 @@
       "source": "GitHub",
       "title": "NousResearch/hermes-agent — The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 265379,
+      "score": 265510,
       "topic": "Automation & Workflows",
       "summary": "The agent that grows with you"
     },
     {
       "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 71260,
-      "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "url": "https://github.com/stablyai/orca",
+      "score": 133488,
+      "topic": "AI & LLM APIs",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "xerj-org/xerj — AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, l",
-      "url": "https://github.com/xerj-org/xerj",
-      "score": 19396,
+      "title": "PostHog/posthog — :hedgehog: PostHog is the leading platform for building self-driving products. Our develop",
+      "url": "https://github.com/PostHog/posthog",
+      "score": 41036,
       "topic": "AI & LLM APIs",
-      "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a"
+      "summary": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – c"
     },
     {
       "source": "GitHub",
-      "title": "SeleniumHQ/docker-selenium — Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container ",
-      "url": "https://github.com/SeleniumHQ/docker-selenium",
-      "score": 8661,
-      "topic": "AI & LLM APIs",
-      "summary": "Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using Container Platform, making it easier to perform browser automation at scale"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
-      "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
-      "score": 1275,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (273 comments) relevant to developer builders."
+      "title": "nexu-io/openmotion — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable m",
+      "url": "https://github.com/nexu-io/openmotion",
+      "score": 15498,
+      "topic": "Automation & Workflows",
+      "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A fu"
     },
     {
       "source": "GitHub",
-      "title": "kdlbs/kandev — AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs",
-      "url": "https://github.com/kdlbs/kandev",
-      "score": 1167,
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 470,
       "topic": "AI & LLM APIs",
-      "summary": "AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs. Multi-provider, self-hostable, no telemetry."
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
-      "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
-      "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
-      "score": 1001,
+      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+      "score": 425,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (174 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
+      "url": "https://spelunkr.tv",
+      "score": 408,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (598 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (58 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "Forward-Future/scarlet — Scarlet is an AI video editor for macOS and Windows.",
-      "url": "https://github.com/Forward-Future/scarlet",
-      "score": 576,
+      "title": "MBombeck/HealthLog — Self-hosted health tracking PWA for weight, blood pressure, glucose, sleep, mood, medicati",
+      "url": "https://github.com/MBombeck/HealthLog",
+      "score": 324,
       "topic": "AI & LLM APIs",
-      "summary": "Scarlet is an AI video editor for macOS and Windows."
+      "summary": "Self-hosted health tracking PWA for weight, blood pressure, glucose, sleep, mood, medications and cycle, with sync from Apple Health, Withings, WHOOP, Oura, Polar, Garmin, Strava, Google Health and Ni"
     },
     {
       "source": "GitHub",
-      "title": "damianvtran/local-operator — An open-source AI agent hub for your own machine: build organizations of collaborating age",
-      "url": "https://github.com/damianvtran/local-operator",
-      "score": 229,
+      "title": "Dicklesworthstone/ultimate_bug_scanner — Static analysis tool that catches 1000+ bug patterns across all popular programming langua",
+      "url": "https://github.com/Dicklesworthstone/ultimate_bug_scanner",
+      "score": 319,
       "topic": "AI & LLM APIs",
-      "summary": "An open-source AI agent hub for your own machine: build organizations of collaborating agents that message each other, run in the background around the clock, and share your existing AI subscriptions."
+      "summary": "Static analysis tool that catches 1000+ bug patterns across all popular programming languages, with auto-wiring into AI coding agent quality guardrails"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: I built a game where you are an LLM's subagent",
-      "url": "https://github.com/gulivan/worker755",
-      "score": 163,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (40 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence/",
-      "score": 141,
+      "title": "Masullo on the Riemann Hypothesis",
+      "url": "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/",
+      "score": 184,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (82 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (97 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Self-hosted library branch over public web OPDS",
-      "url": "https://joinmayberry.com/",
-      "score": 90,
+      "title": "XNU Linux: Full OS X GUI Userspace on Linux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "score": 171,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (27 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (74 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
-      "url": "https://simonwillison.net/2026/Nov/21/muru/",
-      "score": 53,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (8 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Inside PyPy: First Contact with RPython",
-      "url": "https://bernsteinbear.com/blog/inside-pypy-first-contact-with-rpython/",
-      "score": 14,
+      "title": "The struggle for freedom: How BSD escaped AT&T licensing",
+      "url": "https://fosscomics.com/posts/16.%20BSD%20Unix%20Part%206%20-%20The%20Struggle%20for%20Freedom/",
+      "score": 100,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (35 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "What we learned operating auth for 1k APIs",
+      "url": "https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/",
+      "score": 37,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (5 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "De-fanging dangerous triggers in GitHub Actions across an organization",
+      "url": "https://alpha-omega.dev/blog/de-fanging-dangerous-triggers-in-github-actions-across-an-organization/",
+      "score": 3,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (0 comments) relevant to developer builders."
     }
   ]
 }
