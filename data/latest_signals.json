@@ -1,62 +1,54 @@
 {
-  "fetched_at": "2026-11-23T18:56:42.659178+00:00",
+  "fetched_at": "2026-11-24T07:08:04.687468+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 15,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
       "url": "https://github.com/morluto/rea",
-      "score": 475354,
+      "score": 476028,
       "topic": "Automation & Workflows",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
     },
     {
       "source": "GitHub",
+      "title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 265726,
+      "topic": "Automation & Workflows",
+      "summary": "The agent that grows with you"
+    },
+    {
+      "source": "GitHub",
+      "title": "n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 211902,
+      "topic": "AI & LLM APIs",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 134277,
+      "score": 134881,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "cheaper-inference/OmniRoute — Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ mo",
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "score": 89831,
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 89125,
       "topic": "AI & LLM APIs",
-      "summary": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline"
-    },
-    {
-      "source": "GitHub",
-      "title": "career-ops-hq/career-ops — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 agains",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "score": 84401,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat"
-    },
-    {
-      "source": "GitHub",
-      "title": "ruvnet/ruflo — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomou",
-      "url": "https://github.com/ruvnet/ruflo",
-      "score": 82318,
-      "topic": "AI & LLM APIs",
-      "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federa"
-    },
-    {
-      "source": "GitHub",
-      "title": "juspay/hyperswitch — Open source, composable payments platform | PCI compliant | SaaS and Self-host options | E",
-      "url": "https://github.com/juspay/hyperswitch",
-      "score": 45878,
-      "topic": "Payments & MoR",
-      "summary": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorizati"
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "source": "GitHub",
       "title": "nexu-io/openmotion — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable m",
       "url": "https://github.com/nexu-io/openmotion",
-      "score": 15674,
+      "score": 15823,
       "topic": "Automation & Workflows",
       "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A fu"
     },
@@ -64,65 +56,73 @@
       "source": "Hacker News",
       "title": "Nvidia Reinstates Jensen Huang as CEO",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-      "score": 1146,
+      "score": 2445,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (2230 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (3386 comments) relevant to developer builders."
     },
     {
-      "source": "Hacker News",
-      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
-      "url": "https://z.ai/blog/glm-5.4",
-      "score": 858,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (304 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-      "url": "https://spelunkr.tv",
-      "score": 835,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (150 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "score": 700,
+      "source": "GitHub",
+      "title": "wuyoscar/AISafetyHot — AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, promp",
+      "url": "https://github.com/wuyoscar/AISafetyHot",
+      "score": 2085,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (280 comments) relevant to developer builders."
+      "summary": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP."
     },
     {
       "source": "Hacker News",
       "title": "Ladybird is now in alpha",
       "url": "https://ladybird.org/posts/alpha/",
-      "score": 683,
+      "score": 1715,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (188 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (399 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
+      "url": "https://spelunkr.tv",
+      "score": 982,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (170 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "andrew100rhp7/rx-11-audio-editor — RX-11 Audio Editor: Desktop Waveform and Processing",
-      "url": "https://github.com/andrew100rhp7/rx-11-audio-editor",
-      "score": 335,
+      "title": "Cranot/roam-code — Local codebase intelligence CLI + MCP server for AI coding agents: SQLite code graph, 28 l",
+      "url": "https://github.com/Cranot/roam-code",
+      "score": 516,
+      "topic": "AI & LLM APIs",
+      "summary": "Local codebase intelligence CLI + MCP server for AI coding agents: SQLite code graph, 28 languages, 288 commands, 259 MCP tools, change-safety gates, audit evidence, zero API keys."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Freeing the iPod Nano 5G",
+      "url": "https://viktorkrapivin.com/blog/nano5g-priv-prvd",
+      "score": 90,
       "topic": "Automation & Workflows",
-      "summary": "RX-11 Audio Editor: Desktop Waveform and Processing"
+      "summary": "Trending HN discussion (9 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Kagi Mail (public beta)",
-      "url": "https://blog.kagi.com/kagi-mail-public-beta",
-      "score": 118,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (82 comments) relevant to developer builders."
+      "title": "India's opposition storms Meta's offices to get its Instagram accounts back",
+      "url": "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html",
+      "score": 54,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (3 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "How should an LLM see a computer?",
-      "url": "https://www.greptile.com/blog/trex-computer-use",
-      "score": 9,
+      "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
+      "url": "https://arxiv.org/abs/2602.20031",
+      "score": 53,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (6 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (4 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Declare is a UI language for you and your AI",
+      "url": "https://davidtemkin.github.io/declarelang/",
+      "score": 39,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (25 comments) relevant to developer builders."
     }
   ]
 }
