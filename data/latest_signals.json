@@ -1,30 +1,14 @@
 {
-  "fetched_at": "2026-11-24T07:08:04.687468+00:00",
+  "fetched_at": "2026-11-24T18:55:27.414989+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 17,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "url": "https://github.com/morluto/rea",
-      "score": 476028,
-      "topic": "Automation & Workflows",
-      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
-    },
-    {
-      "source": "GitHub",
-      "title": "NousResearch/hermes-agent — The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 265726,
-      "topic": "Automation & Workflows",
-      "summary": "The agent that grows with you"
-    },
-    {
-      "source": "GitHub",
       "title": "n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
       "url": "https://github.com/n8n-io/n8n",
-      "score": 211902,
+      "score": 212000,
       "topic": "AI & LLM APIs",
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
     },
@@ -32,97 +16,113 @@
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 134881,
+      "score": 135831,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 89125,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 77081,
+      "topic": "Automation & Workflows",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "nexu-io/openmotion — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable m",
-      "url": "https://github.com/nexu-io/openmotion",
-      "score": 15823,
-      "topic": "Automation & Workflows",
-      "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A fu"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Nvidia Reinstates Jensen Huang as CEO",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-      "score": 2445,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (3386 comments) relevant to developer builders."
+      "title": "pydantic/pydantic-ai — How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, eve",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "score": 21366,
+      "topic": "AI & LLM APIs",
+      "summary": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end."
     },
     {
       "source": "GitHub",
-      "title": "wuyoscar/AISafetyHot — AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, promp",
-      "url": "https://github.com/wuyoscar/AISafetyHot",
-      "score": 2085,
+      "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
+      "url": "https://github.com/nightly-labs/openbot",
+      "score": 10426,
       "topic": "AI & LLM APIs",
-      "summary": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP."
+      "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
     },
     {
       "source": "Hacker News",
-      "title": "Ladybird is now in alpha",
-      "url": "https://ladybird.org/posts/alpha/",
-      "score": 1715,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (399 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-      "url": "https://spelunkr.tv",
-      "score": 982,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (170 comments) relevant to developer builders."
+      "title": "LLM agents work for their parent companies, not for you",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "score": 713,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (305 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "Cranot/roam-code — Local codebase intelligence CLI + MCP server for AI coding agents: SQLite code graph, 28 l",
-      "url": "https://github.com/Cranot/roam-code",
-      "score": 516,
+      "title": "uezo/aiavatarkit — 🥰 Building AI-based conversational avatars lightning fast ⚡️💬",
+      "url": "https://github.com/uezo/aiavatarkit",
+      "score": 705,
       "topic": "AI & LLM APIs",
-      "summary": "Local codebase intelligence CLI + MCP server for AI coding agents: SQLite code graph, 28 languages, 288 commands, 259 MCP tools, change-safety gates, audit evidence, zero API keys."
+      "summary": "🥰 Building AI-based conversational avatars lightning fast ⚡️💬"
+    },
+    {
+      "source": "GitHub",
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 473,
+      "topic": "AI & LLM APIs",
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+    },
+    {
+      "source": "GitHub",
+      "title": "mitaku/andon — A one-person software factory: AI coding agents take tasks from a ledger through review to",
+      "url": "https://github.com/mitaku/andon",
+      "score": 213,
+      "topic": "AI & LLM APIs",
+      "summary": "A one-person software factory: AI coding agents take tasks from a ledger through review to merge, and call the human only for decisions only they can make."
     },
     {
       "source": "Hacker News",
-      "title": "Freeing the iPod Nano 5G",
-      "url": "https://viktorkrapivin.com/blog/nano5g-priv-prvd",
-      "score": 90,
+      "title": "Cyberattack campaign compromising Check Point servers across 22 organizations",
+      "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
+      "score": 166,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (55 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Mechanical Pencil: Spray Bottle",
+      "url": "https://mechanical-pencil.com/products/spray-bottle",
+      "score": 152,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (9 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (33 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "India's opposition storms Meta's offices to get its Instagram accounts back",
-      "url": "https://korben.info/en/india-opposition-storms-meta-offices-instagram-accounts.html",
-      "score": 54,
+      "title": "Jetty Pro",
+      "url": "http://hypercritical.co/2026/11/23/jetty-pro",
+      "score": 145,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (3 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (51 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
-      "url": "https://arxiv.org/abs/2602.20031",
-      "score": 53,
+      "title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
+      "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
+      "score": 135,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (4 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (67 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Declare is a UI language for you and your AI",
-      "url": "https://davidtemkin.github.io/declarelang/",
-      "score": 39,
+      "title": "A training engine for your local model, using your idle compute",
+      "url": "https://github.com/sous-labs/songe",
+      "score": 89,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (25 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (17 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Mason – a lightweight Postgres read-replica, built on columnar storage",
+      "url": "https://masondata.ai/",
+      "score": 27,
+      "topic": "Serverless Databases",
+      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
     }
   ]
 }
