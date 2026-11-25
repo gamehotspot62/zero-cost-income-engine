@@ -1,64 +1,64 @@
 {
-  "fetched_at": "2026-11-24T18:55:27.414989+00:00",
+  "fetched_at": "2026-11-25T07:12:32.837863+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 17,
+  "signal_count": 18,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
-      "url": "https://github.com/n8n-io/n8n",
-      "score": 212000,
-      "topic": "AI & LLM APIs",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
-    },
-    {
-      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 135831,
+      "score": 136688,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 77081,
+      "title": "home-assistant/core — :house_with_garden: Open source home automation that puts local control and privacy first.",
+      "url": "https://github.com/home-assistant/core",
+      "score": 92509,
       "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "summary": ":house_with_garden: Open source home automation that puts local control and privacy first."
     },
     {
       "source": "GitHub",
-      "title": "pydantic/pydantic-ai — How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, eve",
-      "url": "https://github.com/pydantic/pydantic-ai",
-      "score": 21366,
+      "title": "CherryHQ/cherry-studio — Your AI workspace for models, agents, and productivity.",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "score": 53852,
       "topic": "AI & LLM APIs",
-      "summary": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end."
+      "summary": "Your AI workspace for models, agents, and productivity."
     },
     {
       "source": "GitHub",
-      "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
-      "url": "https://github.com/nightly-labs/openbot",
-      "score": 10426,
+      "title": "manaflow-ai/cmux — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI codin",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "score": 28958,
       "topic": "AI & LLM APIs",
-      "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
+      "summary": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
+    },
+    {
+      "source": "GitHub",
+      "title": "simplexai-labs/linger — Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big T",
+      "url": "https://github.com/simplexai-labs/linger",
+      "score": 4492,
+      "topic": "AI & LLM APIs",
+      "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design"
+    },
+    {
+      "source": "GitHub",
+      "title": "DialmasterOrg/Youtarr — Self-hosted web app that automates downloading, organizing, and scheduling YouTube channel",
+      "url": "https://github.com/DialmasterOrg/Youtarr",
+      "score": 1850,
+      "topic": "Automation & Workflows",
+      "summary": "Self-hosted web app that automates downloading, organizing, and scheduling YouTube channel content with support for Plex, Kodi, Emby and Jellyfin"
     },
     {
       "source": "Hacker News",
-      "title": "LLM agents work for their parent companies, not for you",
-      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-      "score": 713,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (305 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "uezo/aiavatarkit — 🥰 Building AI-based conversational avatars lightning fast ⚡️💬",
-      "url": "https://github.com/uezo/aiavatarkit",
-      "score": 705,
-      "topic": "AI & LLM APIs",
-      "summary": "🥰 Building AI-based conversational avatars lightning fast ⚡️💬"
+      "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "score": 479,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (235 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
@@ -69,60 +69,60 @@
       "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
-      "source": "GitHub",
-      "title": "mitaku/andon — A one-person software factory: AI coding agents take tasks from a ledger through review to",
-      "url": "https://github.com/mitaku/andon",
-      "score": 213,
+      "source": "Hacker News",
+      "title": "Ternary Bonsai 2.5 27B",
+      "url": "https://prismml.com/news/bonsai-2-5-27b",
+      "score": 421,
       "topic": "AI & LLM APIs",
-      "summary": "A one-person software factory: AI coding agents take tasks from a ledger through review to merge, and call the human only for decisions only they can make."
+      "summary": "Trending HN discussion (135 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Cyberattack campaign compromising Check Point servers across 22 organizations",
+      "title": "Active intrusion campaign against Check Point security management servers",
       "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
-      "score": 166,
+      "score": 280,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (55 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (141 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "codeofaxel/Kiln — From idea to object, and every version in between. Kiln is the open-source MCP server for ",
+      "url": "https://github.com/codeofaxel/Kiln",
+      "score": 259,
+      "topic": "AI & LLM APIs",
+      "summary": "From idea to object, and every version in between. Kiln is the open-source MCP server for 3D printing: AI agents (ChatGPT, Claude, Gemini, GitHub Copilot, Codex, Cursor, Grok, Hermes Agent, or any MCP"
     },
     {
       "source": "Hacker News",
-      "title": "Mechanical Pencil: Spray Bottle",
-      "url": "https://mechanical-pencil.com/products/spray-bottle",
-      "score": 152,
+      "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
+      "url": "https://buttons.joshwcomeau.com/",
+      "score": 208,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (33 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (21 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Jetty Pro",
-      "url": "http://hypercritical.co/2026/11/23/jetty-pro",
-      "score": 145,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (51 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
-      "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
-      "score": 135,
+      "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+      "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
+      "score": 134,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (67 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (85 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "A training engine for your local model, using your idle compute",
-      "url": "https://github.com/sous-labs/songe",
-      "score": 89,
+      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+      "score": 70,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (17 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (20 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Mason – a lightweight Postgres read-replica, built on columnar storage",
-      "url": "https://masondata.ai/",
-      "score": 27,
-      "topic": "Serverless Databases",
-      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
+      "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+      "url": "https://gpu-demo-gallery.pages.dev/",
+      "score": 51,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (9 comments) relevant to developer builders."
     }
   ]
 }
