@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-11-25T07:12:32.837863+00:00",
+  "fetched_at": "2026-11-25T18:49:25.013587+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 18,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
+      "title": "firecrawl/firecrawl — Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data ",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "score": 209828,
+      "topic": "Cloud Hosting & Edge",
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 136688,
+      "score": 137717,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "home-assistant/core — :house_with_garden: Open source home automation that puts local control and privacy first.",
-      "url": "https://github.com/home-assistant/core",
-      "score": 92509,
-      "topic": "Automation & Workflows",
-      "summary": ":house_with_garden: Open source home automation that puts local control and privacy first."
-    },
-    {
-      "source": "GitHub",
-      "title": "CherryHQ/cherry-studio — Your AI workspace for models, agents, and productivity.",
-      "url": "https://github.com/CherryHQ/cherry-studio",
-      "score": 53852,
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 90044,
       "topic": "AI & LLM APIs",
-      "summary": "Your AI workspace for models, agents, and productivity."
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "source": "GitHub",
-      "title": "manaflow-ai/cmux — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI codin",
-      "url": "https://github.com/manaflow-ai/cmux",
-      "score": 28958,
+      "title": "polarsource/polar — Polar — A billing platform for the intelligence era",
+      "url": "https://github.com/polarsource/polar",
+      "score": 10521,
+      "topic": "Payments & MoR",
+      "summary": "Polar — A billing platform for the intelligence era"
+    },
+    {
+      "source": "GitHub",
+      "title": "ersinkoc/phonebox — Turn an old Android phone into a customizable desk panel and touch control deck for Window",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "score": 6426,
       "topic": "AI & LLM APIs",
-      "summary": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
-    },
-    {
-      "source": "GitHub",
-      "title": "simplexai-labs/linger — Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big T",
-      "url": "https://github.com/simplexai-labs/linger",
-      "score": 4492,
-      "topic": "AI & LLM APIs",
-      "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design"
-    },
-    {
-      "source": "GitHub",
-      "title": "DialmasterOrg/Youtarr — Self-hosted web app that automates downloading, organizing, and scheduling YouTube channel",
-      "url": "https://github.com/DialmasterOrg/Youtarr",
-      "score": 1850,
-      "topic": "Automation & Workflows",
-      "summary": "Self-hosted web app that automates downloading, organizing, and scheduling YouTube channel content with support for Plex, Kodi, Emby and Jellyfin"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-      "score": 479,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (235 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 473,
-      "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+      "summary": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang"
     },
     {
       "source": "Hacker News",
       "title": "Ternary Bonsai 2.5 27B",
       "url": "https://prismml.com/news/bonsai-2-5-27b",
-      "score": 421,
+      "score": 517,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (135 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Active intrusion campaign against Check Point security management servers",
-      "url": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign",
-      "score": 280,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (141 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (170 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "codeofaxel/Kiln — From idea to object, and every version in between. Kiln is the open-source MCP server for ",
-      "url": "https://github.com/codeofaxel/Kiln",
-      "score": 259,
+      "title": "h0tak88r/AutoAR — AutoAR is an automated security reconnaissance tool, ASM and Discord bot for bug bounty hu",
+      "url": "https://github.com/h0tak88r/AutoAR",
+      "score": 390,
       "topic": "AI & LLM APIs",
-      "summary": "From idea to object, and every version in between. Kiln is the open-source MCP server for 3D printing: AI agents (ChatGPT, Claude, Gemini, GitHub Copilot, Codex, Cursor, Grok, Hermes Agent, or any MCP"
+      "summary": "AutoAR is an automated security reconnaissance tool, ASM and Discord bot for bug bounty hunters and penetration testers. It automates gathering subdomains, scanning ports, detecting technologies, mapp"
     },
     {
       "source": "Hacker News",
-      "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-      "url": "https://buttons.joshwcomeau.com/",
-      "score": 208,
+      "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
+      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
+      "score": 328,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (21 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (254 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-      "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
-      "score": 134,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (85 comments) relevant to developer builders."
+      "title": "A few questions for the guy who went snorkeling in a Home Depot retention pond",
+      "url": "https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts",
+      "score": 315,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (81 comments) relevant to developer builders."
     },
     {
-      "source": "Hacker News",
-      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-      "score": 70,
+      "source": "GitHub",
+      "title": "Belkins/ai-dive-deep — Vlad's Playbook — a 58-chapter operator field manual where every artifact is live, clickab",
+      "url": "https://github.com/Belkins/ai-dive-deep",
+      "score": 306,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (20 comments) relevant to developer builders."
+      "summary": "Vlad's Playbook — a 58-chapter operator field manual where every artifact is live, clickable, and forwardable. 32 interactive widgets, a self-updating AI radar, hand-verified model leaderboards, embed"
     },
     {
       "source": "Hacker News",
       "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
       "url": "https://gpu-demo-gallery.pages.dev/",
-      "score": 51,
+      "score": 291,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (9 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (65 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "1Password Security Incident",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "score": 278,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (124 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "open-goat/pequalnp-proofs — Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull",
+      "url": "https://github.com/open-goat/pequalnp-proofs",
+      "score": 203,
+      "topic": "AI & LLM APIs",
+      "summary": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Investigating degraded experiences across GitHub products",
+      "url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
+      "score": 156,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (77 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Porting Rockbox to an Undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
+      "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
+      "score": 104,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (55 comments) relevant to developer builders."
     }
   ]
 }
