@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-11-25T18:49:25.013587+00:00",
+  "fetched_at": "2026-11-26T07:10:47.646491+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 15,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "firecrawl/firecrawl — Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data ",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "score": 209828,
-      "topic": "Cloud Hosting & Edge",
-      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+      "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "url": "https://github.com/morluto/rea",
+      "score": 478809,
+      "topic": "Automation & Workflows",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
     },
     {
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 137717,
+      "score": 138844,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 90044,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-    },
-    {
-      "source": "GitHub",
-      "title": "polarsource/polar — Polar — A billing platform for the intelligence era",
-      "url": "https://github.com/polarsource/polar",
-      "score": 10521,
-      "topic": "Payments & MoR",
-      "summary": "Polar — A billing platform for the intelligence era"
-    },
-    {
-      "source": "GitHub",
-      "title": "ersinkoc/phonebox — Turn an old Android phone into a customizable desk panel and touch control deck for Window",
-      "url": "https://github.com/ersinkoc/phonebox",
-      "score": 6426,
-      "topic": "AI & LLM APIs",
-      "summary": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ternary Bonsai 2.5 27B",
-      "url": "https://prismml.com/news/bonsai-2-5-27b",
-      "score": 517,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (170 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "h0tak88r/AutoAR — AutoAR is an automated security reconnaissance tool, ASM and Discord bot for bug bounty hu",
-      "url": "https://github.com/h0tak88r/AutoAR",
-      "score": 390,
-      "topic": "AI & LLM APIs",
-      "summary": "AutoAR is an automated security reconnaissance tool, ASM and Discord bot for bug bounty hunters and penetration testers. It automates gathering subdomains, scanning ports, detecting technologies, mapp"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Google releases Cogentic papers on integer factorization, discrete logs and more",
-      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-      "score": 328,
+      "title": "tangency-labs/solidcraft — SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web,",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "score": 18325,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (254 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "A few questions for the guy who went snorkeling in a Home Depot retention pond",
-      "url": "https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts",
-      "score": 315,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (81 comments) relevant to developer builders."
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP."
     },
     {
       "source": "GitHub",
-      "title": "Belkins/ai-dive-deep — Vlad's Playbook — a 58-chapter operator field manual where every artifact is live, clickab",
-      "url": "https://github.com/Belkins/ai-dive-deep",
-      "score": 306,
-      "topic": "AI & LLM APIs",
-      "summary": "Vlad's Playbook — a 58-chapter operator field manual where every artifact is live, clickable, and forwardable. 32 interactive widgets, a self-updating AI radar, hand-verified model leaderboards, embed"
+      "title": "nexu-io/openmotion — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable m",
+      "url": "https://github.com/nexu-io/openmotion",
+      "score": 16474,
+      "topic": "Automation & Workflows",
+      "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A fu"
     },
     {
-      "source": "Hacker News",
-      "title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
-      "url": "https://gpu-demo-gallery.pages.dev/",
-      "score": 291,
+      "source": "GitHub",
+      "title": "wuyoscar/AISafetyHot — AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, promp",
+      "url": "https://github.com/wuyoscar/AISafetyHot",
+      "score": 2081,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (65 comments) relevant to developer builders."
+      "summary": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP."
     },
     {
       "source": "Hacker News",
       "title": "1Password Security Incident",
       "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "score": 278,
+      "score": 1338,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (124 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (563 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
+      "url": "https://scottaaronson.blog/?p=10379",
+      "score": 1314,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (1149 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "open-goat/pequalnp-proofs — Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull",
-      "url": "https://github.com/open-goat/pequalnp-proofs",
-      "score": 203,
+      "title": "greenfield-inc/Pane — Terminal-first, open-source AI agent manager for any CLI agent (agent agnostic), any OS (m",
+      "url": "https://github.com/greenfield-inc/Pane",
+      "score": 681,
       "topic": "AI & LLM APIs",
-      "summary": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests."
+      "summary": "Terminal-first, open-source AI agent manager for any CLI agent (agent agnostic), any OS (mac, windows, linux). The Open-Source Agentic Development Environment for running multiple coding agents in par"
+    },
+    {
+      "source": "GitHub",
+      "title": "hamedgitty/bloks — A local-first desktop app for running a team of AI agents on Claude Code, Codex, Cursor, C",
+      "url": "https://github.com/hamedgitty/bloks",
+      "score": 337,
+      "topic": "AI & LLM APIs",
+      "summary": "A local-first desktop app for running a team of AI agents on Claude Code, Codex, Cursor, Cline and more, on your own computer."
     },
     {
       "source": "Hacker News",
-      "title": "Investigating degraded experiences across GitHub products",
-      "url": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
-      "score": 156,
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "score": 318,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (272 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "billy-enrizky/openbrowser-ai — OpenBrowser is a framework for intelligent browser automation. It combines direct CDP comm",
+      "url": "https://github.com/billy-enrizky/openbrowser-ai",
+      "score": 279,
+      "topic": "AI & LLM APIs",
+      "summary": "OpenBrowser is a framework for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, "
+    },
+    {
+      "source": "Hacker News",
+      "title": "Tell HN: Lots of Ask HNs again",
+      "url": "https://news.ycombinator.com/item?id=50649864",
+      "score": 226,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (83 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+      "score": 150,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (78 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Minipg: PostgreSQL as a Single Executable",
+      "url": "https://progrium.github.io/minipg/",
+      "score": 68,
+      "topic": "Serverless Databases",
+      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years",
+      "url": "https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/",
+      "score": 37,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (77 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Porting Rockbox to an Undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
-      "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
-      "score": 104,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (55 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
     }
   ]
 }
