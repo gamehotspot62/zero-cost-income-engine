@@ -1,128 +1,120 @@
 {
-  "fetched_at": "2026-11-26T07:10:47.646491+00:00",
+  "fetched_at": "2026-11-26T18:54:34.606096+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 15,
+  "signal_count": 14,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "url": "https://github.com/morluto/rea",
-      "score": 478809,
-      "topic": "Automation & Workflows",
-      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
-    },
-    {
-      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 138844,
+      "score": 140120,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "tangency-labs/solidcraft — SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web,",
-      "url": "https://github.com/tangency-labs/solidcraft",
-      "score": 18325,
-      "topic": "Automation & Workflows",
-      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP."
-    },
-    {
-      "source": "GitHub",
-      "title": "nexu-io/openmotion — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable m",
-      "url": "https://github.com/nexu-io/openmotion",
-      "score": 16474,
-      "topic": "Automation & Workflows",
-      "summary": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A fu"
-    },
-    {
-      "source": "GitHub",
-      "title": "wuyoscar/AISafetyHot — AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, promp",
-      "url": "https://github.com/wuyoscar/AISafetyHot",
-      "score": 2081,
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 90717,
       "topic": "AI & LLM APIs",
-      "summary": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP."
-    },
-    {
-      "source": "Hacker News",
-      "title": "1Password Security Incident",
-      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "score": 1338,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (563 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening",
-      "url": "https://scottaaronson.blog/?p=10379",
-      "score": 1314,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (1149 comments) relevant to developer builders."
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "source": "GitHub",
-      "title": "greenfield-inc/Pane — Terminal-first, open-source AI agent manager for any CLI agent (agent agnostic), any OS (m",
-      "url": "https://github.com/greenfield-inc/Pane",
-      "score": 681,
+      "title": "cheaper-inference/OmniRoute — Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ mo",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "score": 90524,
       "topic": "AI & LLM APIs",
-      "summary": "Terminal-first, open-source AI agent manager for any CLI agent (agent agnostic), any OS (mac, windows, linux). The Open-Source Agentic Development Environment for running multiple coding agents in par"
+      "summary": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline"
     },
     {
       "source": "GitHub",
-      "title": "hamedgitty/bloks — A local-first desktop app for running a team of AI agents on Claude Code, Codex, Cursor, C",
-      "url": "https://github.com/hamedgitty/bloks",
-      "score": 337,
+      "title": "BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (o",
+      "url": "https://github.com/BerriAI/litellm",
+      "score": 63961,
       "topic": "AI & LLM APIs",
-      "summary": "A local-first desktop app for running a team of AI agents on Claude Code, Codex, Cursor, Cline and more, on your own computer."
+      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropi"
+    },
+    {
+      "source": "GitHub",
+      "title": "PostHog/posthog — :hedgehog: PostHog is the leading platform for building self-driving products. Our develop",
+      "url": "https://github.com/PostHog/posthog",
+      "score": 41160,
+      "topic": "AI & LLM APIs",
+      "summary": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – c"
+    },
+    {
+      "source": "GitHub",
+      "title": "mastra-ai/mastra — Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+      "url": "https://github.com/mastra-ai/mastra",
+      "score": 29836,
+      "topic": "AI & LLM APIs",
+      "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents."
+    },
+    {
+      "source": "GitHub",
+      "title": "CursorTouch/Windows-MCP — MCP Server for Computer Use in Windows",
+      "url": "https://github.com/CursorTouch/Windows-MCP",
+      "score": 12176,
+      "topic": "Automation & Workflows",
+      "summary": "MCP Server for Computer Use in Windows"
+    },
+    {
+      "source": "GitHub",
+      "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
+      "url": "https://github.com/nightly-labs/openbot",
+      "score": 11180,
+      "topic": "AI & LLM APIs",
+      "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
     },
     {
       "source": "Hacker News",
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "score": 318,
+      "score": 587,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (272 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "billy-enrizky/openbrowser-ai — OpenBrowser is a framework for intelligent browser automation. It combines direct CDP comm",
-      "url": "https://github.com/billy-enrizky/openbrowser-ai",
-      "score": 279,
-      "topic": "AI & LLM APIs",
-      "summary": "OpenBrowser is a framework for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, "
+      "summary": "Trending HN discussion (477 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "Tell HN: Lots of Ask HNs again",
       "url": "https://news.ycombinator.com/item?id=50649864",
-      "score": 226,
+      "score": 372,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (83 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-      "score": 150,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (78 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (148 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "Minipg: PostgreSQL as a Single Executable",
       "url": "https://progrium.github.io/minipg/",
-      "score": 68,
+      "score": 263,
       "topic": "Serverless Databases",
-      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (42 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Lions' Commentary on Unix: Why It Was Secretly Copied for 20 Years",
-      "url": "https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/",
-      "score": 37,
+      "title": "Tracking Diseases Cured by AI",
+      "url": "https://diseasescuredbyai.com/",
+      "score": 210,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (105 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "AMD Specific Patches for Llama.cpp",
+      "url": "https://devnull.land/amd-specific-llama-cpp",
+      "score": 86,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (25 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "CTO of 'RansomwareHelp' Indicted for Wire Fraud",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "score": 38,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
     }
   ]
 }
