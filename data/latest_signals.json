@@ -1,120 +1,128 @@
 {
-  "fetched_at": "2026-11-26T18:54:34.606096+00:00",
+  "fetched_at": "2026-11-27T07:11:37.980180+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 14,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
+      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "url": "https://github.com/openclaw/openclaw",
+      "score": 395326,
+      "topic": "AI & LLM APIs",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 140120,
+      "score": 141122,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 90717,
+      "title": "pbakaus/impeccable — The design vocabulary for your coding agent. Steer with polish and bolder, review with cri",
+      "url": "https://github.com/pbakaus/impeccable",
+      "score": 117671,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+      "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     },
     {
       "source": "GitHub",
-      "title": "cheaper-inference/OmniRoute — Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ mo",
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "score": 90524,
-      "topic": "AI & LLM APIs",
-      "summary": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline"
-    },
-    {
-      "source": "GitHub",
-      "title": "BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (o",
-      "url": "https://github.com/BerriAI/litellm",
-      "score": 63961,
-      "topic": "AI & LLM APIs",
-      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropi"
-    },
-    {
-      "source": "GitHub",
-      "title": "PostHog/posthog — :hedgehog: PostHog is the leading platform for building self-driving products. Our develop",
-      "url": "https://github.com/PostHog/posthog",
-      "score": 41160,
-      "topic": "AI & LLM APIs",
-      "summary": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – c"
-    },
-    {
-      "source": "GitHub",
-      "title": "mastra-ai/mastra — Mastra is the modern TypeScript framework for AI-powered applications and agents.",
-      "url": "https://github.com/mastra-ai/mastra",
-      "score": 29836,
-      "topic": "AI & LLM APIs",
-      "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents."
-    },
-    {
-      "source": "GitHub",
-      "title": "CursorTouch/Windows-MCP — MCP Server for Computer Use in Windows",
-      "url": "https://github.com/CursorTouch/Windows-MCP",
-      "score": 12176,
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 81306,
       "topic": "Automation & Workflows",
-      "summary": "MCP Server for Computer Use in Windows"
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
       "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
       "url": "https://github.com/nightly-labs/openbot",
-      "score": 11180,
+      "score": 11405,
       "topic": "AI & LLM APIs",
       "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
     },
     {
-      "source": "Hacker News",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "score": 587,
+      "source": "GitHub",
+      "title": "simplexai-labs/linger — Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big T",
+      "url": "https://github.com/simplexai-labs/linger",
+      "score": 4959,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (477 comments) relevant to developer builders."
+      "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design"
     },
     {
       "source": "Hacker News",
-      "title": "Tell HN: Lots of Ask HNs again",
-      "url": "https://news.ycombinator.com/item?id=50649864",
-      "score": 372,
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "score": 560,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (148 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (288 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 474,
+      "topic": "AI & LLM APIs",
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
-      "title": "Minipg: PostgreSQL as a Single Executable",
-      "url": "https://progrium.github.io/minipg/",
-      "score": 263,
-      "topic": "Serverless Databases",
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "score": 315,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (269 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "An algebraic quantization of gravity from the null cone",
+      "url": "https://arxiv.org/abs/2611.34924",
+      "score": 233,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (87 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The USAID Files",
+      "url": "https://reclaimthenet.org/usaid-files",
+      "score": 227,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (279 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "ivLis-Studio/ivLyrics — Brand-New Spicetify Lyrics Plugin with AI-Based translate and beautiful design",
+      "url": "https://github.com/ivLis-Studio/ivLyrics",
+      "score": 219,
+      "topic": "AI & LLM APIs",
+      "summary": "Brand-New Spicetify Lyrics Plugin with AI-Based translate and beautiful design"
+    },
+    {
+      "source": "Hacker News",
+      "title": "The need for a formally verifiable mainstream programming language",
+      "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
+      "score": 71,
+      "topic": "AI & LLM APIs",
       "summary": "Trending HN discussion (42 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Tracking Diseases Cured by AI",
-      "url": "https://diseasescuredbyai.com/",
-      "score": 210,
+      "title": "\"What's Claude's Fursona?\" and Other Questions",
+      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+      "score": 70,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (41 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "An introduction to uncertainty in machine learning",
+      "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
+      "score": 58,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (105 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "AMD Specific Patches for Llama.cpp",
-      "url": "https://devnull.land/amd-specific-llama-cpp",
-      "score": 86,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (25 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "CTO of 'RansomwareHelp' Indicted for Wire Fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "score": 38,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (1 comments) relevant to developer builders."
     }
   ]
 }
