@@ -1,64 +1,56 @@
 {
-  "fetched_at": "2026-11-27T07:11:37.980180+00:00",
+  "fetched_at": "2026-11-27T18:54:39.970382+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 18,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "url": "https://github.com/openclaw/openclaw",
-      "score": 395326,
-      "topic": "AI & LLM APIs",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
-    },
-    {
-      "source": "GitHub",
-      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-      "url": "https://github.com/stablyai/orca",
-      "score": 141122,
-      "topic": "AI & LLM APIs",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-    },
-    {
-      "source": "GitHub",
-      "title": "pbakaus/impeccable — The design vocabulary for your coding agent. Steer with polish and bolder, review with cri",
-      "url": "https://github.com/pbakaus/impeccable",
-      "score": 117671,
-      "topic": "AI & LLM APIs",
-      "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
-    },
-    {
-      "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 81306,
+      "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "url": "https://github.com/morluto/rea",
+      "score": 480897,
       "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
     },
     {
       "source": "GitHub",
-      "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
-      "url": "https://github.com/nightly-labs/openbot",
-      "score": 11405,
-      "topic": "AI & LLM APIs",
-      "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
+      "title": "firecrawl/firecrawl — Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data ",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "score": 211529,
+      "topic": "Cloud Hosting & Edge",
+      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
     },
     {
       "source": "GitHub",
-      "title": "simplexai-labs/linger — Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big T",
-      "url": "https://github.com/simplexai-labs/linger",
-      "score": 4959,
+      "title": "onyx-dot-app/onyx — Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "url": "https://github.com/onyx-dot-app/onyx",
+      "score": 33583,
       "topic": "AI & LLM APIs",
-      "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design"
+      "summary": "Open Source AI Platform - AI Chat with advanced features that works with every LLM"
+    },
+    {
+      "source": "GitHub",
+      "title": "runkids/skillshare — 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team",
+      "url": "https://github.com/runkids/skillshare",
+      "score": 3390,
+      "topic": "AI & LLM APIs",
+      "summary": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
     },
     {
       "source": "Hacker News",
       "title": "AI made self-hosting fun again",
       "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "score": 560,
+      "score": 1009,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (288 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (478 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "score": 605,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (253 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
@@ -69,60 +61,68 @@
       "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
-      "source": "Hacker News",
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "score": 315,
+      "source": "GitHub",
+      "title": "ai-sdlc-framework/ai-sdlc — Declarative governance framework for AI-augmented software development lifecycles",
+      "url": "https://github.com/ai-sdlc-framework/ai-sdlc",
+      "score": 456,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (269 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "An algebraic quantization of gravity from the null cone",
-      "url": "https://arxiv.org/abs/2611.34924",
-      "score": 233,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (87 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "The USAID Files",
-      "url": "https://reclaimthenet.org/usaid-files",
-      "score": 227,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (279 comments) relevant to developer builders."
+      "summary": "Declarative governance framework for AI-augmented software development lifecycles"
     },
     {
       "source": "GitHub",
-      "title": "ivLis-Studio/ivLyrics — Brand-New Spicetify Lyrics Plugin with AI-Based translate and beautiful design",
-      "url": "https://github.com/ivLis-Studio/ivLyrics",
-      "score": 219,
+      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
+      "url": "https://github.com/Override92/AiSList",
+      "score": 452,
       "topic": "AI & LLM APIs",
-      "summary": "Brand-New Spicetify Lyrics Plugin with AI-Based translate and beautiful design"
+      "summary": "Filter list for Ai Slop channels on YouTube"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude sabotaging ML research tasks?",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "score": 384,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (192 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "inmve/agentic-coding-practices — Agentic coding practices: what agents changed in how software gets built, and what still h",
+      "url": "https://github.com/inmve/agentic-coding-practices",
+      "score": 355,
+      "topic": "Automation & Workflows",
+      "summary": "Agentic coding practices: what agents changed in how software gets built, and what still holds up"
     },
     {
       "source": "Hacker News",
       "title": "The need for a formally verifiable mainstream programming language",
       "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
-      "score": 71,
+      "score": 254,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (42 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (263 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "\"What's Claude's Fursona?\" and Other Questions",
-      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-      "score": 70,
+      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
+      "url": "https://bouncemarket.minhanhday.com/",
+      "score": 248,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (41 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (78 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "An introduction to uncertainty in machine learning",
-      "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
-      "score": 58,
+      "title": "US Air Force's cloud computing platform hacked",
+      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "score": 242,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (1 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (144 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "score": 170,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (99 comments) relevant to developer builders."
     }
   ]
 }
