@@ -1,128 +1,112 @@
 {
-  "fetched_at": "2026-11-27T18:54:39.970382+00:00",
+  "fetched_at": "2026-11-28T07:04:51.647408+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 18,
+  "signal_count": 13,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "url": "https://github.com/morluto/rea",
-      "score": 480897,
+      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "url": "https://github.com/stablyai/orca",
+      "score": 142881,
+      "topic": "AI & LLM APIs",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "source": "GitHub",
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 82409,
       "topic": "Automation & Workflows",
-      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "firecrawl/firecrawl — Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data ",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "score": 211529,
-      "topic": "Cloud Hosting & Edge",
-      "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
-    },
-    {
-      "source": "GitHub",
-      "title": "onyx-dot-app/onyx — Open Source AI Platform - AI Chat with advanced features that works with every LLM",
-      "url": "https://github.com/onyx-dot-app/onyx",
-      "score": 33583,
-      "topic": "AI & LLM APIs",
-      "summary": "Open Source AI Platform - AI Chat with advanced features that works with every LLM"
-    },
-    {
-      "source": "GitHub",
-      "title": "runkids/skillshare — 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team",
-      "url": "https://github.com/runkids/skillshare",
-      "score": 3390,
-      "topic": "AI & LLM APIs",
-      "summary": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing."
-    },
-    {
-      "source": "Hacker News",
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "score": 1009,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (478 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "score": 605,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (253 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 474,
-      "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
-    },
-    {
-      "source": "GitHub",
-      "title": "ai-sdlc-framework/ai-sdlc — Declarative governance framework for AI-augmented software development lifecycles",
-      "url": "https://github.com/ai-sdlc-framework/ai-sdlc",
-      "score": 456,
-      "topic": "AI & LLM APIs",
-      "summary": "Declarative governance framework for AI-augmented software development lifecycles"
-    },
-    {
-      "source": "GitHub",
-      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
-      "url": "https://github.com/Override92/AiSList",
-      "score": 452,
-      "topic": "AI & LLM APIs",
-      "summary": "Filter list for Ai Slop channels on YouTube"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "score": 384,
+      "title": "code-yeongyu/oh-my-openagent — OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engine",
+      "url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "score": 71160,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (192 comments) relevant to developer builders."
+      "summary": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
     },
     {
       "source": "GitHub",
-      "title": "inmve/agentic-coding-practices — Agentic coding practices: what agents changed in how software gets built, and what still h",
-      "url": "https://github.com/inmve/agentic-coding-practices",
-      "score": 355,
-      "topic": "Automation & Workflows",
-      "summary": "Agentic coding practices: what agents changed in how software gets built, and what still holds up"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The need for a formally verifiable mainstream programming language",
-      "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
-      "score": 254,
+      "title": "CherryHQ/cherry-studio — Your AI workspace for models, agents, and productivity.",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "score": 53937,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (263 comments) relevant to developer builders."
+      "summary": "Your AI workspace for models, agents, and productivity."
     },
     {
-      "source": "Hacker News",
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "score": 248,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (78 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "US Air Force's cloud computing platform hacked",
-      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-      "score": 242,
+      "source": "GitHub",
+      "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizabl",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "score": 13834,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (144 comments) relevant to developer builders."
+      "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
+    },
+    {
+      "source": "GitHub",
+      "title": "repowise-dev/repowise — Codebase intelligence for AI and humans: code health scores, auto-generated docs, git anal",
+      "url": "https://github.com/repowise-dev/repowise",
+      "score": 8347,
+      "topic": "AI & LLM APIs",
+      "summary": "Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP."
+    },
+    {
+      "source": "GitHub",
+      "title": "WezTerp/daemon-pro — Daemon Pro: Complete Desktop Setup and Configuration Platform",
+      "url": "https://github.com/WezTerp/daemon-pro",
+      "score": 336,
+      "topic": "Automation & Workflows",
+      "summary": "Daemon Pro: Complete Desktop Setup and Configuration Platform"
     },
     {
       "source": "Hacker News",
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "score": 170,
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "score": 299,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (121 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Balatro Timeline",
+      "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
+      "score": 253,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (99 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (56 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "roomi-fields/gemini-notebook-mcp — Google Gemini Notebook (formerly NotebookLM) over MCP + a local HTTP REST API. Citation-ba",
+      "url": "https://github.com/roomi-fields/gemini-notebook-mcp",
+      "score": 244,
+      "topic": "AI & LLM APIs",
+      "summary": "Google Gemini Notebook (formerly NotebookLM) over MCP + a local HTTP REST API. Citation-backed Q&A, full Studio generation, chat history, multi-account rotation. For Claude Code, Codex, Cursor, n8n, Z"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "score": 156,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (12 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "url": "https://github.com/skeeto/prospero",
+      "score": 55,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (18 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Loom seamlessly combines weaving, knitting and braiding",
+      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
+      "score": 19,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (0 comments) relevant to developer builders."
     }
   ]
 }
