@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-11-29T07:02:33.515327+00:00",
+  "fetched_at": "2026-11-29T18:46:36.736685+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 15,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
+      "title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 266971,
+      "topic": "Automation & Workflows",
+      "summary": "The agent that grows with you"
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 144068,
+      "score": 144887,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 92229,
+      "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
+      "url": "https://github.com/nightly-labs/openbot",
+      "score": 12515,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+      "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
     },
     {
       "source": "GitHub",
-      "title": "bojieli/ai-agent-book — 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
-      "url": "https://github.com/bojieli/ai-agent-book",
-      "score": 60187,
+      "title": "vastsa/PI-Desktop — Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-i",
+      "url": "https://github.com/vastsa/PI-Desktop",
+      "score": 8343,
       "topic": "AI & LLM APIs",
-      "summary": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码"
+      "summary": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins"
     },
     {
       "source": "GitHub",
-      "title": "SimplifyJobs/Summer2027-Internships — Summer 2027 software engineering, data science, AI, quant, product management, and hardwar",
-      "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 48505,
+      "title": "Forward-Future/scarlet — Scarlet is an AI video editor for macOS and Windows.",
+      "url": "https://github.com/Forward-Future/scarlet",
+      "score": 952,
       "topic": "AI & LLM APIs",
-      "summary": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC."
-    },
-    {
-      "source": "GitHub",
-      "title": "BasedHardware/omi — AI that sees your screen, listens to your conversations and tells you what to do",
-      "url": "https://github.com/BasedHardware/omi",
-      "score": 14048,
-      "topic": "AI & LLM APIs",
-      "summary": "AI that sees your screen, listens to your conversations and tells you what to do"
-    },
-    {
-      "source": "GitHub",
-      "title": "conorbronsdon/avoid-ai-writing — Skill that audits and rewrites content to remove AI writing patterns. Use it with your fav",
-      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
-      "score": 6408,
-      "topic": "AI & LLM APIs",
-      "summary": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes."
-    },
-    {
-      "source": "GitHub",
-      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
-      "url": "https://github.com/Override92/AiSList",
-      "score": 455,
-      "topic": "AI & LLM APIs",
-      "summary": "Filter list for Ai Slop channels on YouTube"
+      "summary": "Scarlet is an AI video editor for macOS and Windows."
     },
     {
       "source": "Hacker News",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "score": 378,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (216 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "skyelan1999/aide — Self-hosted AI workspace for developers and engineers. Bring your own models, work with lo",
-      "url": "https://github.com/skyelan1999/aide",
-      "score": 362,
-      "topic": "AI & LLM APIs",
-      "summary": "Self-hosted AI workspace for developers and engineers. Bring your own models, work with local or SSH projects, and automate coding and project workflows with AI agents, plugins, skills, and MCP. Keep "
-    },
-    {
-      "source": "Hacker News",
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "score": 284,
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "score": 493,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (120 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (242 comments) relevant to developer builders."
     },
     {
-      "source": "Hacker News",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "score": 197,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (55 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Optimizing Rustc's next trait solver",
-      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
-      "score": 82,
+      "source": "GitHub",
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 474,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (5 comments) relevant to developer builders."
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+    },
+    {
+      "source": "GitHub",
+      "title": "saasyland/saasyland.com — SaaSy Land's open-source website, customer workspace, and admin console. Built with TanSta",
+      "url": "https://github.com/saasyland/saasyland.com",
+      "score": 442,
+      "topic": "AI & LLM APIs",
+      "summary": "SaaSy Land's open-source website, customer workspace, and admin console. Built with TanStack Start, React, TypeScript, Bun, and Cloudflare Workers, with Better Auth, Drizzle + D1, Polar billing and li"
+    },
+    {
+      "source": "GitHub",
+      "title": "open-goat/pequalnp-proofs — Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull",
+      "url": "https://github.com/open-goat/pequalnp-proofs",
+      "score": 340,
+      "topic": "AI & LLM APIs",
+      "summary": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "url": "https://github.com/Zabaca/peat",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "score": 140,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (69 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "score": 99,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (36 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "score": 81,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (16 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
       "score": 68,
-      "topic": "Serverless Databases",
-      "summary": "Trending HN discussion (13 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
-      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
-      "score": 45,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (7 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (36 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-      "score": 20,
+      "title": "Microplastics in Household Dust",
+      "url": "https://idw-online.de/en/news881452",
+      "score": 42,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (29 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "url": "https://bbenchoff.com/pages/Salesforce.html",
+      "score": 34,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (12 comments) relevant to developer builders."
     }
   ]
 }
