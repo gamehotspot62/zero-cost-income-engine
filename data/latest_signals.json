@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T18:44:19.752469+00:00",
+  "fetched_at": "2026-11-29T07:02:33.515327+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 15,
   "errors": [],
@@ -8,120 +8,120 @@
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 143581,
+      "score": 144068,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "bmad-code-org/BMAD-METHOD — Breakthrough Method for Agile Ai Driven Development",
-      "url": "https://github.com/bmad-code-org/BMAD-METHOD",
-      "score": 55858,
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 92229,
       "topic": "AI & LLM APIs",
-      "summary": "Breakthrough Method for Agile Ai Driven Development"
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "source": "GitHub",
-      "title": "manaflow-ai/cmux — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI codin",
-      "url": "https://github.com/manaflow-ai/cmux",
-      "score": 29003,
+      "title": "bojieli/ai-agent-book — 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+      "url": "https://github.com/bojieli/ai-agent-book",
+      "score": 60187,
       "topic": "AI & LLM APIs",
-      "summary": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
+      "summary": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码"
     },
     {
       "source": "GitHub",
-      "title": "BaaRai/ARTEX — Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-ag",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "score": 24424,
+      "title": "SimplifyJobs/Summer2027-Internships — Summer 2027 software engineering, data science, AI, quant, product management, and hardwar",
+      "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 48505,
       "topic": "AI & LLM APIs",
-      "summary": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0."
+      "summary": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC."
     },
     {
       "source": "GitHub",
-      "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
-      "url": "https://github.com/nightly-labs/openbot",
-      "score": 12123,
+      "title": "BasedHardware/omi — AI that sees your screen, listens to your conversations and tells you what to do",
+      "url": "https://github.com/BasedHardware/omi",
+      "score": 14048,
       "topic": "AI & LLM APIs",
-      "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
+      "summary": "AI that sees your screen, listens to your conversations and tells you what to do"
     },
     {
       "source": "GitHub",
-      "title": "kirodotdev/KiroCrew — A persistent workspace for development work that self-improves and continues beyond one se",
-      "url": "https://github.com/kirodotdev/KiroCrew",
-      "score": 5124,
-      "topic": "Automation & Workflows",
-      "summary": "A persistent workspace for development work that self-improves and continues beyond one session."
+      "title": "conorbronsdon/avoid-ai-writing — Skill that audits and rewrites content to remove AI writing patterns. Use it with your fav",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "score": 6408,
+      "topic": "AI & LLM APIs",
+      "summary": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes."
+    },
+    {
+      "source": "GitHub",
+      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
+      "url": "https://github.com/Override92/AiSList",
+      "score": 455,
+      "topic": "AI & LLM APIs",
+      "summary": "Filter list for Ai Slop channels on YouTube"
     },
     {
       "source": "Hacker News",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "score": 641,
-      "topic": "Automation & Workflows",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "score": 378,
+      "topic": "AI & LLM APIs",
       "summary": "Trending HN discussion (216 comments) relevant to developer builders."
     },
     {
-      "source": "Hacker News",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "score": 639,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (261 comments) relevant to developer builders."
-    },
-    {
       "source": "GitHub",
-      "title": "SamuelZ12/research-sources — Lets AI agents read what web search misses on X, Reddit and more",
-      "url": "https://github.com/SamuelZ12/research-sources",
-      "score": 308,
+      "title": "skyelan1999/aide — Self-hosted AI workspace for developers and engineers. Bring your own models, work with lo",
+      "url": "https://github.com/skyelan1999/aide",
+      "score": 362,
       "topic": "AI & LLM APIs",
-      "summary": "Lets AI agents read what web search misses on X, Reddit and more"
+      "summary": "Self-hosted AI workspace for developers and engineers. Bring your own models, work with local or SSH projects, and automate coding and project workflows with AI agents, plugins, skills, and MCP. Keep "
     },
     {
       "source": "Hacker News",
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "score": 247,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (32 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "iJetLi/dsh-providers-hub — deepseek-harness plugin: sign in and manage accounts across multiple AI coding providers, ",
-      "url": "https://github.com/iJetLi/dsh-providers-hub",
-      "score": 201,
-      "topic": "AI & LLM APIs",
-      "summary": "deepseek-harness plugin: sign in and manage accounts across multiple AI coding providers, with multi-account pools and silent credential refresh"
-    },
-    {
-      "source": "Hacker News",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "score": 164,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (56 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "score": 124,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Computer Disease",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "score": 58,
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "score": 284,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (23 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (120 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "The Last Thing They Said",
-      "url": "https://socialhome.network/content/31594834",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "score": 197,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (55 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "score": 82,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (5 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "url": "https://github.com/Zabaca/peat",
+      "score": 68,
+      "topic": "Serverless Databases",
+      "summary": "Trending HN discussion (13 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "score": 45,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (7 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
       "score": 20,
-      "topic": "AI & LLM APIs",
+      "topic": "Automation & Workflows",
       "summary": "Trending HN discussion (2 comments) relevant to developer builders."
     }
   ]
