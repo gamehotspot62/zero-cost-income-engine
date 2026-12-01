@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-11-29T18:46:36.736685+00:00",
+  "fetched_at": "2026-12-01T08:23:35.891531+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 18,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "NousResearch/hermes-agent — The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 266971,
+      "score": 267380,
       "topic": "Automation & Workflows",
       "summary": "The agent that grows with you"
     },
@@ -16,113 +16,113 @@
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 144887,
+      "score": 148159,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
-      "url": "https://github.com/nightly-labs/openbot",
-      "score": 12515,
-      "topic": "AI & LLM APIs",
-      "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
-    },
-    {
-      "source": "GitHub",
-      "title": "vastsa/PI-Desktop — Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-i",
-      "url": "https://github.com/vastsa/PI-Desktop",
-      "score": 8343,
-      "topic": "AI & LLM APIs",
-      "summary": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins"
-    },
-    {
-      "source": "GitHub",
-      "title": "Forward-Future/scarlet — Scarlet is an AI video editor for macOS and Windows.",
-      "url": "https://github.com/Forward-Future/scarlet",
-      "score": 952,
-      "topic": "AI & LLM APIs",
-      "summary": "Scarlet is an AI video editor for macOS and Windows."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "score": 493,
+      "title": "tangency-labs/solidcraft — SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web,",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "score": 19377,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (242 comments) relevant to developer builders."
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP."
     },
     {
       "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 474,
+      "title": "beenuar/AiSOC — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK in",
+      "url": "https://github.com/beenuar/AiSOC",
+      "score": 8660,
       "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+      "summary": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL"
     },
     {
       "source": "GitHub",
-      "title": "saasyland/saasyland.com — SaaSy Land's open-source website, customer workspace, and admin console. Built with TanSta",
-      "url": "https://github.com/saasyland/saasyland.com",
-      "score": 442,
+      "title": "macro-inc/macro — Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM —",
+      "url": "https://github.com/macro-inc/macro",
+      "score": 6656,
       "topic": "AI & LLM APIs",
-      "summary": "SaaSy Land's open-source website, customer workspace, and admin console. Built with TanStack Start, React, TypeScript, Bun, and Cloudflare Workers, with Better Auth, Drizzle + D1, Polar billing and li"
+      "summary": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory."
     },
     {
       "source": "GitHub",
-      "title": "open-goat/pequalnp-proofs — Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull",
-      "url": "https://github.com/open-goat/pequalnp-proofs",
-      "score": 340,
+      "title": "open-mercato/open-mercato — The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with mu",
+      "url": "https://github.com/open-mercato/open-mercato",
+      "score": 1980,
       "topic": "AI & LLM APIs",
-      "summary": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests."
+      "summary": "The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code "
     },
     {
       "source": "Hacker News",
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "score": 140,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (69 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "url": "https://arxiv.org/abs/2611.27425",
-      "score": 99,
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "score": 592,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (36 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (308 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "score": 81,
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "score": 428,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (16 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (162 comments) relevant to developer builders."
     },
     {
-      "source": "Hacker News",
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-      "url": "https://danilafe.com/blog/verifiable_language/",
-      "score": 68,
+      "source": "GitHub",
+      "title": "Xin-YuXiao/Awesome-AI-for-Astronomy — A curated list of papers for AI in Astronomy & Astrophysics.",
+      "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "score": 427,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (36 comments) relevant to developer builders."
+      "summary": "A curated list of papers for AI in Astronomy & Astrophysics."
     },
     {
       "source": "Hacker News",
-      "title": "Microplastics in Household Dust",
-      "url": "https://idw-online.de/en/news881452",
-      "score": 42,
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "score": 387,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (29 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (253 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-      "url": "https://bbenchoff.com/pages/Salesforce.html",
-      "score": 34,
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "score": 267,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (12 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (45 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "animede/h3-creator-studio — Local AI creator studio for video, images, music, music videos and short videos — MiniMax-",
+      "url": "https://github.com/animede/h3-creator-studio",
+      "score": 265,
+      "topic": "AI & LLM APIs",
+      "summary": "Local AI creator studio for video, images, music, music videos and short videos — MiniMax-H3 / H3-Image, ACE-Step, AivisSpeech, with VRAM and RAM management for 8–96GB GPUs"
+    },
+    {
+      "source": "Hacker News",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "score": 230,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (352 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "score": 215,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (178 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "score": 151,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (65 comments) relevant to developer builders."
     }
   ]
 }
