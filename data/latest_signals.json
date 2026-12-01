@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-01T08:23:35.891531+00:00",
+  "fetched_at": "2026-12-01T19:55:02.824935+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 18,
+  "signal_count": 17,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "NousResearch/hermes-agent — The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 267380,
+      "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "url": "https://github.com/morluto/rea",
+      "score": 485931,
       "topic": "Automation & Workflows",
-      "summary": "The agent that grows with you"
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
     },
     {
       "source": "GitHub",
-      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-      "url": "https://github.com/stablyai/orca",
-      "score": 148159,
+      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "url": "https://github.com/openclaw/openclaw",
+      "score": 395523,
       "topic": "AI & LLM APIs",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
     },
     {
       "source": "GitHub",
-      "title": "tangency-labs/solidcraft — SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web,",
-      "url": "https://github.com/tangency-labs/solidcraft",
-      "score": 19377,
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 86066,
       "topic": "Automation & Workflows",
-      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP."
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "beenuar/AiSOC — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK in",
-      "url": "https://github.com/beenuar/AiSOC",
-      "score": 8660,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL"
+      "title": "ClickHouse/ClickHouse — ClickHouse® is a real-time analytics database management system",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "score": 51281,
+      "topic": "Serverless Databases",
+      "summary": "ClickHouse® is a real-time analytics database management system"
     },
     {
       "source": "GitHub",
-      "title": "macro-inc/macro — Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM —",
-      "url": "https://github.com/macro-inc/macro",
-      "score": 6656,
+      "title": "emqx/emqx — The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
+      "url": "https://github.com/emqx/emqx",
+      "score": 16971,
       "topic": "AI & LLM APIs",
-      "summary": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory."
+      "summary": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles"
     },
     {
       "source": "GitHub",
-      "title": "open-mercato/open-mercato — The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with mu",
-      "url": "https://github.com/open-mercato/open-mercato",
-      "score": 1980,
+      "title": "SXP-Simon/Panache — 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout,",
+      "url": "https://github.com/SXP-Simon/Panache",
+      "score": 837,
       "topic": "AI & LLM APIs",
-      "summary": "The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code "
+      "summary": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout,  through a local MCP server with AI assistants. Panache turn notes, LaTeX math, tables, diagrams and thoughts"
     },
     {
-      "source": "Hacker News",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "score": 592,
+      "source": "GitHub",
+      "title": "agentclientprotocol/registry — Registry of agents implementing the Agent Client Protocol (ACP)",
+      "url": "https://github.com/agentclientprotocol/registry",
+      "score": 482,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (308 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "score": 428,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (162 comments) relevant to developer builders."
+      "summary": "Registry of agents implementing the Agent Client Protocol (ACP)"
     },
     {
       "source": "GitHub",
-      "title": "Xin-YuXiao/Awesome-AI-for-Astronomy — A curated list of papers for AI in Astronomy & Astrophysics.",
-      "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy",
-      "score": 427,
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 475,
       "topic": "AI & LLM APIs",
-      "summary": "A curated list of papers for AI in Astronomy & Astrophysics."
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
-      "score": 387,
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "score": 227,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (96 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "score": 194,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (253 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (39 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "A Visual Guide to Agent Harnesses",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "score": 267,
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "score": 177,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (45 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "animede/h3-creator-studio — Local AI creator studio for video, images, music, music videos and short videos — MiniMax-",
-      "url": "https://github.com/animede/h3-creator-studio",
-      "score": 265,
-      "topic": "AI & LLM APIs",
-      "summary": "Local AI creator studio for video, images, music, music videos and short videos — MiniMax-H3 / H3-Image, ACE-Step, AivisSpeech, with VRAM and RAM management for 8–96GB GPUs"
+      "summary": "Trending HN discussion (82 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "score": 230,
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "score": 173,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (352 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (101 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "score": 215,
+      "title": "Cause of FAA systems failure that grounded flights identified, contractor says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "score": 144,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (178 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (122 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "score": 151,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (65 comments) relevant to developer builders."
+      "title": "Backblaze Sending the Names of Files on B2 to an Ad Tracker – Again",
+      "url": "https://www.reddit.com/r/backblaze/comments/1ya3iol/backblaze_sending_the_names_of_files_on_b2_to_an/",
+      "score": 107,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (18 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "score": 77,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (74 comments) relevant to developer builders."
     }
   ]
 }
