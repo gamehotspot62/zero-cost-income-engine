@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-02T08:18:42.095607+00:00",
+  "fetched_at": "2026-12-03T08:22:41.028624+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 18,
+  "signal_count": 17,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "url": "https://github.com/morluto/rea",
-      "score": 486525,
+      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "url": "https://github.com/stablyai/orca",
+      "score": 152772,
+      "topic": "AI & LLM APIs",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "source": "GitHub",
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 94984,
+      "topic": "AI & LLM APIs",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
+      "source": "GitHub",
+      "title": "CherryHQ/cherry-studio — Your AI workspace for models, agents, and productivity.",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "score": 54077,
+      "topic": "AI & LLM APIs",
+      "summary": "Your AI workspace for models, agents, and productivity."
+    },
+    {
+      "source": "GitHub",
+      "title": "onyx-dot-app/onyx — Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "url": "https://github.com/onyx-dot-app/onyx",
+      "score": 33642,
+      "topic": "AI & LLM APIs",
+      "summary": "Open Source AI Platform - AI Chat with advanced features that works with every LLM"
+    },
+    {
+      "source": "GitHub",
+      "title": "omnigent-ai/omnigent — Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, C",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "score": 11660,
+      "topic": "AI & LLM APIs",
+      "summary": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and c"
+    },
+    {
+      "source": "GitHub",
+      "title": "doop-design/doop — The open-source alternative to Paper.design. A multiplayer design canvas where humans and ",
+      "url": "https://github.com/doop-design/doop",
+      "score": 2495,
+      "topic": "AI & LLM APIs",
+      "summary": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in."
+    },
+    {
+      "source": "Hacker News",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "score": 2137,
       "topic": "Automation & Workflows",
-      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
+      "summary": "Trending HN discussion (1057 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 86650,
+      "title": "ottosulin/awesome-ai-security — A collection of awesome resources related AI security",
+      "url": "https://github.com/ottosulin/awesome-ai-security",
+      "score": 1640,
+      "topic": "AI & LLM APIs",
+      "summary": "A collection of awesome resources related AI security"
+    },
+    {
+      "source": "Hacker News",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "score": 837,
       "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "summary": "Trending HN discussion (232 comments) relevant to developer builders."
     },
     {
-      "source": "GitHub",
-      "title": "zeroclaw-labs/zeroclaw — Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platfo",
-      "url": "https://github.com/zeroclaw-labs/zeroclaw",
-      "score": 33666,
+      "source": "Hacker News",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 731,
       "topic": "AI & LLM APIs",
-      "summary": "Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀"
+      "summary": "Trending HN discussion (156 comments) relevant to developer builders."
     },
     {
-      "source": "GitHub",
-      "title": "renovatebot/renovate — Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io",
-      "url": "https://github.com/renovatebot/renovate",
-      "score": 23367,
+      "source": "Hacker News",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "score": 704,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (451 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "score": 477,
       "topic": "Automation & Workflows",
-      "summary": "Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io"
+      "summary": "Trending HN discussion (410 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "kokonut-labs/kokonutui — 100+ open-source React components for AI chat and agents. Tailwind CSS, Motion, shadcn/ui.",
-      "url": "https://github.com/kokonut-labs/kokonutui",
-      "score": 2453,
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 475,
       "topic": "AI & LLM APIs",
-      "summary": "100+ open-source React components for AI chat and agents. Tailwind CSS, Motion, shadcn/ui. Install with the shadcn CLI or MCP."
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "score": 1401,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (566 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "score": 573,
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools",
+      "score": 131,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (131 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "openJiuwen-ai/agent-core — openJiuwen agent-core provides a complete set of SDK capabilities related to AI Agent deve",
-      "url": "https://github.com/openJiuwen-ai/agent-core",
-      "score": 572,
-      "topic": "AI & LLM APIs",
-      "summary": "openJiuwen agent-core provides a complete set of SDK capabilities related to AI Agent development, running, optimization, and evolution."
+      "summary": "Trending HN discussion (38 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "score": 383,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (171 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "yym68686/Cerebr — Chat with web content by AI. web demo url: https://cerebr.yym68686.top",
-      "url": "https://github.com/yym68686/Cerebr",
-      "score": 338,
-      "topic": "AI & LLM APIs",
-      "summary": "Chat with web content by AI. web demo url: https://cerebr.yym68686.top"
-    },
-    {
-      "source": "GitHub",
-      "title": "lefttosolve2/open-math-agents — Collaborative registry of open mathematical problems and AI-solved problems for multi-agen",
-      "url": "https://github.com/lefttosolve2/open-math-agents",
-      "score": 269,
-      "topic": "AI & LLM APIs",
-      "summary": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
-      "score": 242,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (165 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "score": 178,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (117 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "score": 161,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (96 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Repository Is Maintained by the New Official Heretic Community",
-      "url": "https://github.com/Vinay-Umrethe/heretic",
-      "score": 139,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (13 comments) relevant to developer builders."
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "score": 118,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (28 comments) relevant to developer builders."
     }
   ]
 }
