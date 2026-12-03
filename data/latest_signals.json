@@ -1,104 +1,80 @@
 {
-  "fetched_at": "2026-12-03T08:22:41.028624+00:00",
+  "fetched_at": "2026-12-03T19:51:40.189529+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 17,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
+      "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "url": "https://github.com/morluto/rea",
+      "score": 488381,
+      "topic": "Automation & Workflows",
+      "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 152772,
+      "score": 153986,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 94984,
+      "title": "atuinsh/atuin — ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
+      "url": "https://github.com/atuinsh/atuin",
+      "score": 32842,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+      "summary": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines"
     },
     {
       "source": "GitHub",
-      "title": "CherryHQ/cherry-studio — Your AI workspace for models, agents, and productivity.",
-      "url": "https://github.com/CherryHQ/cherry-studio",
-      "score": 54077,
+      "title": "BasedHardware/omi — AI that sees your screen, listens to your conversations and tells you what to do",
+      "url": "https://github.com/BasedHardware/omi",
+      "score": 14088,
       "topic": "AI & LLM APIs",
-      "summary": "Your AI workspace for models, agents, and productivity."
+      "summary": "AI that sees your screen, listens to your conversations and tells you what to do"
     },
     {
       "source": "GitHub",
-      "title": "onyx-dot-app/onyx — Open Source AI Platform - AI Chat with advanced features that works with every LLM",
-      "url": "https://github.com/onyx-dot-app/onyx",
-      "score": 33642,
-      "topic": "AI & LLM APIs",
-      "summary": "Open Source AI Platform - AI Chat with advanced features that works with every LLM"
-    },
-    {
-      "source": "GitHub",
-      "title": "omnigent-ai/omnigent — Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, C",
-      "url": "https://github.com/omnigent-ai/omnigent",
-      "score": 11660,
-      "topic": "AI & LLM APIs",
-      "summary": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and c"
-    },
-    {
-      "source": "GitHub",
-      "title": "doop-design/doop — The open-source alternative to Paper.design. A multiplayer design canvas where humans and ",
-      "url": "https://github.com/doop-design/doop",
-      "score": 2495,
-      "topic": "AI & LLM APIs",
-      "summary": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in."
-    },
-    {
-      "source": "Hacker News",
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "score": 2137,
+      "title": "JabRef/jabref — Desktop app for managing BibTeX and BibLaTeX (.bib) libraries",
+      "url": "https://github.com/JabRef/jabref",
+      "score": 4939,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (1057 comments) relevant to developer builders."
+      "summary": "Desktop app for managing BibTeX and BibLaTeX (.bib) libraries"
     },
     {
       "source": "GitHub",
-      "title": "ottosulin/awesome-ai-security — A collection of awesome resources related AI security",
-      "url": "https://github.com/ottosulin/awesome-ai-security",
-      "score": 1640,
-      "topic": "AI & LLM APIs",
-      "summary": "A collection of awesome resources related AI security"
-    },
-    {
-      "source": "Hacker News",
-      "title": "What to Make of the NSA Advisory",
-      "url": "https://words.filippo.io/nsa-advisory/",
-      "score": 837,
+      "title": "nanocodexyz/nanocode — SDK for Frontier Embedded Agents.",
+      "url": "https://github.com/nanocodexyz/nanocode",
+      "score": 1022,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (232 comments) relevant to developer builders."
+      "summary": "SDK for Frontier Embedded Agents."
     },
     {
       "source": "Hacker News",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "score": 731,
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "score": 626,
+      "topic": "Cloud Hosting & Edge",
+      "summary": "Trending HN discussion (339 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "CoWork-OS/CoWork-OS — Rent the model. Own everything else. Free, open-source AI app for real work.",
+      "url": "https://github.com/CoWork-OS/CoWork-OS",
+      "score": 562,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (156 comments) relevant to developer builders."
+      "summary": "Rent the model. Own everything else. Free, open-source AI app for real work."
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "score": 704,
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "score": 510,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (451 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "The end of freelance web development",
-      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-      "score": 477,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (410 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (374 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
@@ -110,19 +86,43 @@
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
-      "url": "https://guitarist.tools",
-      "score": 131,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (38 comments) relevant to developer builders."
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "score": 422,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (135 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "score": 118,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (28 comments) relevant to developer builders."
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "score": 365,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (60 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "score": 281,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (221 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "score": 269,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (105 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "score": 89,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (33 comments) relevant to developer builders."
     }
   ]
 }
