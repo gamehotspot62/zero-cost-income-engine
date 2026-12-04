@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T19:51:40.189529+00:00",
+  "fetched_at": "2026-12-04T07:13:48.482133+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 17,
   "errors": [],
@@ -8,121 +8,121 @@
       "source": "GitHub",
       "title": "morluto/rea — Reverse engineer anything with agents, from app behavior down to native binaries.",
       "url": "https://github.com/morluto/rea",
-      "score": 488381,
+      "score": 488832,
       "topic": "Automation & Workflows",
       "summary": "Reverse engineer anything with agents, from app behavior down to native binaries."
     },
     {
       "source": "GitHub",
+      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "url": "https://github.com/openclaw/openclaw",
+      "score": 395630,
+      "topic": "AI & LLM APIs",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 153986,
+      "score": 155048,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "atuinsh/atuin — ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
-      "url": "https://github.com/atuinsh/atuin",
-      "score": 32842,
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 95535,
       "topic": "AI & LLM APIs",
-      "summary": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines"
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "source": "GitHub",
-      "title": "BasedHardware/omi — AI that sees your screen, listens to your conversations and tells you what to do",
-      "url": "https://github.com/BasedHardware/omi",
-      "score": 14088,
+      "title": "zhouxiaoka/autoclip — AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "score": 21784,
       "topic": "AI & LLM APIs",
-      "summary": "AI that sees your screen, listens to your conversations and tells you what to do"
+      "summary": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Sho"
     },
     {
       "source": "GitHub",
-      "title": "JabRef/jabref — Desktop app for managing BibTeX and BibLaTeX (.bib) libraries",
-      "url": "https://github.com/JabRef/jabref",
-      "score": 4939,
-      "topic": "Automation & Workflows",
-      "summary": "Desktop app for managing BibTeX and BibLaTeX (.bib) libraries"
+      "title": "pydantic/pydantic-ai — How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, eve",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "score": 21537,
+      "topic": "AI & LLM APIs",
+      "summary": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end."
     },
     {
       "source": "GitHub",
-      "title": "nanocodexyz/nanocode — SDK for Frontier Embedded Agents.",
-      "url": "https://github.com/nanocodexyz/nanocode",
-      "score": 1022,
+      "title": "open-metadata/OpenMetadata — The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building t",
+      "url": "https://github.com/open-metadata/OpenMetadata",
+      "score": 15957,
+      "topic": "AI & LLM APIs",
+      "summary": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents."
+    },
+    {
+      "source": "GitHub",
+      "title": "kirodotdev/KiroCrew — A persistent workspace for development work that self-improves and continues beyond one se",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "score": 5225,
       "topic": "Automation & Workflows",
-      "summary": "SDK for Frontier Embedded Agents."
+      "summary": "A persistent workspace for development work that self-improves and continues beyond one session."
     },
     {
       "source": "Hacker News",
       "title": "Cloudflare will be fully post-quantum in 2027",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "score": 626,
+      "score": 815,
       "topic": "Cloud Hosting & Edge",
-      "summary": "Trending HN discussion (339 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "CoWork-OS/CoWork-OS — Rent the model. Own everything else. Free, open-source AI app for real work.",
-      "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "score": 562,
-      "topic": "AI & LLM APIs",
-      "summary": "Rent the model. Own everything else. Free, open-source AI app for real work."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Anatomy of an AI Kill Chain",
-      "url": "https://ai-killchain.airwars.org",
-      "score": 510,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (374 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 475,
-      "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-      "url": "https://www.grilled.media/feed-a-bee/",
-      "score": 422,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (135 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "score": 365,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (60 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "How Far Behind Are Open-Weight Models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "score": 281,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (221 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (420 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "Rex is now available to everyone",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "score": 269,
+      "score": 809,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (105 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (270 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
-      "url": "https://github.com/giovantenne/nixorium",
-      "score": 89,
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "score": 431,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (33 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (236 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "score": 393,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (69 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "score": 142,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (136 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "score": 119,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (102 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "score": 87,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (34 comments) relevant to developer builders."
     }
   ]
 }

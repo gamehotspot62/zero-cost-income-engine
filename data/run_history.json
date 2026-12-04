@@ -1,25 +1,5 @@
 [
   {
-    "timestamp_utc": "2026-11-19T18:03:42.457895+00:00",
-    "mode": "full",
-    "offline": false,
-    "ingestion_mode": "live-web",
-    "signals_collected": 18,
-    "llm_usage": {
-      "gemini": 6,
-      "groq": 0,
-      "deterministic": 33
-    },
-    "site_stats": {
-      "comparison_pages": 21,
-      "alternatives_pages": 17,
-      "redirect_pages": 17,
-      "total_indexable_urls": 41
-    },
-    "product_compiled": "products/zero-cost-stack-blueprint.md",
-    "newsletter_status": "saved-locally"
-  },
-  {
     "timestamp_utc": "2026-11-19T18:28:10.466243+00:00",
     "mode": "full",
     "offline": false,
@@ -1041,6 +1021,43 @@
   },
   {
     "timestamp_utc": "2026-12-03T19:52:03.102471+00:00",
+    "mode": "full",
+    "offline": false,
+    "ingestion_mode": "live-web",
+    "signals_collected": 17,
+    "llm_usage": {
+      "gemini": 6,
+      "groq": 0,
+      "deterministic": 65
+    },
+    "site_stats": {
+      "comparison_pages": 42,
+      "alternatives_pages": 28,
+      "redirect_pages": 28,
+      "total_indexable_urls": 76
+    },
+    "product_compiled": "products/zero-cost-stack-blueprint.md",
+    "product_count": 4,
+    "newsletter_status": "saved-locally",
+    "promotion_stats": {
+      "indexnow_status": "http-403",
+      "websub_status": "http-204",
+      "urls_submitted": 75,
+      "feed_items": 14,
+      "campaigns_generated": 5,
+      "webhooks": {
+        "make_webhook": "not-configured",
+        "discord_webhook": "not-configured",
+        "devto_api": "http-401"
+      },
+      "llms_file": "llms.txt",
+      "rss_feed": "feed.xml",
+      "json_feed": "feed.json",
+      "promotion_hub": "promotions/index.html"
+    }
+  },
+  {
+    "timestamp_utc": "2026-12-04T07:14:07.473601+00:00",
     "mode": "full",
     "offline": false,
     "ingestion_mode": "live-web",
