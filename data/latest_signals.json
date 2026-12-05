@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-05T07:03:57.775432+00:00",
+  "fetched_at": "2026-12-05T18:47:44.657820+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 17,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "NousResearch/hermes-agent — The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 268411,
+      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "url": "https://github.com/stablyai/orca",
+      "score": 158012,
+      "topic": "AI & LLM APIs",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "source": "GitHub",
+      "title": "unslothai/unsloth — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V",
+      "url": "https://github.com/unslothai/unsloth",
+      "score": 81100,
+      "topic": "AI & LLM APIs",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "source": "GitHub",
+      "title": "tangency-labs/solidcraft — SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web,",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "score": 19995,
       "topic": "Automation & Workflows",
-      "summary": "The agent that grows with you"
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP."
     },
     {
       "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 89699,
+      "title": "thesysdev/openui — The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "score": 17996,
       "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "summary": "The Open Standard for Generative UI"
     },
     {
       "source": "GitHub",
-      "title": "BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (o",
-      "url": "https://github.com/BerriAI/litellm",
-      "score": 64518,
+      "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
+      "url": "https://github.com/nightly-labs/openbot",
+      "score": 14528,
       "topic": "AI & LLM APIs",
-      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropi"
+      "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
     },
     {
       "source": "GitHub",
-      "title": "openqodex/openqodex — Open source AI code review for coding agents. A separate reviewer checks every change your",
-      "url": "https://github.com/openqodex/openqodex",
-      "score": 1418,
+      "title": "kody-hq/kody — 🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automat",
+      "url": "https://github.com/kody-hq/kody",
+      "score": 1052,
+      "topic": "Automation & Workflows",
+      "summary": "🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody."
+    },
+    {
+      "source": "GitHub",
+      "title": "gotempsh/temps — AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 4",
+      "url": "https://github.com/gotempsh/temps",
+      "score": 969,
       "topic": "AI & LLM APIs",
-      "summary": "Open source AI code review for coding agents. A separate reviewer checks every change your agent writes before you push, in Claude Code, Codex, Cursor and Cline. No account or key of its own."
+      "summary": "AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with drop-in skills for Claude Code, Codex & OpenCode — deployments, analytics, session rep"
+    },
+    {
+      "source": "GitHub",
+      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
+      "url": "https://github.com/Override92/AiSList",
+      "score": 482,
+      "topic": "AI & LLM APIs",
+      "summary": "Filter list for Ai Slop channels on YouTube"
     },
     {
       "source": "Hacker News",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "score": 852,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (593 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "timmyy123/LLM-Hub — Local LLM, image&video&music generator, run 26b moe models on 8gb phones",
-      "url": "https://github.com/timmyy123/LLM-Hub",
-      "score": 681,
-      "topic": "AI & LLM APIs",
-      "summary": "Local LLM, image&video&music generator, run 26b moe models on 8gb phones"
-    },
-    {
-      "source": "GitHub",
-      "title": "Sxuan-Coder/open-apex-drama — 多端都能看的红果短剧客户端，免登录、免广告、免费，支持真人剧、漫剧、AI短剧等，给你一流的播放体验。支持Windows、MacOS和安卓、IOS多端播放",
-      "url": "https://github.com/Sxuan-Coder/open-apex-drama",
-      "score": 574,
-      "topic": "AI & LLM APIs",
-      "summary": "多端都能看的红果短剧客户端，免登录、免广告、免费，支持真人剧、漫剧、AI短剧等，给你一流的播放体验。支持Windows、MacOS和安卓、IOS多端播放"
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "score": 369,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (169 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "score": 550,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (376 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 477,
-      "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
-    },
-    {
-      "source": "Hacker News",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "score": 455,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (187 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "score": 342,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (192 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "melinhades/Celeste-AI-Diary-Companion-Blog — posting blog and writing diary with madeline from celeste",
-      "url": "https://github.com/melinhades/Celeste-AI-Diary-Companion-Blog",
-      "score": 298,
-      "topic": "AI & LLM APIs",
-      "summary": "posting blog and writing diary with madeline from celeste"
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "score": 269,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (124 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "score": 161,
+      "score": 248,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (84 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (154 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "score": 152,
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "score": 244,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (24 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (167 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "score": 53,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 238,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (192 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "BetterSPICE is a free SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "score": 221,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (11 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (79 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "score": 123,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (45 comments) relevant to developer builders."
     }
   ]
 }
