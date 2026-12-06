@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-06T13:09:22.806283+00:00",
+  "fetched_at": "2026-12-06T18:46:36.330144+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 19,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
       "url": "https://github.com/morluto/rea",
-      "score": 490971,
+      "score": 491250,
       "topic": "Automation & Workflows",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
     },
@@ -16,7 +16,7 @@
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 159402,
+      "score": 159884,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
@@ -24,105 +24,105 @@
       "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 90728,
+      "score": 90985,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
+      "title": "unslothai/unsloth — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V",
+      "url": "https://github.com/unslothai/unsloth",
+      "score": 81575,
+      "topic": "AI & LLM APIs",
+      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "source": "GitHub",
       "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
       "url": "https://github.com/nightly-labs/openbot",
-      "score": 14687,
+      "score": 14754,
       "topic": "AI & LLM APIs",
       "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
     },
     {
       "source": "GitHub",
-      "title": "ersinkoc/phonebox — Turn an old Android phone into a customizable desk panel and touch control deck for Window",
-      "url": "https://github.com/ersinkoc/phonebox",
-      "score": 12746,
+      "title": "kenn-io/msgvault — Archive a lifetime of email and chat. Offline search, analytics, and AI query over your fu",
+      "url": "https://github.com/kenn-io/msgvault",
+      "score": 2233,
       "topic": "AI & LLM APIs",
-      "summary": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 lang"
+      "summary": "Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by SQLite and DuckDB"
     },
     {
       "source": "GitHub",
-      "title": "erkamyaman/unslop-anything — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes",
-      "url": "https://github.com/erkamyaman/unslop-anything",
-      "score": 3133,
+      "title": "Forward-Future/scarlet — Scarlet is an AI video editor for macOS and Windows.",
+      "url": "https://github.com/Forward-Future/scarlet",
+      "score": 1315,
       "topic": "AI & LLM APIs",
-      "summary": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites."
+      "summary": "Scarlet is an AI video editor for macOS and Windows."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "score": 487,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (151 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "qianyiai/KuroCat — KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bon",
-      "url": "https://github.com/qianyiai/KuroCat",
-      "score": 2972,
+      "title": "saasyland/saasyland.com — Open-source TanStack Start SaaS starter kit: Better Auth, Drizzle + Cloudflare D1, Polar b",
+      "url": "https://github.com/saasyland/saasyland.com",
+      "score": 445,
       "topic": "AI & LLM APIs",
-      "summary": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)"
+      "summary": "Open-source TanStack Start SaaS starter kit: Better Auth, Drizzle + Cloudflare D1, Polar billing and licences, Resend email, an admin console, 9 languages and 100% test coverage. The website code of s"
     },
     {
       "source": "Hacker News",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 1152,
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "score": 373,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (760 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "alexsergivan/kwant — Your own team of AI bots in one self-hosted binary: spaces, every account you have, handof",
-      "url": "https://github.com/alexsergivan/kwant",
-      "score": 709,
-      "topic": "AI & LLM APIs",
-      "summary": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. Rus"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "score": 437,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (152 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "score": 390,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (127 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (173 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 280,
+      "score": 370,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (86 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "score": 249,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (56 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "score": 233,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (86 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (117 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 213,
+      "score": 293,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (84 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (107 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "score": 217,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (109 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "score": 171,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (24 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "How fast can *you* break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "score": 55,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (9 comments) relevant to developer builders."
     }
   ]
 }
