@@ -71,6 +71,23 @@ def get_setup_status(project_root: Path, check_gh: bool = True) -> dict[str, Any
     newsletter_ready = bool(newsletter_url) and "your-newsletter-handle" not in newsletter_url
 
     gh_status = _check_gh_auth() if check_gh else {"authenticated": False, "skipped": True}
+    repo_visibility = "unknown"
+    has_pages = False
+    if gh_status.get("authenticated"):
+        base_slug = str(settings.get("base_url", "")).rstrip("/").split("/")[-1] or "zero-cost-income-engine"
+        repo_res = _run_gh(
+            [
+                "api",
+                f"repos/{gh_status['username']}/{base_slug}",
+                "--jq",
+                "[.visibility, (.has_pages|tostring)] | join(\",\")",
+            ]
+        )
+        if repo_res.returncode == 0:
+            parts = repo_res.stdout.decode("utf-8", "replace").strip().split(",", 1)
+            if len(parts) == 2:
+                repo_visibility = parts[0] or "unknown"
+                has_pages = parts[1].lower() == "true"
 
     return {
         "site_name": settings.get("site_name", "StackPulse AI"),
@@ -85,6 +102,8 @@ def get_setup_status(project_root: Path, check_gh: bool = True) -> dict[str, Any
         "featured_sponsor_checkout_url": sponsor_url,
         "newsletter_ready": newsletter_ready,
         "github_cli": gh_status,
+        "repo_visibility": repo_visibility,
+        "has_pages": has_pages,
     }
 
 
@@ -315,6 +334,11 @@ def _print_readable_status(status: dict[str, Any]) -> None:
     print(f"3. Digital Product: {'Ready' if status['digital_product_ready'] else 'Needs your Gumroad/Lemon Squeezy link'}")
     print(f"4. Sponsor Slot   : {'Ready' if status['featured_sponsor_ready'] else 'Needs your Stripe/Lemon Squeezy payment link'}")
     print(f"5. Newsletter     : {'Ready' if status['newsletter_ready'] else 'Optional: add Buttondown handle'}")
+    if status.get("repo_visibility", "unknown") != "unknown":
+        pages_state = "Active" if status.get("has_pages") else "Disabled"
+        print(f"6. Cloud Hosting  : Repo {status['repo_visibility']} | GitHub Pages {pages_state}")
+        if status["repo_visibility"] == "private":
+            print("   [WARNING] Free GitHub Pages requires a PUBLIC repository!")
     if status["placeholder_tools"]:
         print("\nTools still waiting for your affiliate ID:")
         for item in status["placeholder_tools"]:
