@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-06T18:46:36.330144+00:00",
+  "fetched_at": "2026-12-07T07:31:59.338765+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 17,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
       "url": "https://github.com/morluto/rea",
-      "score": 491250,
+      "score": 491750,
       "topic": "Automation & Workflows",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
     },
     {
       "source": "GitHub",
-      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-      "url": "https://github.com/stablyai/orca",
-      "score": 159884,
+      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "url": "https://github.com/openclaw/openclaw",
+      "score": 395757,
       "topic": "AI & LLM APIs",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
     },
     {
       "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 90985,
+      "title": "home-assistant/core — :house_with_garden: Open source home automation that puts local control and privacy first.",
+      "url": "https://github.com/home-assistant/core",
+      "score": 92799,
       "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "summary": ":house_with_garden: Open source home automation that puts local control and privacy first."
     },
     {
       "source": "GitHub",
       "title": "unslothai/unsloth — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V",
       "url": "https://github.com/unslothai/unsloth",
-      "score": 81575,
+      "score": 81805,
       "topic": "AI & LLM APIs",
       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
     },
     {
       "source": "GitHub",
+      "title": "tangency-labs/solidcraft — SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web,",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "score": 20222,
+      "topic": "Automation & Workflows",
+      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP."
+    },
+    {
+      "source": "GitHub",
+      "title": "thesysdev/openui — The Open Standard for Generative UI",
+      "url": "https://github.com/thesysdev/openui",
+      "score": 19706,
+      "topic": "Automation & Workflows",
+      "summary": "The Open Standard for Generative UI"
+    },
+    {
+      "source": "GitHub",
       "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
       "url": "https://github.com/nightly-labs/openbot",
-      "score": 14754,
+      "score": 14894,
       "topic": "AI & LLM APIs",
       "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
     },
     {
       "source": "GitHub",
-      "title": "kenn-io/msgvault — Archive a lifetime of email and chat. Offline search, analytics, and AI query over your fu",
-      "url": "https://github.com/kenn-io/msgvault",
-      "score": 2233,
+      "title": "nexu-io/opengame — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5914,
       "topic": "AI & LLM APIs",
-      "summary": "Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by SQLite and DuckDB"
-    },
-    {
-      "source": "GitHub",
-      "title": "Forward-Future/scarlet — Scarlet is an AI video editor for macOS and Windows.",
-      "url": "https://github.com/Forward-Future/scarlet",
-      "score": 1315,
-      "topic": "AI & LLM APIs",
-      "summary": "Scarlet is an AI video editor for macOS and Windows."
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat"
     },
     {
       "source": "Hacker News",
-      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 487,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (151 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "saasyland/saasyland.com — Open-source TanStack Start SaaS starter kit: Better Auth, Drizzle + Cloudflare D1, Polar b",
-      "url": "https://github.com/saasyland/saasyland.com",
-      "score": 445,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source TanStack Start SaaS starter kit: Better Auth, Drizzle + Cloudflare D1, Polar billing and licences, Resend email, an admin console, 9 languages and 100% test coverage. The website code of s"
-    },
-    {
-      "source": "Hacker News",
-      "title": "LLM UI Smells and How to Avoid Them",
+      "title": "LLM UI smells and how to avoid them",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "score": 373,
+      "score": 904,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (173 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (299 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "score": 370,
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "score": 867,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (117 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (307 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "score": 293,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (107 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "score": 217,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (109 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "score": 171,
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 605,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (24 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (182 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "How fast can *you* break an elliptic curve?",
-      "url": "https://ecdlp.live/",
-      "score": 55,
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "score": 336,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (9 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (89 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "score": 327,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (176 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "score": 275,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (273 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "score": 116,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (78 comments) relevant to developer builders."
     }
   ]
 }
