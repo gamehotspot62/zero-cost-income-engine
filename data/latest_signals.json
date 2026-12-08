@@ -1,120 +1,128 @@
 {
-  "fetched_at": "2026-12-07T19:04:18.334187+00:00",
+  "fetched_at": "2026-12-08T07:13:18.781775+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 14,
+  "signal_count": 15,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
       "url": "https://github.com/morluto/rea",
-      "score": 492364,
+      "score": 492857,
       "topic": "Automation & Workflows",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
     },
     {
       "source": "GitHub",
+      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "url": "https://github.com/openclaw/openclaw",
+      "score": 395834,
+      "topic": "AI & LLM APIs",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
+    },
+    {
+      "source": "GitHub",
+      "title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 269099,
+      "topic": "Automation & Workflows",
+      "summary": "The agent that grows with you"
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 162906,
+      "score": 164465,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 97026,
+      "title": "Comfy-Org/ComfyUI — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes inte",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "score": 150427,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+      "summary": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world."
     },
     {
       "source": "GitHub",
-      "title": "BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (o",
-      "url": "https://github.com/BerriAI/litellm",
-      "score": 64677,
+      "title": "yikart/AiToEarn — Let's use AI to Earn!",
+      "url": "https://github.com/yikart/AiToEarn",
+      "score": 29143,
       "topic": "AI & LLM APIs",
-      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropi"
-    },
-    {
-      "source": "GitHub",
-      "title": "SimplifyJobs/Summer2027-Internships — Summer 2027 software engineering, data science, AI, quant, product management, and hardwar",
-      "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 48576,
-      "topic": "AI & LLM APIs",
-      "summary": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC."
-    },
-    {
-      "source": "GitHub",
-      "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "score": 8415,
-      "topic": "Automation & Workflows",
-      "summary": "Autonomous Hacking Agent for Red Team"
-    },
-    {
-      "source": "GitHub",
-      "title": "webbrain-one/webbrain — Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 ",
-      "url": "https://github.com/webbrain-one/webbrain",
-      "score": 1865,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 "
-    },
-    {
-      "source": "GitHub",
-      "title": "guocong-bincai/ai-interview-guide — AI 应用开发、Agent开发、RAG开发、FDE开发岗位面试宝典 - 二狗子整理",
-      "url": "https://github.com/guocong-bincai/ai-interview-guide",
-      "score": 1052,
-      "topic": "AI & LLM APIs",
-      "summary": "AI 应用开发、Agent开发、RAG开发、FDE开发岗位面试宝典 - 二狗子整理"
+      "summary": "Let's use AI to Earn!"
     },
     {
       "source": "Hacker News",
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
-      "url": "https://www.materia-ui.com/",
-      "score": 593,
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "score": 875,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (116 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (93 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "ROCm/aiter — AI Tensor Engine for ROCm",
+      "url": "https://github.com/ROCm/aiter",
+      "score": 634,
+      "topic": "AI & LLM APIs",
+      "summary": "AI Tensor Engine for ROCm"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "score": 552,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (127 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "Critical Vulnerability Chain in TeamViewer Clients",
       "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "score": 448,
+      "score": 546,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (121 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (148 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 477,
+      "topic": "AI & LLM APIs",
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
-      "title": "So all software is free as in money now?",
-      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-      "score": 327,
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "score": 289,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (264 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "score": 205,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (266 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (98 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Little Snitch 7 is available",
-      "url": "https://www.obdev.at/products/littlesnitch/index.html",
-      "score": 140,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (88 comments) relevant to developer builders."
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://postbirdapp.com/",
+      "score": 49,
+      "topic": "Serverless Databases",
+      "summary": "Trending HN discussion (9 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "GitHub needs collective moderation primitives",
-      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-      "score": 90,
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "score": 26,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (29 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-      "score": 22,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (4 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (21 comments) relevant to developer builders."
     }
   ]
 }
