@@ -1,98 +1,128 @@
 {
-  "fetched_at": "2026-12-09T07:42:12.406444+00:00",
+  "fetched_at": "2026-12-09T18:57:04.021735+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 11,
-  "errors": [
-    "GitHub fetch skipped: HTTP Error 403: rate limit exceeded"
-  ],
+  "signal_count": 17,
+  "errors": [],
   "signals": [
+    {
+      "source": "GitHub",
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 94503,
+      "topic": "Automation & Workflows",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "source": "GitHub",
+      "title": "onyx-dot-app/onyx — Open Source AI Platform - AI Chat with advanced features that works with every LLM",
+      "url": "https://github.com/onyx-dot-app/onyx",
+      "score": 33735,
+      "topic": "AI & LLM APIs",
+      "summary": "Open Source AI Platform - AI Chat with advanced features that works with every LLM"
+    },
+    {
+      "source": "GitHub",
+      "title": "NVIDIA/auto-ontology — Auto Ontology is a Python framework for building semantic, graph-based reasoning layers ov",
+      "url": "https://github.com/NVIDIA/auto-ontology",
+      "score": 19741,
+      "topic": "AI & LLM APIs",
+      "summary": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM "
+    },
+    {
+      "source": "GitHub",
+      "title": "esphome/esphome — ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful ",
+      "url": "https://github.com/esphome/esphome",
+      "score": 12256,
+      "topic": "Automation & Workflows",
+      "summary": "ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems."
+    },
+    {
+      "source": "GitHub",
+      "title": "hashicorp/terraform-mcp-server — The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling ",
+      "url": "https://github.com/hashicorp/terraform-mcp-server",
+      "score": 1565,
+      "topic": "Automation & Workflows",
+      "summary": "The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development."
+    },
     {
       "source": "Hacker News",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 828,
+      "score": 1042,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (557 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (661 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 428,
+      "score": 584,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (148 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (192 comments) relevant to developer builders."
     },
     {
-      "source": "Hacker News",
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "score": 337,
+      "source": "GitHub",
+      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
+      "url": "https://github.com/Override92/AiSList",
+      "score": 493,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (322 comments) relevant to developer builders."
+      "summary": "Filter list for Ai Slop channels on YouTube"
+    },
+    {
+      "source": "GitHub",
+      "title": "marcusquinn/aidevops — Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation fo",
+      "url": "https://github.com/marcusquinn/aidevops",
+      "score": 483,
+      "topic": "AI & LLM APIs",
+      "summary": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools, services, CLI & API stack for speed, securi"
     },
     {
       "source": "Hacker News",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "score": 315,
+      "score": 469,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (118 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "score": 224,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (76 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "score": 158,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (47 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (189 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "I am curious about the anti-AI motivations",
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "score": 434,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (1089 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Theta. The first foundation model of neural networks",
+      "url": "https://weightspacelabs.ai/theta/",
+      "score": 327,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (119 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "score": 270,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (164 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "The-Web-Scraping-Insider/awesome-web-scraping-skills — A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and othe",
+      "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+      "score": 213,
+      "topic": "AI & LLM APIs",
+      "summary": "A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web. Stats refreshed daily."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
       "score": 106,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (216 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
-      "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
-      "score": 56,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (7 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-      "url": "https://www.anthropic.com/legal/aup",
-      "score": 39,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (36 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-      "url": "https://daemonless.io/",
-      "score": 33,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "score": 23,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (74 comments) relevant to developer builders."
     }
   ]
 }
