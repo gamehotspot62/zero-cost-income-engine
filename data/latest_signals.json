@@ -1,128 +1,98 @@
 {
-  "fetched_at": "2026-12-08T18:57:07.433392+00:00",
+  "fetched_at": "2026-12-09T07:42:12.406444+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 15,
-  "errors": [],
+  "signal_count": 11,
+  "errors": [
+    "GitHub fetch skipped: HTTP Error 403: rate limit exceeded"
+  ],
   "signals": [
-    {
-      "source": "GitHub",
-      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-      "url": "https://github.com/stablyai/orca",
-      "score": 166127,
-      "topic": "AI & LLM APIs",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-    },
-    {
-      "source": "GitHub",
-      "title": "supabase/supabase — The Postgres development platform. Supabase gives you a dedicated Postgres database to bui",
-      "url": "https://github.com/supabase/supabase",
-      "score": 116008,
-      "topic": "AI & LLM APIs",
-      "summary": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications."
-    },
-    {
-      "source": "GitHub",
-      "title": "unslothai/unsloth — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V",
-      "url": "https://github.com/unslothai/unsloth",
-      "score": 82469,
-      "topic": "AI & LLM APIs",
-      "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
-    },
-    {
-      "source": "GitHub",
-      "title": "GetStream/Agents — Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for eve",
-      "url": "https://github.com/GetStream/Agents",
-      "score": 8229,
-      "topic": "AI & LLM APIs",
-      "summary": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. So"
-    },
-    {
-      "source": "GitHub",
-      "title": "juspay/xyne-spaces — The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xy",
-      "url": "https://github.com/juspay/xyne-spaces",
-      "score": 838,
-      "topic": "AI & LLM APIs",
-      "summary": "The AI Org-OS — a collaborative platform for humans and agents. Explore: https://spaces.xyne.ai"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "score": 681,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (268 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "magicapple123/ResumeForge — 简历通ResumeForge: a professional resume editor with a local AI workbench — fine-grained layo",
-      "url": "https://github.com/magicapple123/ResumeForge",
-      "score": 469,
-      "topic": "AI & LLM APIs",
-      "summary": "简历通ResumeForge: a professional resume editor with a local AI workbench — fine-grained layout and typography control, a fact ledger that blocks fabrication, multi-format export, plus job tracking, mock"
-    },
-    {
-      "source": "GitHub",
-      "title": "Sagargupta16/awesome-mcp-servers — A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "score": 384,
-      "topic": "AI & LLM APIs",
-      "summary": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "score": 370,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (194 comments) relevant to developer builders."
-    },
     {
       "source": "Hacker News",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "score": 366,
+      "score": 828,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (260 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "sebaandrada-cell/PcapAnalyzer — Free, self-hosted pcap analyzer with 27 problem detectors and AI investigation",
-      "url": "https://github.com/sebaandrada-cell/PcapAnalyzer",
-      "score": 261,
-      "topic": "AI & LLM APIs",
-      "summary": "Free, self-hosted pcap analyzer with 27 problem detectors and AI investigation"
+      "summary": "Trending HN discussion (557 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
-      "score": 250,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (79 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "State of AI 2026 by OpenRouter",
+      "title": "State of AI, 2026",
       "url": "https://openrouter.ai/state-of-ai/2026",
-      "score": 76,
+      "score": 428,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (31 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (148 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "score": 40,
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "score": 337,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (322 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "score": 315,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (118 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "score": 224,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (11 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (76 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "url": "https://github.com/riseandignite/minimail",
-      "score": 9,
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "score": 158,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (0 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (47 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "score": 106,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (216 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
+      "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
+      "score": 56,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (7 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "url": "https://www.anthropic.com/legal/aup",
+      "score": 39,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (36 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+      "url": "https://daemonless.io/",
+      "score": 33,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "score": 23,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (2 comments) relevant to developer builders."
     }
   ]
 }
