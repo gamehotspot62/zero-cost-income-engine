@@ -1,120 +1,120 @@
 {
-  "fetched_at": "2026-12-10T22:17:07.844577+00:00",
+  "fetched_at": "2026-12-11T23:09:11.189864+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 14,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "url": "https://github.com/openclaw/openclaw",
-      "score": 395977,
-      "topic": "AI & LLM APIs",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
-    },
-    {
-      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 172555,
+      "score": 175694,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 98370,
+      "title": "thedotmack/claude-mem — Persistent Context Across Sessions for Every Agent –  Captures everything your agent does ",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "score": 122604,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+      "summary": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla"
     },
     {
       "source": "GitHub",
-      "title": "openai/openai-agents-python — A lightweight, powerful framework for multi-agent workflows",
-      "url": "https://github.com/openai/openai-agents-python",
-      "score": 31141,
-      "topic": "AI & LLM APIs",
-      "summary": "A lightweight, powerful framework for multi-agent workflows"
-    },
-    {
-      "source": "Hacker News",
-      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-      "score": 2774,
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 97015,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (756 comments) relevant to developer builders."
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "Forward-Future/scarlet — Scarlet is an AI video editor for macOS and Windows.",
-      "url": "https://github.com/Forward-Future/scarlet",
-      "score": 1858,
+      "title": "career-ops-hq/career-ops — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 agains",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "score": 87991,
       "topic": "AI & LLM APIs",
-      "summary": "Scarlet is an AI video editor for macOS and Windows."
+      "summary": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat"
     },
     {
       "source": "GitHub",
-      "title": "0sec-labs/0security — Open-source AI security for code, LLMs and dependencies. CLI, web console and CI integrati",
-      "url": "https://github.com/0sec-labs/0security",
-      "score": 1842,
+      "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizabl",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "score": 15259,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source AI security for code, LLMs and dependencies. CLI, web console and CI integrations."
+      "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
     },
     {
       "source": "Hacker News",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "score": 1015,
-      "topic": "Cloud Hosting & Edge",
-      "summary": "Trending HN discussion (625 comments) relevant to developer builders."
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "score": 1730,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (849 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "hackerai-tech/hackerai — Find and fix vulnerabilities by chatting with AI",
-      "url": "https://github.com/hackerai-tech/hackerai",
-      "score": 878,
+      "title": "NPC-Worldwide/npcpy — The python library for research and development in NLP, multimodal LLMs, Agents, ML, Knowl",
+      "url": "https://github.com/NPC-Worldwide/npcpy",
+      "score": 1539,
       "topic": "AI & LLM APIs",
-      "summary": "Find and fix vulnerabilities by chatting with AI"
+      "summary": "The python library for research and development in NLP, multimodal LLMs, Agents, ML, Knowledge Graphs, and more."
+    },
+    {
+      "source": "Hacker News",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "score": 886,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (509 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "score": 832,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (166 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
       "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
       "url": "https://github.com/Override92/AiSList",
-      "score": 496,
+      "score": 498,
       "topic": "AI & LLM APIs",
       "summary": "Filter list for Ai Slop channels on YouTube"
     },
     {
-      "source": "Hacker News",
-      "title": "Worst. Car Rental. Ever.",
-      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
-      "score": 396,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (163 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "score": 324,
+      "source": "GitHub",
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 479,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (193 comments) relevant to developer builders."
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-      "score": 295,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (173 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "GitLab Pushes a Prompt Injection to Every Instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "score": 234,
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "score": 403,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (114 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (190 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "score": 154,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (35 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "score": 96,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (32 comments) relevant to developer builders."
     }
   ]
 }
