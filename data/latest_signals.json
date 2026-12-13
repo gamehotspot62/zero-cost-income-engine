@@ -1,72 +1,64 @@
 {
-  "fetched_at": "2026-12-12T21:53:53.576281+00:00",
+  "fetched_at": "2026-12-13T21:12:18.735060+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 14,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "url": "https://github.com/openclaw/openclaw",
-      "score": 396070,
+      "title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 271588,
+      "topic": "Automation & Workflows",
+      "summary": "The agent that grows with you"
+    },
+    {
+      "source": "GitHub",
+      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "url": "https://github.com/stablyai/orca",
+      "score": 179465,
       "topic": "AI & LLM APIs",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "source": "GitHub",
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 101867,
+      "topic": "AI & LLM APIs",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 98077,
+      "score": 99153,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "nightly-labs/openbot — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok w",
-      "url": "https://github.com/nightly-labs/openbot",
-      "score": 16504,
+      "title": "wangzan101/Mika — An on-device AI agent for Android that operates apps and the web to get things done for yo",
+      "url": "https://github.com/wangzan101/Mika",
+      "score": 11355,
       "topic": "AI & LLM APIs",
-      "summary": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration."
+      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you."
     },
     {
       "source": "GitHub",
-      "title": "erkamyaman/unslop-anything — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes",
-      "url": "https://github.com/erkamyaman/unslop-anything",
-      "score": 3706,
-      "topic": "AI & LLM APIs",
-      "summary": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites."
+      "title": "kirodotdev/KiroCrew — A persistent workspace for development work that self-improves and continues beyond one se",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "score": 5338,
+      "topic": "Automation & Workflows",
+      "summary": "A persistent workspace for development work that self-improves and continues beyond one session."
     },
     {
       "source": "GitHub",
-      "title": "23blocks-OS/ai-maestro — Run a company of AI agents and people, from anywhere. Agents with memory, an inbox and a s",
-      "url": "https://github.com/23blocks-OS/ai-maestro",
-      "score": 872,
+      "title": "0xShug0/audio.cpp — An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, ",
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "score": 4776,
       "topic": "AI & LLM APIs",
-      "summary": "Run a company of AI agents and people, from anywhere. Agents with memory, an inbox and a schedule, across your computers and your phone. Claude Code, Codex, Grok Build or any terminal agent."
-    },
-    {
-      "source": "GitHub",
-      "title": "Developing-Gamer/agent-sim — MacOS & iOS simulators for AI agents, on Linux VMs (No GPU).",
-      "url": "https://github.com/Developing-Gamer/agent-sim",
-      "score": 727,
-      "topic": "AI & LLM APIs",
-      "summary": "MacOS & iOS simulators for AI agents, on Linux VMs (No GPU)."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "score": 659,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (190 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
-      "url": "https://github.com/Override92/AiSList",
-      "score": 499,
-      "topic": "AI & LLM APIs",
-      "summary": "Filter list for Ai Slop channels on YouTube"
+      "summary": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependenc"
     },
     {
       "source": "GitHub",
@@ -78,51 +70,51 @@
     },
     {
       "source": "Hacker News",
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "score": 376,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (373 comments) relevant to developer builders."
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "score": 173,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (151 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "score": 198,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (43 comments) relevant to developer builders."
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "score": 129,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (26 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "score": 196,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "score": 102,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (40 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (31 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "A Brain Tumor Patient's Journey",
-      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-      "score": 30,
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "score": 48,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (130 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "An FSK radio on a tiny open-source chip",
+      "url": "https://zerotoasiccourse.com/fsk-radio/",
+      "score": 41,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (3 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "TldrTLS: TLS in Plain English",
+      "url": "https://tldrtls.com/",
+      "score": 4,
       "topic": "AI & LLM APIs",
       "summary": "Trending HN discussion (0 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude Ultra Plan now only 10x Pro",
-      "url": "https://claude.com/pricing",
-      "score": 24,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (9 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "url": "https://github.com/tuct/alpstuga-esphome",
-      "score": 20,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (5 comments) relevant to developer builders."
     }
   ]
 }
