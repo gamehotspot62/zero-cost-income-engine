@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-13T21:12:18.735060+00:00",
+  "fetched_at": "2026-12-15T01:11:53.451414+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 14,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "NousResearch/hermes-agent — The agent that grows with you",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 271588,
+      "score": 272306,
       "topic": "Automation & Workflows",
       "summary": "The agent that grows with you"
     },
@@ -16,7 +16,7 @@
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 179465,
+      "score": 182977,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
@@ -24,41 +24,65 @@
       "source": "GitHub",
       "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
       "url": "https://github.com/heygen-com/hyperframes",
-      "score": 101867,
+      "score": 104240,
       "topic": "AI & LLM APIs",
       "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 99153,
-      "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
-    },
-    {
-      "source": "GitHub",
-      "title": "wangzan101/Mika — An on-device AI agent for Android that operates apps and the web to get things done for yo",
-      "url": "https://github.com/wangzan101/Mika",
-      "score": 11355,
+      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
+      "url": "https://github.com/openbot-hub/openbot",
+      "score": 16961,
       "topic": "AI & LLM APIs",
-      "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you."
+      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
     },
     {
       "source": "GitHub",
-      "title": "kirodotdev/KiroCrew — A persistent workspace for development work that self-improves and continues beyond one se",
-      "url": "https://github.com/kirodotdev/KiroCrew",
-      "score": 5338,
+      "title": "yc-software/qm — Multiplayer agent harness for teams",
+      "url": "https://github.com/yc-software/qm",
+      "score": 16629,
       "topic": "Automation & Workflows",
-      "summary": "A persistent workspace for development work that self-improves and continues beyond one session."
+      "summary": "Multiplayer agent harness for teams"
     },
     {
       "source": "GitHub",
-      "title": "0xShug0/audio.cpp — An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, ",
-      "url": "https://github.com/0xShug0/audio.cpp",
-      "score": 4776,
+      "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizabl",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "score": 15772,
       "topic": "AI & LLM APIs",
-      "summary": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependenc"
+      "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
+    },
+    {
+      "source": "Hacker News",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "score": 1861,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (802 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "score": 1010,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (954 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "Sagargupta16/awesome-mcp-servers — A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+      "score": 541,
+      "topic": "AI & LLM APIs",
+      "summary": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "score": 513,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (640 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
@@ -70,51 +94,35 @@
     },
     {
       "source": "Hacker News",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "score": 173,
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "score": 399,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (151 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (205 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "score": 129,
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "score": 158,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (44 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "score": 155,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (26 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (15 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "score": 102,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (31 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "score": 48,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (130 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "An FSK radio on a tiny open-source chip",
-      "url": "https://zerotoasiccourse.com/fsk-radio/",
-      "score": 41,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (3 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "TldrTLS: TLS in Plain English",
-      "url": "https://tldrtls.com/",
-      "score": 4,
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "score": 32,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (0 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (5 comments) relevant to developer builders."
     }
   ]
 }
