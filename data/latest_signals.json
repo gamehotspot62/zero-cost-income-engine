@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-16T02:07:39.259996+00:00",
+  "fetched_at": "2026-12-16T16:57:07.451564+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 17,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
       "url": "https://github.com/morluto/rea",
-      "score": 500654,
+      "score": 501556,
       "topic": "Automation & Workflows",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
     },
     {
       "source": "GitHub",
-      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-      "url": "https://github.com/stablyai/orca",
-      "score": 186217,
+      "title": "n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 214344,
       "topic": "AI & LLM APIs",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
     },
     {
       "source": "GitHub",
-      "title": "manaflow-ai/cmux — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI codin",
-      "url": "https://github.com/manaflow-ai/cmux",
-      "score": 29200,
-      "topic": "AI & LLM APIs",
-      "summary": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
-    },
-    {
-      "source": "GitHub",
-      "title": "NVIDIA/Megatron-LM — Framework for distributed pre-training and post-training of generative AI models.",
-      "url": "https://github.com/NVIDIA/Megatron-LM",
-      "score": 18781,
-      "topic": "AI & LLM APIs",
-      "summary": "Framework for distributed pre-training and post-training of generative AI models."
-    },
-    {
-      "source": "GitHub",
-      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
-      "url": "https://github.com/openbot-hub/openbot",
-      "score": 17210,
-      "topic": "AI & LLM APIs",
-      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
-    },
-    {
-      "source": "GitHub",
-      "title": "anbeime/skill — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Ski",
-      "url": "https://github.com/anbeime/skill",
-      "score": 10480,
-      "topic": "AI & LLM APIs",
-      "summary": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curate"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "score": 1801,
+      "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "score": 17478,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (920 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "iAmCorey/Wake — All your AI agent sessions in one place — browse, search, resume. Rust + GPUI.",
-      "url": "https://github.com/iAmCorey/Wake",
-      "score": 1623,
-      "topic": "AI & LLM APIs",
-      "summary": "All your AI agent sessions in one place — browse, search, resume. Rust + GPUI."
-    },
-    {
-      "source": "GitHub",
-      "title": "sunwenzhe-git/atlas — Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas",
-      "url": "https://github.com/sunwenzhe-git/atlas",
-      "score": 428,
-      "topic": "AI & LLM APIs",
-      "summary": "Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas-project-harness)."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "score": 331,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (114 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "An Open Letter and Public Petition to the United States Congress",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "score": 246,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (88 comments) relevant to developer builders."
+      "summary": "Autonomous Hacking Agent for Red Team"
     },
     {
       "source": "Hacker News",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 197,
+      "score": 553,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (65 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (163 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "liujh0729-jpg/AI-enterprise-OEM — 项目简介：AI企业服务，包括Agent、营销、内容创作、CRM、OA、BI、RPA、邮箱、OKR等，支持财税、供销网络、法律服务、智库、物流、灵活用工、跨境出海等。支持SNS商务人",
+      "url": "https://github.com/liujh0729-jpg/AI-enterprise-OEM",
+      "score": 538,
+      "topic": "AI & LLM APIs",
+      "summary": "项目简介：AI企业服务，包括Agent、营销、内容创作、CRM、OA、BI、RPA、邮箱、OKR等，支持财税、供销网络、法律服务、智库、物流、灵活用工、跨境出海等。支持SNS商务人脉挖掘，大数据挖掘。"
+    },
+    {
+      "source": "GitHub",
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 479,
+      "topic": "AI & LLM APIs",
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+    },
+    {
+      "source": "GitHub",
+      "title": "micro/mu — A personal AI studio",
+      "url": "https://github.com/micro/mu",
+      "score": 445,
+      "topic": "AI & LLM APIs",
+      "summary": "A personal AI studio"
+    },
+    {
+      "source": "GitHub",
+      "title": "acryldev/acryl — ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them",
+      "url": "https://github.com/acryldev/acryl",
+      "score": 405,
+      "topic": "Cloud Hosting & Edge",
+      "summary": "ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with any coding agent inside, run them as desktop, web, cli-tui or deploy to cloud, share them as Blends. Eve"
     },
     {
       "source": "Hacker News",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "score": 169,
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "score": 403,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (103 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (247 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "canyongbs/advisingapp — Advising App® by Canyon GBS® is an AI-powered conversational assistant for staff, student ",
+      "url": "https://github.com/canyongbs/advisingapp",
+      "score": 340,
+      "topic": "AI & LLM APIs",
+      "summary": "Advising App® by Canyon GBS® is an AI-powered conversational assistant for staff, student success platform, and recruitment CRM designed specifically for colleges and universities to enhance student e"
     },
     {
       "source": "Hacker News",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "score": 146,
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "score": 175,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (30 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (54 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "score": 75,
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 166,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (124 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (76 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "score": 139,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (35 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 113,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (37 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "score": 49,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (28 comments) relevant to developer builders."
     }
   ]
 }
