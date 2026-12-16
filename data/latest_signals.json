@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-15T01:11:53.451414+00:00",
+  "fetched_at": "2026-12-16T02:07:39.259996+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "NousResearch/hermes-agent — The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 272306,
+      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
+      "url": "https://github.com/morluto/rea",
+      "score": 500654,
       "topic": "Automation & Workflows",
-      "summary": "The agent that grows with you"
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
     },
     {
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 182977,
+      "score": 186217,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 104240,
+      "title": "manaflow-ai/cmux — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI codin",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "score": 29200,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+      "summary": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
+    },
+    {
+      "source": "GitHub",
+      "title": "NVIDIA/Megatron-LM — Framework for distributed pre-training and post-training of generative AI models.",
+      "url": "https://github.com/NVIDIA/Megatron-LM",
+      "score": 18781,
+      "topic": "AI & LLM APIs",
+      "summary": "Framework for distributed pre-training and post-training of generative AI models."
     },
     {
       "source": "GitHub",
       "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
       "url": "https://github.com/openbot-hub/openbot",
-      "score": 16961,
+      "score": 17210,
       "topic": "AI & LLM APIs",
       "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
     },
     {
       "source": "GitHub",
-      "title": "yc-software/qm — Multiplayer agent harness for teams",
-      "url": "https://github.com/yc-software/qm",
-      "score": 16629,
+      "title": "anbeime/skill — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Ski",
+      "url": "https://github.com/anbeime/skill",
+      "score": 10480,
+      "topic": "AI & LLM APIs",
+      "summary": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curate"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "score": 1801,
       "topic": "Automation & Workflows",
-      "summary": "Multiplayer agent harness for teams"
+      "summary": "Trending HN discussion (920 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "CopilotKit/OpenBot — The open, self-hostable alternative to closed AI bots. Production-ready, fully customizabl",
-      "url": "https://github.com/CopilotKit/OpenBot",
-      "score": 15772,
+      "title": "iAmCorey/Wake — All your AI agent sessions in one place — browse, search, resume. Rust + GPUI.",
+      "url": "https://github.com/iAmCorey/Wake",
+      "score": 1623,
       "topic": "AI & LLM APIs",
-      "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool."
-    },
-    {
-      "source": "Hacker News",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 1861,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (802 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
-      "score": 1010,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (954 comments) relevant to developer builders."
+      "summary": "All your AI agent sessions in one place — browse, search, resume. Rust + GPUI."
     },
     {
       "source": "GitHub",
-      "title": "Sagargupta16/awesome-mcp-servers — A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "score": 541,
+      "title": "sunwenzhe-git/atlas — Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas",
+      "url": "https://github.com/sunwenzhe-git/atlas",
+      "score": 428,
       "topic": "AI & LLM APIs",
-      "summary": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources"
+      "summary": "Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas-project-harness)."
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "score": 513,
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "score": 331,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (640 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 479,
-      "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+      "summary": "Trending HN discussion (114 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 399,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (205 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Technical Review at Oxide",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "score": 158,
+      "title": "An Open Letter and Public Petition to the United States Congress",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "score": 246,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (44 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (88 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "score": 155,
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "score": 197,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (15 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (65 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "LLM Memory Calculator",
-      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "score": 32,
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "score": 169,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (5 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (103 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "score": 146,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (30 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "score": 75,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (124 comments) relevant to developer builders."
     }
   ]
 }
