@@ -1,48 +1,88 @@
 {
-  "fetched_at": "2026-12-16T16:57:07.451564+00:00",
+  "fetched_at": "2026-12-16T23:54:26.930323+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 17,
+  "signal_count": 19,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
-      "url": "https://github.com/morluto/rea",
-      "score": 501556,
-      "topic": "Automation & Workflows",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
-    },
-    {
-      "source": "GitHub",
-      "title": "n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
-      "url": "https://github.com/n8n-io/n8n",
-      "score": 214344,
+      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "url": "https://github.com/stablyai/orca",
+      "score": 188763,
       "topic": "AI & LLM APIs",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "score": 17478,
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 108525,
+      "topic": "AI & LLM APIs",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
+      "source": "GitHub",
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 102946,
       "topic": "Automation & Workflows",
-      "summary": "Autonomous Hacking Agent for Red Team"
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "source": "GitHub",
+      "title": "manaflow-ai/cmux — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI codin",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "score": 29215,
+      "topic": "AI & LLM APIs",
+      "summary": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
+    },
+    {
+      "source": "GitHub",
+      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
+      "url": "https://github.com/openbot-hub/openbot",
+      "score": 17464,
+      "topic": "AI & LLM APIs",
+      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
     },
     {
       "source": "Hacker News",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "score": 553,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (163 comments) relevant to developer builders."
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 2028,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (460 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "liujh0729-jpg/AI-enterprise-OEM — 项目简介：AI企业服务，包括Agent、营销、内容创作、CRM、OA、BI、RPA、邮箱、OKR等，支持财税、供销网络、法律服务、智库、物流、灵活用工、跨境出海等。支持SNS商务人",
-      "url": "https://github.com/liujh0729-jpg/AI-enterprise-OEM",
-      "score": 538,
+      "title": "kody-hq/kody — 🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automat",
+      "url": "https://github.com/kody-hq/kody",
+      "score": 1079,
+      "topic": "Automation & Workflows",
+      "summary": "🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody."
+    },
+    {
+      "source": "GitHub",
+      "title": "pipelab-org/pipelock — Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP,",
+      "url": "https://github.com/pipelab-org/pipelock",
+      "score": 1059,
       "topic": "AI & LLM APIs",
-      "summary": "项目简介：AI企业服务，包括Agent、营销、内容创作、CRM、OA、BI、RPA、邮箱、OKR等，支持财税、供销网络、法律服务、智库、物流、灵活用工、跨境出海等。支持SNS商务人脉挖掘，大数据挖掘。"
+      "summary": "Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection, and emits mediator-signed action rec"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "score": 619,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (295 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Own Your Phone Initiative",
+      "url": "https://www.ownyourphone.org/",
+      "score": 552,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (179 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
@@ -53,76 +93,36 @@
       "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
-      "source": "GitHub",
-      "title": "micro/mu — A personal AI studio",
-      "url": "https://github.com/micro/mu",
-      "score": 445,
-      "topic": "AI & LLM APIs",
-      "summary": "A personal AI studio"
-    },
-    {
-      "source": "GitHub",
-      "title": "acryldev/acryl — ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them",
-      "url": "https://github.com/acryldev/acryl",
-      "score": 405,
-      "topic": "Cloud Hosting & Edge",
-      "summary": "ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with any coding agent inside, run them as desktop, web, cli-tui or deploy to cloud, share them as Blends. Eve"
-    },
-    {
-      "source": "Hacker News",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "score": 403,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (247 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "canyongbs/advisingapp — Advising App® by Canyon GBS® is an AI-powered conversational assistant for staff, student ",
-      "url": "https://github.com/canyongbs/advisingapp",
-      "score": 340,
-      "topic": "AI & LLM APIs",
-      "summary": "Advising App® by Canyon GBS® is an AI-powered conversational assistant for staff, student success platform, and recruitment CRM designed specifically for colleges and universities to enhance student e"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 175,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (54 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 166,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (76 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "score": 139,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (35 comments) relevant to developer builders."
-    },
-    {
       "source": "Hacker News",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 113,
+      "score": 410,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (37 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (106 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "score": 49,
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "score": 393,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (28 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (302 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 340,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (153 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "score": 199,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (81 comments) relevant to developer builders."
     }
   ]
 }
