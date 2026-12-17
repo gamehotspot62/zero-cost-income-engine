@@ -1,88 +1,80 @@
 {
-  "fetched_at": "2026-12-16T23:54:26.930323+00:00",
+  "fetched_at": "2026-12-17T12:43:59.029979+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 19,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
+      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
+      "url": "https://github.com/morluto/rea",
+      "score": 502412,
+      "topic": "Automation & Workflows",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 188763,
+      "score": 190875,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 108525,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-    },
-    {
-      "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 102946,
+      "score": 103480,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "manaflow-ai/cmux — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI codin",
-      "url": "https://github.com/manaflow-ai/cmux",
-      "score": 29215,
+      "title": "sandbox-quantum/switch — Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude C",
+      "url": "https://github.com/sandbox-quantum/switch",
+      "score": 5424,
       "topic": "AI & LLM APIs",
-      "summary": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
-    },
-    {
-      "source": "GitHub",
-      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
-      "url": "https://github.com/openbot-hub/openbot",
-      "score": 17464,
-      "topic": "AI & LLM APIs",
-      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
+      "summary": "Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Bring Claude Code, Codex, Gemini (Antigravity), Cursor, GitHub Copilot or your own agent on any model, and connect them to G"
     },
     {
       "source": "Hacker News",
       "title": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
-      "score": 2028,
+      "score": 3413,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (460 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "kody-hq/kody — 🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automat",
-      "url": "https://github.com/kody-hq/kody",
-      "score": 1079,
-      "topic": "Automation & Workflows",
-      "summary": "🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody."
-    },
-    {
-      "source": "GitHub",
-      "title": "pipelab-org/pipelock — Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP,",
-      "url": "https://github.com/pipelab-org/pipelock",
-      "score": 1059,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection, and emits mediator-signed action rec"
+      "summary": "Trending HN discussion (829 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 619,
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "score": 1822,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (701 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "hydra-db/open-glean — An open-source AI platform for knowledge work. Connect your apps, find answers, and get wo",
+      "url": "https://github.com/hydra-db/open-glean",
+      "score": 1613,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (295 comments) relevant to developer builders."
+      "summary": "An open-source AI platform for knowledge work. Connect your apps, find answers, and get work done."
     },
     {
       "source": "Hacker News",
-      "title": "Own Your Phone Initiative",
-      "url": "https://www.ownyourphone.org/",
-      "score": 552,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (179 comments) relevant to developer builders."
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 540,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (142 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "score": 534,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (223 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
@@ -93,36 +85,44 @@
       "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
-      "source": "Hacker News",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 410,
+      "source": "GitHub",
+      "title": "CatCatUncle/AijentraWork — 艾景特工作（又称艾景特办公）Aijentra Work · 原 OpenWorkBuddy｜本地 AI 办公智能体，交付可编辑的 PPT、Word、Excel，支持企业私有化部署与",
+      "url": "https://github.com/CatCatUncle/AijentraWork",
+      "score": 468,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (106 comments) relevant to developer builders."
+      "summary": "艾景特工作（又称艾景特办公）Aijentra Work · 原 OpenWorkBuddy｜本地 AI 办公智能体，交付可编辑的 PPT、Word、Excel，支持企业私有化部署与商业授权 · Self-hosted AI office agent"
     },
     {
       "source": "Hacker News",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "score": 393,
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "score": 345,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (302 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 340,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (153 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (91 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "score": 199,
+      "score": 330,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (81 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (121 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "codemie-ai/codemie-code — AI Run CodeMie CLI with analytics capabilities",
+      "url": "https://github.com/codemie-ai/codemie-code",
+      "score": 318,
+      "topic": "AI & LLM APIs",
+      "summary": "AI Run CodeMie CLI with analytics capabilities"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "score": 224,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (98 comments) relevant to developer builders."
     }
   ]
 }
