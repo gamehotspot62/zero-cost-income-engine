@@ -1,14 +1,22 @@
 {
-  "fetched_at": "2026-12-18T12:21:58.617281+00:00",
+  "fetched_at": "2026-12-18T21:46:51.783961+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 18,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
+      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
+      "url": "https://github.com/morluto/rea",
+      "score": 503905,
+      "topic": "Automation & Workflows",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 193600,
+      "score": 194338,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
@@ -16,113 +24,105 @@
       "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 104453,
+      "score": 104838,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "unclecode/crawl4ai — Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. ",
-      "url": "https://github.com/unclecode/crawl4ai",
-      "score": 89145,
+      "title": "kubernetes-sigs/agent-sandbox — agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal fo",
+      "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+      "score": 4949,
       "topic": "AI & LLM APIs",
-      "summary": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe"
-    },
-    {
-      "source": "GitHub",
-      "title": "mastra-ai/mastra — Mastra is the modern TypeScript framework for AI-powered applications and agents.",
-      "url": "https://github.com/mastra-ai/mastra",
-      "score": 30268,
-      "topic": "AI & LLM APIs",
-      "summary": "Mastra is the modern TypeScript framework for AI-powered applications and agents."
-    },
-    {
-      "source": "GitHub",
-      "title": "nexu-io/opengame — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding a",
-      "url": "https://github.com/nexu-io/opengame",
-      "score": 7184,
-      "topic": "AI & LLM APIs",
-      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat"
-    },
-    {
-      "source": "GitHub",
-      "title": "boxlite-ai/boxlite — The micro-VM for AI agents — light enough to embed on your laptop, elastic enough to power",
-      "url": "https://github.com/boxlite-ai/boxlite",
-      "score": 2769,
-      "topic": "AI & LLM APIs",
-      "summary": "The micro-VM for AI agents — light enough to embed on your laptop, elastic enough to power an agentic cloud."
+      "summary": "agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL)."
     },
     {
       "source": "Hacker News",
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "score": 611,
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "score": 624,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (360 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn",
-      "score": 497,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (170 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "1Password autofill leaked name, email and partial card numbers",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-      "score": 494,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (244 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (202 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 479,
+      "title": "martian56/redcell — AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kal",
+      "url": "https://github.com/martian56/redcell",
+      "score": 528,
       "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+      "summary": "AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph plan/act engine, provider-agnostic models via LiteLLM, PDF/JSON/SA"
+    },
+    {
+      "source": "GitHub",
+      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
+      "url": "https://github.com/Override92/AiSList",
+      "score": 513,
+      "topic": "AI & LLM APIs",
+      "summary": "Filter list for Ai Slop channels on YouTube"
     },
     {
       "source": "Hacker News",
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "url": "https://blog.magnolia-ca.eu/hello/",
-      "score": 393,
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "score": 493,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (420 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "score": 428,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (164 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "ThinkParQ/beegfs — Public repository for the BeeGFS Parallel File System",
+      "url": "https://github.com/ThinkParQ/beegfs",
+      "score": 245,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (50 comments) relevant to developer builders."
+      "summary": "Public repository for the BeeGFS Parallel File System"
+    },
+    {
+      "source": "GitHub",
+      "title": "Changan-Su/Forsion — Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and",
+      "url": "https://github.com/Changan-Su/Forsion",
+      "score": 238,
+      "topic": "AI & LLM APIs",
+      "summary": "Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and AI working on it with you."
     },
     {
       "source": "Hacker News",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "score": 348,
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "score": 127,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (22 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "score": 99,
       "topic": "AI & LLM APIs",
       "summary": "Trending HN discussion (146 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Pangram Bounty Claimed",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "score": 243,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (186 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "Sarthzk/internship-tracker — Auto-updated tech internships in India from 160+ company career pages, with Telegram alert",
-      "url": "https://github.com/Sarthzk/internship-tracker",
-      "score": 229,
-      "topic": "Automation & Workflows",
-      "summary": "Auto-updated tech internships in India from 160+ company career pages, with Telegram alerts. Serverless on GitHub Actions."
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "score": 50,
+      "topic": "Serverless Databases",
+      "summary": "Trending HN discussion (36 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "score": 150,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (73 comments) relevant to developer builders."
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "score": 44,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (4 comments) relevant to developer builders."
     }
   ]
 }
