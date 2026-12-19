@@ -1,0 +1,107 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "StackPulse AI",
+  "home_page_url": "https://gamehotspot62.github.io/zero-cost-income-engine/",
+  "feed_url": "https://gamehotspot62.github.io/zero-cost-income-engine/feed.json",
+  "description": "Autonomous Zero-Cost Developer Stack & Free-Tier Intelligence",
+  "items": [
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/newsletter/latest-issue.html#2026-12-19",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/newsletter/latest-issue.html",
+      "title": "The Lobster Way: AI That Actually Does Real Work",
+      "content_text": "Meet OpenClaw, the open-source agent disrupting web automation by executing complex tasks across any OS and platform. Solo founders are already leveraging its raw execution power to build zero-overhead digital empires. Deploy OpenClaw to automate high-ticket business operations for local clients at zero marginal cost. Connect these autonomous workflows directly to n8n automation and pocket lucrative affiliate commissions while scaling your new agency.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/products/index.html#2026-12-19",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/products/index.html",
+      "title": "2026 Zero-Cost Cloud & AI Stack Blueprints + Free Cheat Sheet",
+      "content_text": "Download the free 2026 Developer Free-Tier Cheat Sheet or explore GitHub Actions & Make.com AI agent packs.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/google-gemini-api-vs-groq-cloud.html",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/google-gemini-api-vs-groq-cloud.html",
+      "title": "Google Gemini API (AI Studio) vs Groq Cloud API (2026 Free Tier & Pricing Breakdown)",
+      "content_text": "Automated comparison in AI & LLM APIs. Top zero-cost pick: Google Gemini API (AI Studio).",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/google-gemini-api-vs-openrouter.html",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/google-gemini-api-vs-openrouter.html",
+      "title": "Google Gemini API (AI Studio) vs OpenRouter (2026 Free Tier & Pricing Breakdown)",
+      "content_text": "Automated comparison in AI & LLM APIs. Top zero-cost pick: Google Gemini API (AI Studio).",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/google-gemini-api-vs-huggingface-inference.html",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/google-gemini-api-vs-huggingface-inference.html",
+      "title": "Google Gemini API (AI Studio) vs Hugging Face Inference (2026 Free Tier & Pricing Breakdown)",
+      "content_text": "Automated comparison in AI & LLM APIs. Top zero-cost pick: Google Gemini API (AI Studio).",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/groq-cloud-vs-openrouter.html",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/groq-cloud-vs-openrouter.html",
+      "title": "Groq Cloud API vs OpenRouter (2026 Free Tier & Pricing Breakdown)",
+      "content_text": "Automated comparison in AI & LLM APIs. Top zero-cost pick: Groq Cloud API.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/groq-cloud-vs-huggingface-inference.html",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/groq-cloud-vs-huggingface-inference.html",
+      "title": "Groq Cloud API vs Hugging Face Inference (2026 Free Tier & Pricing Breakdown)",
+      "content_text": "Automated comparison in AI & LLM APIs. Top zero-cost pick: Groq Cloud API.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/openrouter-vs-huggingface-inference.html",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/openrouter-vs-huggingface-inference.html",
+      "title": "OpenRouter vs Hugging Face Inference (2026 Free Tier & Pricing Breakdown)",
+      "content_text": "Automated comparison in AI & LLM APIs. Top zero-cost pick: OpenRouter.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/supabase-vs-neon-postgres.html",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/supabase-vs-neon-postgres.html",
+      "title": "Supabase vs Neon Serverless Postgres (2026 Free Tier & Pricing Breakdown)",
+      "content_text": "Automated comparison in Serverless Databases. Top zero-cost pick: Supabase.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/supabase-vs-turso-sqlite.html",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/compare/supabase-vs-turso-sqlite.html",
+      "title": "Supabase vs Turso (libSQL) (2026 Free Tier & Pricing Breakdown)",
+      "content_text": "Automated comparison in Serverless Databases. Top zero-cost pick: Supabase.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://github.com/openclaw/openclaw",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/index.html#signals",
+      "title": "[AI & LLM APIs] openclaw/openclaw \u2014 The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
+      "content_text": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://github.com/stablyai/orca",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/index.html#signals",
+      "title": "[AI & LLM APIs] stablyai/orca \u2014 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "content_text": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://github.com/pbakaus/impeccable",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/index.html#signals",
+      "title": "[AI & LLM APIs] pbakaus/impeccable \u2014 The design vocabulary for your coding agent. Steer with polish and bolder, review with cri",
+      "content_text": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    },
+    {
+      "id": "https://github.com/heygen-com/hyperframes",
+      "url": "https://gamehotspot62.github.io/zero-cost-income-engine/index.html#signals",
+      "title": "[AI & LLM APIs] heygen-com/hyperframes \u2014 Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "content_text": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "date_published": "2026-12-19T21:04:52.351418+00:00"
+    }
+  ]
+}
