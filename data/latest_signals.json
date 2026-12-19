@@ -1,22 +1,30 @@
 {
-  "fetched_at": "2026-12-18T21:46:51.783961+00:00",
+  "fetched_at": "2026-12-19T11:45:45.327283+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 14,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
       "url": "https://github.com/morluto/rea",
-      "score": 503905,
+      "score": 504382,
       "topic": "Automation & Workflows",
       "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
     },
     {
       "source": "GitHub",
+      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "url": "https://github.com/openclaw/openclaw",
+      "score": 396439,
+      "topic": "AI & LLM APIs",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 194338,
+      "score": 195568,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
@@ -24,105 +32,89 @@
       "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 104838,
+      "score": 105300,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "kubernetes-sigs/agent-sandbox — agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal fo",
-      "url": "https://github.com/kubernetes-sigs/agent-sandbox",
-      "score": 4949,
+      "title": "manaflow-ai/cmux — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI codin",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "score": 29243,
       "topic": "AI & LLM APIs",
-      "summary": "agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes  and reinforcement learning (RL)."
+      "summary": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
+    },
+    {
+      "source": "GitHub",
+      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
+      "url": "https://github.com/openbot-hub/openbot",
+      "score": 18038,
+      "topic": "AI & LLM APIs",
+      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
+    },
+    {
+      "source": "GitHub",
+      "title": "lxf746/any-auto-register — Auto-register & manage accounts for ChatGPT, Cursor, Kiro, Grok, Windsurf, Trae & 13+ AI p",
+      "url": "https://github.com/lxf746/any-auto-register",
+      "score": 3490,
+      "topic": "AI & LLM APIs",
+      "summary": "Auto-register & manage accounts for ChatGPT, Cursor, Kiro, Grok, Windsurf, Trae & 13+ AI platforms · Protocol/browser dual-mode · Plugin-based · One-click Mac/Windows desktop app"
+    },
+    {
+      "source": "GitHub",
+      "title": "Zen-Labs-Corp/hatamoto — Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-",
+      "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+      "score": 2116,
+      "topic": "AI & LLM APIs",
+      "summary": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics"
     },
     {
       "source": "Hacker News",
       "title": "Anna's Archive Torrent Swarm Triage",
       "url": "https://project-elyx.github.io/ATor/",
-      "score": 624,
+      "score": 1218,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (202 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "martian56/redcell — AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kal",
-      "url": "https://github.com/martian56/redcell",
-      "score": 528,
-      "topic": "AI & LLM APIs",
-      "summary": "AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph plan/act engine, provider-agnostic models via LiteLLM, PDF/JSON/SA"
-    },
-    {
-      "source": "GitHub",
-      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
-      "url": "https://github.com/Override92/AiSList",
-      "score": 513,
-      "topic": "AI & LLM APIs",
-      "summary": "Filter list for Ai Slop channels on YouTube"
+      "summary": "Trending HN discussion (332 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "score": 493,
+      "score": 721,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (420 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (586 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "score": 428,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (164 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "ThinkParQ/beegfs — Public repository for the BeeGFS Parallel File System",
-      "url": "https://github.com/ThinkParQ/beegfs",
-      "score": 245,
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "score": 577,
       "topic": "Automation & Workflows",
-      "summary": "Public repository for the BeeGFS Parallel File System"
+      "summary": "Trending HN discussion (177 comments) relevant to developer builders."
     },
     {
-      "source": "GitHub",
-      "title": "Changan-Su/Forsion — Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and",
-      "url": "https://github.com/Changan-Su/Forsion",
-      "score": 238,
+      "source": "Hacker News",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 550,
       "topic": "AI & LLM APIs",
-      "summary": "Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and AI working on it with you."
+      "summary": "Trending HN discussion (577 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "M 7.1 – East of Hokkaido, Japan",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
-      "score": 127,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (22 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "score": 99,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (146 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "score": 50,
-      "topic": "Serverless Databases",
-      "summary": "Trending HN discussion (36 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "score": 44,
+      "score": 288,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (4 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (115 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "score": 187,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (21 comments) relevant to developer builders."
     }
   ]
 }
