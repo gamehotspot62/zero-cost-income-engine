@@ -1,72 +1,72 @@
 {
-  "fetched_at": "2026-12-20T11:53:18.610030+00:00",
+  "fetched_at": "2026-12-20T21:21:08.836488+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 18,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
-      "url": "https://github.com/morluto/rea",
-      "score": 505184,
-      "topic": "Automation & Workflows",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
-    },
-    {
-      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 197828,
+      "score": 198681,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
+      "title": "Leonxlnx/taste-skill — Agent skills that give coding agents taste: art direction, reference images and a browser ",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "score": 131650,
+      "topic": "AI & LLM APIs",
+      "summary": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+    },
+    {
+      "source": "GitHub",
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 110973,
+      "topic": "AI & LLM APIs",
+      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
+      "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 106151,
+      "score": 106561,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "router-for-me/EasyCLIProxyAPI — A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents.",
-      "url": "https://github.com/router-for-me/EasyCLIProxyAPI",
-      "score": 4084,
+      "title": "ashbuilds/payload-ai — TypeScript AI plugin for Payload CMS: text, image and voice generation with extensible pro",
+      "url": "https://github.com/ashbuilds/payload-ai",
+      "score": 571,
       "topic": "AI & LLM APIs",
-      "summary": "A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents."
+      "summary": "TypeScript AI plugin for Payload CMS: text, image and voice generation with extensible providers, field-level prompts, access control and rich-text integration."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "score": 565,
+      "topic": "Cloud Hosting & Edge",
+      "summary": "Trending HN discussion (295 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "fathulfahmy/aio-usb-drive — Curated collection of useful programs, OS installers, and rescue tools for a multiboot USB",
-      "url": "https://github.com/fathulfahmy/aio-usb-drive",
-      "score": 2817,
+      "title": "ailev/FPF — FPF (First Principles Framework) Library: methods and pattern languages for open-ended dev",
+      "url": "https://github.com/ailev/FPF",
+      "score": 564,
       "topic": "AI & LLM APIs",
-      "summary": "Curated collection of useful programs, OS installers, and rescue tools for a multiboot USB drive"
+      "summary": "FPF (First Principles Framework) Library: methods and pattern languages for open-ended development and a shared culture of thinking and acting among people and AI agents. Use individual methods or com"
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 2521,
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "score": 492,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (853 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
-      "score": 1953,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (454 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "score": 812,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (371 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (122 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
@@ -78,51 +78,51 @@
     },
     {
       "source": "GitHub",
-      "title": "jahala/tilth — Smart code reading for humans and AI agents. Definitions, callers, dependencies and functi",
-      "url": "https://github.com/jahala/tilth",
-      "score": 361,
+      "title": "AgentSwarms-fyi/agentswarms — Unified Agentic AI and Data Platform",
+      "url": "https://github.com/AgentSwarms-fyi/agentswarms",
+      "score": 318,
       "topic": "AI & LLM APIs",
-      "summary": "Smart code reading for humans and AI agents. Definitions, callers, dependencies and function-level diffs from tree-sitter. One binary, no index. MCP server + CLI. Install: cargo install tilth or npx t"
-    },
-    {
-      "source": "GitHub",
-      "title": "atopos31/llmio — Unified LLM gateway with weighted load balancing, observability & cost tracking. 统一的 LLM 网",
-      "url": "https://github.com/atopos31/llmio",
-      "score": 325,
-      "topic": "AI & LLM APIs",
-      "summary": "Unified LLM gateway with weighted load balancing, observability & cost tracking. 统一的 LLM 网关，提供权重负载均衡、可观测性与费用追踪。"
+      "summary": "Unified Agentic AI and Data Platform"
     },
     {
       "source": "Hacker News",
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "score": 299,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (104 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 211,
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 220,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (48 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (22 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "score": 213,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (478 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "score": 175,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (40 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "The reconstructed Simula 1986 standard is now available",
       "url": "https://news.ycombinator.com/item?id=50929628",
-      "score": 86,
+      "score": 151,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (5 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (19 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "score": 77,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (38 comments) relevant to developer builders."
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "score": 138,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (54 comments) relevant to developer builders."
     }
   ]
 }
