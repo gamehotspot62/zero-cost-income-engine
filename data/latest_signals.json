@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-19T21:04:42.673231+00:00",
+  "fetched_at": "2026-12-20T11:53:18.610030+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 18,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "url": "https://github.com/openclaw/openclaw",
-      "score": 396467,
-      "topic": "AI & LLM APIs",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
+      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
+      "url": "https://github.com/morluto/rea",
+      "score": 505184,
+      "topic": "Automation & Workflows",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
     },
     {
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 196507,
+      "score": 197828,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "pbakaus/impeccable — The design vocabulary for your coding agent. Steer with polish and bolder, review with cri",
-      "url": "https://github.com/pbakaus/impeccable",
-      "score": 128505,
-      "topic": "AI & LLM APIs",
-      "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 106151,
+      "topic": "Automation & Workflows",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your own footage, or create and remake any video with Cl",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 110550,
+      "title": "router-for-me/EasyCLIProxyAPI — A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents.",
+      "url": "https://github.com/router-for-me/EasyCLIProxyAPI",
+      "score": 4084,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+      "summary": "A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents."
     },
     {
       "source": "GitHub",
-      "title": "kriasoft/react-starter-kit — Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and Cloudflare ",
-      "url": "https://github.com/kriasoft/react-starter-kit",
-      "score": 23746,
+      "title": "fathulfahmy/aio-usb-drive — Curated collection of useful programs, OS installers, and rescue tools for a multiboot USB",
+      "url": "https://github.com/fathulfahmy/aio-usb-drive",
+      "score": 2817,
       "topic": "AI & LLM APIs",
-      "summary": "Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and Cloudflare Workers. Production-ready monorepo for building fast web apps."
-    },
-    {
-      "source": "GitHub",
-      "title": "perminder-klair/subwave — Personal internet radio: Agentic AI DJ",
-      "url": "https://github.com/perminder-klair/subwave",
-      "score": 1756,
-      "topic": "AI & LLM APIs",
-      "summary": "Personal internet radio: Agentic AI DJ"
+      "summary": "Curated collection of useful programs, OS installers, and rescue tools for a multiboot USB drive"
     },
     {
       "source": "Hacker News",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "score": 1505,
+      "score": 2521,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (581 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (853 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 1298,
+      "score": 1953,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (353 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (454 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "score": 812,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (371 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "Bndrwe/bob — 3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to",
-      "url": "https://github.com/Bndrwe/bob",
-      "score": 1037,
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 479,
       "topic": "AI & LLM APIs",
-      "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
-      "score": 957,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (293 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 710,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (739 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "score": 520,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (198 comments) relevant to developer builders."
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "GitHub",
-      "title": "nirholas/three.ws — Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D models through a ",
-      "url": "https://github.com/nirholas/three.ws",
-      "score": 310,
+      "title": "jahala/tilth — Smart code reading for humans and AI agents. Definitions, callers, dependencies and functi",
+      "url": "https://github.com/jahala/tilth",
+      "score": 361,
       "topic": "AI & LLM APIs",
-      "summary": "Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D models through a free MCP server and Claude Code plugin, a one-tag Three.js embed, an LLM brain and a Solana wallet."
+      "summary": "Smart code reading for humans and AI agents. Definitions, callers, dependencies and function-level diffs from tree-sitter. One binary, no index. MCP server + CLI. Install: cargo install tilth or npx t"
+    },
+    {
+      "source": "GitHub",
+      "title": "atopos31/llmio — Unified LLM gateway with weighted load balancing, observability & cost tracking. 统一的 LLM 网",
+      "url": "https://github.com/atopos31/llmio",
+      "score": 325,
+      "topic": "AI & LLM APIs",
+      "summary": "Unified LLM gateway with weighted load balancing, observability & cost tracking. 统一的 LLM 网关，提供权重负载均衡、可观测性与费用追踪。"
     },
     {
       "source": "Hacker News",
-      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-      "score": 234,
-      "topic": "Cloud Hosting & Edge",
-      "summary": "Trending HN discussion (67 comments) relevant to developer builders."
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "score": 299,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (104 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Brilliant computer chip Diné weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "score": 83,
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "score": 211,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (48 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "score": 86,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (5 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "score": 77,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (38 comments) relevant to developer builders."
     }
   ]
 }
