@@ -1,74 +1,128 @@
 {
-  "fetched_at": "2026-12-21T14:46:02.925406+00:00",
+  "fetched_at": "2026-12-22T00:17:35.028505+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 8,
-  "errors": [
-    "GitHub fetch skipped: HTTP Error 403: rate limit exceeded"
-  ],
+  "signal_count": 19,
+  "errors": [],
   "signals": [
     {
-      "source": "Hacker News",
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "score": 247,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (79 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "score": 148,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (31 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "OpenAI Voyager announced",
-      "url": "https://openai.com/index/voyager/",
-      "score": 112,
+      "source": "GitHub",
+      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "url": "https://github.com/stablyai/orca",
+      "score": 201989,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (74 comments) relevant to developer builders."
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "source": "GitHub",
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 107751,
+      "topic": "Automation & Workflows",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "source": "GitHub",
+      "title": "ai-openshell/openshell — OpenShell is the safe, private runtime for autonomous AI agents.",
+      "url": "https://github.com/ai-openshell/openshell",
+      "score": 22657,
+      "topic": "AI & LLM APIs",
+      "summary": "OpenShell is the safe, private runtime for autonomous AI agents."
+    },
+    {
+      "source": "GitHub",
+      "title": "kortix-ai/CompanyOS — Kortix CompanyOS – the open-source operating system for the AI-native company. Connect eve",
+      "url": "https://github.com/kortix-ai/CompanyOS",
+      "score": 20945,
+      "topic": "AI & LLM APIs",
+      "summary": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any "
+    },
+    {
+      "source": "GitHub",
+      "title": "kirodotdev/KiroCrew — A persistent workspace for development work that self-improves and continues beyond one se",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "score": 5461,
+      "topic": "Automation & Workflows",
+      "summary": "A persistent workspace for development work that self-improves and continues beyond one session."
+    },
+    {
+      "source": "GitHub",
+      "title": "codeWithNitish01/OpenUltron — Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answer",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "score": 2709,
+      "topic": "AI & LLM APIs",
+      "summary": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter "
+    },
+    {
+      "source": "Hacker News",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "score": 902,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (1064 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "Aletheore/Aletheore — Open-source code intelligence for AI agents and PR review. Scans a repo into evidence-back",
+      "url": "https://github.com/Aletheore/Aletheore",
+      "score": 765,
+      "topic": "AI & LLM APIs",
+      "summary": "Open-source code intelligence for AI agents and PR review. Scans a repo into evidence-backed context: dependency graph, change impact, vulnerabilities, secrets. MCP server, GitHub Action and live dash"
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "score": 511,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (382 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "score": 495,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (124 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "mvalentsev/awesome-free-ai-coding — 📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free t",
+      "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
+      "score": 349,
+      "topic": "AI & LLM APIs",
+      "summary": "📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models."
     },
     {
       "source": "Hacker News",
       "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
       "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "score": 85,
+      "score": 313,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (28 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (119 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Good Rag: Typography details and meticulous typesetting",
-      "url": "https://goodrag.design/",
-      "score": 46,
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "score": 304,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (20 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (38 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Free the Firmware",
-      "url": "https://freethefirmware.org/",
-      "score": 44,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "score": 262,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (16 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (83 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
-      "url": "https://forkscript.com/",
-      "score": 22,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (3 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "I am not afraid for the future of mathematics",
-      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "score": 20,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (8 comments) relevant to developer builders."
+      "title": "Opus 5.6 can't write a tokenizer",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "score": 190,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (43 comments) relevant to developer builders."
     }
   ]
 }
