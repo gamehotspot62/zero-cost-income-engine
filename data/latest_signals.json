@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-22T13:46:14.577829+00:00",
+  "fetched_at": "2026-12-22T22:53:34.917635+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 18,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-      "url": "https://github.com/stablyai/orca",
-      "score": 204076,
-      "topic": "AI & LLM APIs",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-    },
-    {
-      "source": "GitHub",
-      "title": "he-yufeng/CoreCoder — Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works with any L",
-      "url": "https://github.com/he-yufeng/CoreCoder",
-      "score": 2005,
-      "topic": "AI & LLM APIs",
-      "summary": "Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works with any LLM. Think NanoGPT for coding agents. Formerly NanoCoder."
-    },
-    {
-      "source": "GitHub",
-      "title": "bex-co/bex — The open-source Render alternative — AI-native. Git push → build → deploy on your own infr",
-      "url": "https://github.com/bex-co/bex",
-      "score": 1958,
-      "topic": "AI & LLM APIs",
-      "summary": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users."
-    },
-    {
-      "source": "GitHub",
-      "title": "datawhores/OF-Scraper — A completely revamped and redesigned fork with OnlyFans and Fansly support, reimagined fro",
-      "url": "https://github.com/datawhores/OF-Scraper",
-      "score": 1269,
+      "title": "code-yeongyu/oh-my-openagent — OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engine",
+      "url": "https://github.com/code-yeongyu/oh-my-openagent",
+      "score": 71624,
       "topic": "Automation & Workflows",
-      "summary": "A completely revamped and redesigned fork with OnlyFans and Fansly support, reimagined from scratch based on the original onlyfans-scraper."
-    },
-    {
-      "source": "GitHub",
-      "title": "b-editor/beutl — Motion graphics & video compositing software where humans and AI agents edit the same time",
-      "url": "https://github.com/b-editor/beutl",
-      "score": 1260,
-      "topic": "AI & LLM APIs",
-      "summary": "Motion graphics & video compositing software where humans and AI agents edit the same timeline."
-    },
-    {
-      "source": "GitHub",
-      "title": "codelibs/fess — Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web /",
-      "url": "https://github.com/codelibs/fess",
-      "score": 1166,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20+ languages, REST API, and AI/RAG & semantic search. Apache-2.0."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "score": 1007,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (265 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "score": 836,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (255 comments) relevant to developer builders."
+      "summary": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
     },
     {
       "source": "Hacker News",
       "title": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 631,
+      "score": 1225,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (299 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "score": 612,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (256 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "score": 564,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (87 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (502 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "ChanMeng666/archlang — Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned pl",
-      "url": "https://github.com/ChanMeng666/archlang",
-      "score": 457,
+      "title": "hashgraph-online/hol-guard — Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus ",
+      "url": "https://github.com/hashgraph-online/hol-guard",
+      "score": 1169,
       "topic": "AI & LLM APIs",
-      "summary": "Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF) and tells it what's wrong. Open source, MIT."
-    },
-    {
-      "source": "GitHub",
-      "title": "mohitsoni48/TurboLLM — Run any local LLM engine, auto-tuned to your GPU — polished web UI + OpenAI/Anthropic-comp",
-      "url": "https://github.com/mohitsoni48/TurboLLM",
-      "score": 301,
-      "topic": "AI & LLM APIs",
-      "summary": "Run any local LLM engine, auto-tuned to your GPU — polished web UI + OpenAI/Anthropic-compatible API. Point Claude Code at your own machine in one command. No Electron, no Python, offline-first."
+      "summary": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP server"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "score": 249,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 1159,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (234 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 708,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (39 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (389 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "Vxtzq/CrowdGPT — CrowdGPT is an opensource framework that aims to train AI without any datacenters",
+      "url": "https://github.com/Vxtzq/CrowdGPT",
+      "score": 688,
+      "topic": "AI & LLM APIs",
+      "summary": "CrowdGPT is an opensource framework that aims to train AI without any datacenters"
+    },
+    {
+      "source": "GitHub",
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 479,
+      "topic": "AI & LLM APIs",
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
       "title": "Bosch launches official heat pump APIs for local and remote access",
       "url": "https://developer.bosch-homecomfortgroup.com/",
-      "score": 75,
+      "score": 442,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (37 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (236 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "TauCetiProject/TauCeti — An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review",
+      "url": "https://github.com/TauCetiProject/TauCeti",
+      "score": 416,
+      "topic": "AI & LLM APIs",
+      "summary": "An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review, humans write the roadmaps and review rubrics"
+    },
+    {
+      "source": "GitHub",
+      "title": "zeeyado/koassistant.koplugin — A powerful AI assistant integrated into KOReader.",
+      "url": "https://github.com/zeeyado/koassistant.koplugin",
+      "score": 325,
+      "topic": "AI & LLM APIs",
+      "summary": "A powerful AI assistant integrated into KOReader."
+    },
+    {
+      "source": "GitHub",
+      "title": "OpenGigantic/hachi — Hachi is your personal AI Agent built on .og files.",
+      "url": "https://github.com/OpenGigantic/hachi",
+      "score": 251,
+      "topic": "AI & LLM APIs",
+      "summary": "Hachi is your personal AI Agent built on .og files."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "score": 235,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (80 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "NON-OS/microkernel — NØNOS: the private, post-quantum operating system for AI. A Rust capability microkernel wi",
+      "url": "https://github.com/NON-OS/microkernel",
+      "score": 221,
+      "topic": "AI & LLM APIs",
+      "summary": "NØNOS: the private, post-quantum operating system for AI. A Rust capability microkernel with STARK-attested capsules, Lean 4 proofs, amnesic sessions, Nym and Tor by default, local LLMs on the CPU, an"
+    },
+    {
+      "source": "Hacker News",
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "score": 174,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (32 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "score": 163,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (78 comments) relevant to developer builders."
     }
   ]
 }
