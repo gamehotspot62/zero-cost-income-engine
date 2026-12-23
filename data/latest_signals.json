@@ -1,128 +1,120 @@
 {
-  "fetched_at": "2026-12-22T22:53:34.917635+00:00",
+  "fetched_at": "2026-12-23T13:28:13.885536+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 18,
+  "signal_count": 14,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "code-yeongyu/oh-my-openagent — OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engine",
-      "url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "score": 71624,
+      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+      "url": "https://github.com/stablyai/orca",
+      "score": 206960,
+      "topic": "AI & LLM APIs",
+      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+    },
+    {
+      "source": "GitHub",
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your footage, create and remake any video with Claude Co",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 112598,
+      "topic": "AI & LLM APIs",
+      "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+    },
+    {
+      "source": "GitHub",
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 109417,
       "topic": "Automation & Workflows",
-      "summary": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering."
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "source": "GitHub",
+      "title": "twentyhq/twenty — The open alternative to Salesforce, designed for AI.",
+      "url": "https://github.com/twentyhq/twenty",
+      "score": 62624,
+      "topic": "AI & LLM APIs",
+      "summary": "The open alternative to Salesforce, designed for AI."
+    },
+    {
+      "source": "GitHub",
+      "title": "VectifyAI/PageIndex — 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "score": 41419,
+      "topic": "AI & LLM APIs",
+      "summary": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG"
+    },
+    {
+      "source": "GitHub",
+      "title": "KitionAI/kition — Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edite",
+      "url": "https://github.com/KitionAI/kition",
+      "score": 933,
+      "topic": "AI & LLM APIs",
+      "summary": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent"
+    },
+    {
+      "source": "GitHub",
+      "title": "Sagargupta16/awesome-mcp-servers — A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+      "score": 808,
+      "topic": "AI & LLM APIs",
+      "summary": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources"
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "score": 1225,
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "score": 701,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (502 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "hashgraph-online/hol-guard — Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus ",
-      "url": "https://github.com/hashgraph-online/hol-guard",
-      "score": 1169,
-      "topic": "AI & LLM APIs",
-      "summary": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP server"
+      "summary": "Trending HN discussion (250 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "score": 1159,
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "score": 631,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (234 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (69 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "score": 708,
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "score": 249,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (389 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "Vxtzq/CrowdGPT — CrowdGPT is an opensource framework that aims to train AI without any datacenters",
-      "url": "https://github.com/Vxtzq/CrowdGPT",
-      "score": 688,
-      "topic": "AI & LLM APIs",
-      "summary": "CrowdGPT is an opensource framework that aims to train AI without any datacenters"
-    },
-    {
-      "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 479,
-      "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+      "summary": "Trending HN discussion (72 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "score": 442,
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "score": 216,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (132 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "VirtusLab/orca — Deterministic, AI-driven development flows.",
+      "url": "https://github.com/VirtusLab/orca",
+      "score": 213,
+      "topic": "AI & LLM APIs",
+      "summary": "Deterministic, AI-driven development flows."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "score": 102,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (236 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "TauCetiProject/TauCeti — An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review",
-      "url": "https://github.com/TauCetiProject/TauCeti",
-      "score": 416,
-      "topic": "AI & LLM APIs",
-      "summary": "An AIs-welcome Lean library downstream of Mathlib: AI handle the implementation and review, humans write the roadmaps and review rubrics"
-    },
-    {
-      "source": "GitHub",
-      "title": "zeeyado/koassistant.koplugin — A powerful AI assistant integrated into KOReader.",
-      "url": "https://github.com/zeeyado/koassistant.koplugin",
-      "score": 325,
-      "topic": "AI & LLM APIs",
-      "summary": "A powerful AI assistant integrated into KOReader."
-    },
-    {
-      "source": "GitHub",
-      "title": "OpenGigantic/hachi — Hachi is your personal AI Agent built on .og files.",
-      "url": "https://github.com/OpenGigantic/hachi",
-      "score": 251,
-      "topic": "AI & LLM APIs",
-      "summary": "Hachi is your personal AI Agent built on .og files."
+      "summary": "Trending HN discussion (45 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "score": 235,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (80 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "NON-OS/microkernel — NØNOS: the private, post-quantum operating system for AI. A Rust capability microkernel wi",
-      "url": "https://github.com/NON-OS/microkernel",
-      "score": 221,
+      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "score": 29,
       "topic": "AI & LLM APIs",
-      "summary": "NØNOS: the private, post-quantum operating system for AI. A Rust capability microkernel with STARK-attested capsules, Lean 4 proofs, amnesic sessions, Nym and Tor by default, local LLMs on the CPU, an"
-    },
-    {
-      "source": "Hacker News",
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "score": 174,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (32 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "AI is worse for the climate than previously known",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "score": 163,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (78 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (29 comments) relevant to developer builders."
     }
   ]
 }
