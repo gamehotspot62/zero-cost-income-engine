@@ -1,120 +1,128 @@
 {
-  "fetched_at": "2026-12-23T13:28:13.885536+00:00",
+  "fetched_at": "2026-12-23T22:44:41.507723+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 14,
+  "signal_count": 17,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 206960,
+      "score": 207667,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your footage, create and remake any video with Claude Co",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "score": 112598,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
-    },
-    {
-      "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 109417,
+      "score": 109822,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "twentyhq/twenty — The open alternative to Salesforce, designed for AI.",
-      "url": "https://github.com/twentyhq/twenty",
-      "score": 62624,
+      "title": "makecindy/cindy — Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI",
+      "url": "https://github.com/makecindy/cindy",
+      "score": 11444,
       "topic": "AI & LLM APIs",
-      "summary": "The open alternative to Salesforce, designed for AI."
+      "summary": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。"
     },
     {
       "source": "GitHub",
-      "title": "VectifyAI/PageIndex — 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
-      "url": "https://github.com/VectifyAI/PageIndex",
-      "score": 41419,
+      "title": "mutonby/openshorts — Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment det",
+      "url": "https://github.com/mutonby/openshorts",
+      "score": 10801,
       "topic": "AI & LLM APIs",
-      "summary": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG"
+      "summary": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU spee"
     },
     {
       "source": "GitHub",
-      "title": "KitionAI/kition — Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edite",
-      "url": "https://github.com/KitionAI/kition",
-      "score": 933,
+      "title": "conorbronsdon/avoid-ai-writing — Skill that audits and rewrites content to remove AI writing patterns. Use it with your fav",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "score": 6917,
       "topic": "AI & LLM APIs",
-      "summary": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent"
+      "summary": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes."
     },
     {
       "source": "GitHub",
-      "title": "Sagargupta16/awesome-mcp-servers — A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "score": 808,
+      "title": "PycKamil/skyfall — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands ",
+      "url": "https://github.com/PycKamil/skyfall",
+      "score": 1781,
       "topic": "AI & LLM APIs",
-      "summary": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources"
+      "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
+    },
+    {
+      "source": "GitHub",
+      "title": "matthiasn/lotti — A private logbook with a staff of personal AI assistants. Agents read what you record and ",
+      "url": "https://github.com/matthiasn/lotti",
+      "score": 1217,
+      "topic": "AI & LLM APIs",
+      "summary": "A private logbook with a staff of personal AI assistants. Agents read what you record and propose what to do next — you approve the changes. End-to-end encrypted sync between your own devices — server"
     },
     {
       "source": "Hacker News",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "score": 701,
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "score": 790,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (250 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "score": 631,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (69 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "score": 249,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (72 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "score": 216,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (132 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (117 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "VirtusLab/orca — Deterministic, AI-driven development flows.",
-      "url": "https://github.com/VirtusLab/orca",
-      "score": 213,
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 479,
       "topic": "AI & LLM APIs",
-      "summary": "Deterministic, AI-driven development flows."
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
-      "title": "Using GitHub from IPv6-only hosts",
-      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-      "score": 102,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "score": 287,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (81 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "score": 281,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (138 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "score": 275,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (288 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "score": 227,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (99 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "score": 139,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (45 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (183 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-      "score": 29,
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "score": 79,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (29 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (43 comments) relevant to developer builders."
     }
   ]
 }
