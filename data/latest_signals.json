@@ -1,127 +1,111 @@
 {
-  "fetched_at": "2026-12-24T13:35:59.351477+00:00",
+  "fetched_at": "2026-12-24T22:38:54.316658+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 15,
+  "signal_count": 13,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 209889,
+      "score": 210647,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "lexmount/moli — Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-      "url": "https://github.com/lexmount/moli",
-      "score": 25484,
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 110912,
+      "topic": "Automation & Workflows",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "source": "GitHub",
+      "title": "CherryHQ/cherry-studio — Open-source AI workspace for multi-model chat and workflow automation. Build AI agents wit",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "score": 54784,
       "topic": "AI & LLM APIs",
-      "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust"
+      "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use."
     },
     {
       "source": "GitHub",
       "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
       "url": "https://github.com/openbot-hub/openbot",
-      "score": 19141,
+      "score": 19243,
       "topic": "AI & LLM APIs",
       "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "score": 459,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (213 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "vivekchand/clawmetry — Observability and governance for digital agents and physical AI. Monitor Claude Code, Code",
-      "url": "https://github.com/vivekchand/clawmetry",
-      "score": 443,
-      "topic": "AI & LLM APIs",
-      "summary": "Observability and governance for digital agents and physical AI. Monitor Claude Code, Codex, Cursor and OpenClaw: sessions, tool calls, tokens and spend. Connect robot intent, telemetry and operator p"
-    },
-    {
-      "source": "GitHub",
-      "title": "Cotal-AI/Cotal — The open standard for agent coordination",
-      "url": "https://github.com/Cotal-AI/Cotal",
-      "score": 436,
-      "topic": "AI & LLM APIs",
-      "summary": "The open standard for agent coordination"
-    },
-    {
-      "source": "GitHub",
-      "title": "jjiantong/Awesome-KV-Cache-Optimization — [ACL 2026] Towards Efficient Large Language Model Serving: A Survey on System-Aware KV Cac",
-      "url": "https://github.com/jjiantong/Awesome-KV-Cache-Optimization",
-      "score": 434,
-      "topic": "AI & LLM APIs",
-      "summary": "[ACL 2026] Towards Efficient Large Language Model Serving: A Survey on System-Aware KV Cache Optimization"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "score": 376,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (151 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "zaofan-make/dsh-qqbot — AI 统管 QQ 群组：审核放行、群发文件、沟通其余会话的ai! ;气氛组担当：表情包自动入库、AI 自己决定开口、多预设多人格轮班陪聊！； 远程办公：权限审批、提问卡片转发到 Q",
-      "url": "https://github.com/zaofan-make/dsh-qqbot",
-      "score": 295,
-      "topic": "AI & LLM APIs",
-      "summary": "AI 统管 QQ 群组：审核放行、群发文件、沟通其余会话的ai! ;气氛组担当：表情包自动入库、AI 自己决定开口、多预设多人格轮班陪聊！； 远程办公：权限审批、提问卡片转发到 QQ。； 自定义互动按钮：AI 帮你轻松搭文字游戏,官机专属按钮卡片功能！ ；省 token 设计：群聊价值评分后才唤醒 AI，上下文自动压缩;结交朋友:群友画像,记忆注入；实现任意功能:提供扩展接口,示例扩展,向ai许愿"
-    },
-    {
-      "source": "GitHub",
-      "title": "Yuan-ManX/open-motion — OpenMotion: The AI-Native Motion Design Platform, Redefining AI-Native Animation and Desig",
-      "url": "https://github.com/Yuan-ManX/open-motion",
-      "score": 282,
-      "topic": "AI & LLM APIs",
-      "summary": "OpenMotion: The AI-Native Motion Design Platform, Redefining AI-Native Animation and Design. 🕹️"
-    },
-    {
-      "source": "Hacker News",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "score": 271,
+      "score": 1017,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (181 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (625 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "aqm857886159/Nomi — Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboar",
+      "url": "https://github.com/aqm857886159/Nomi",
+      "score": 717,
+      "topic": "AI & LLM APIs",
+      "summary": "Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Nano Banana/MAGI-2/HappyWan generation, timeline & MCP."
     },
     {
       "source": "Hacker News",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-      "score": 236,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "score": 705,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (271 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 479,
+      "topic": "AI & LLM APIs",
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+    },
+    {
+      "source": "Hacker News",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "score": 354,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (133 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "epilande/ccmux — 🔮 Run all your AI coding agents in tmux: jump to the one that needs you, spawn them into w",
+      "url": "https://github.com/epilande/ccmux",
+      "score": 257,
+      "topic": "AI & LLM APIs",
+      "summary": "🔮 Run all your AI coding agents in tmux: jump to the one that needs you, spawn them into worktrees, and hand work between them"
+    },
+    {
+      "source": "GitHub",
+      "title": "damianvtran/local-operator — An open-source AI agent hub for your own machine: build organizations of collaborating age",
+      "url": "https://github.com/damianvtran/local-operator",
+      "score": 234,
+      "topic": "AI & LLM APIs",
+      "summary": "An open-source AI agent hub for your own machine: build organizations of collaborating agents that message each other, run in the background around the clock, and share your existing AI subscriptions."
+    },
+    {
+      "source": "Hacker News",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "score": 87,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (26 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "score": 39,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (41 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Samsung moves SmartThings API access behind paywall",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "score": 122,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (39 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "score": 69,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (45 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "score": 23,
-      "topic": "AI & LLM APIs",
       "summary": "Trending HN discussion (3 comments) relevant to developer builders."
     }
   ]
