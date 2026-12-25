@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T22:38:54.316658+00:00",
+  "fetched_at": "2026-12-25T13:26:47.722174+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 13,
   "errors": [],
@@ -8,57 +8,57 @@
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 210647,
+      "score": 212693,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 110912,
-      "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+      "title": "BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (o",
+      "url": "https://github.com/BerriAI/litellm",
+      "score": 65943,
+      "topic": "AI & LLM APIs",
+      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropi"
     },
     {
       "source": "GitHub",
-      "title": "CherryHQ/cherry-studio — Open-source AI workspace for multi-model chat and workflow automation. Build AI agents wit",
-      "url": "https://github.com/CherryHQ/cherry-studio",
-      "score": 54784,
+      "title": "infinitary-labs/infinitary-apps — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iP",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "score": 1894,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use."
+      "summary": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion."
     },
     {
       "source": "GitHub",
-      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
-      "url": "https://github.com/openbot-hub/openbot",
-      "score": 19243,
+      "title": "kvmem/kvmem — KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI ",
+      "url": "https://github.com/kvmem/kvmem",
+      "score": 1831,
       "topic": "AI & LLM APIs",
-      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "score": 1017,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (625 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "aqm857886159/Nomi — Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboar",
-      "url": "https://github.com/aqm857886159/Nomi",
-      "score": 717,
-      "topic": "AI & LLM APIs",
-      "summary": "Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Nano Banana/MAGI-2/HappyWan generation, timeline & MCP."
+      "summary": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware."
     },
     {
       "source": "Hacker News",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 705,
+      "score": 1708,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (271 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (610 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "dreamhunter2333/chatgpt-tarot-divination — AI 算命占卜｜塔罗牌、紫微斗数、生辰八字、邵子神数、姓名评分、起名、姻缘、周公解梦、梅花易数，支持多轮追问对话与签文长图分享",
+      "url": "https://github.com/dreamhunter2333/chatgpt-tarot-divination",
+      "score": 1060,
+      "topic": "AI & LLM APIs",
+      "summary": "AI 算命占卜｜塔罗牌、紫微斗数、生辰八字、邵子神数、姓名评分、起名、姻缘、周公解梦、梅花易数，支持多轮追问对话与签文长图分享"
+    },
+    {
+      "source": "GitHub",
+      "title": "Hash-Studios/Prism — Prism is an open-source Flutter wallpapers and home screen setups app for Android and iOS,",
+      "url": "https://github.com/Hash-Studios/Prism",
+      "score": 685,
+      "topic": "AI & LLM APIs",
+      "summary": "Prism is an open-source Flutter wallpapers and home screen setups app for Android and iOS, with community uploads, curated collections, and AI wallpaper generation."
     },
     {
       "source": "GitHub",
@@ -69,44 +69,44 @@
       "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
-      "source": "Hacker News",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "score": 354,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (133 comments) relevant to developer builders."
-    },
-    {
       "source": "GitHub",
-      "title": "epilande/ccmux — 🔮 Run all your AI coding agents in tmux: jump to the one that needs you, spawn them into w",
-      "url": "https://github.com/epilande/ccmux",
-      "score": 257,
+      "title": "Wallawalla47/Infernix — C++/CUDA single-GPU inference engine for leading local AI models on the RTX 5090; grew fro",
+      "url": "https://github.com/Wallawalla47/Infernix",
+      "score": 381,
       "topic": "AI & LLM APIs",
-      "summary": "🔮 Run all your AI coding agents in tmux: jump to the one that needs you, spawn them into worktrees, and hand work between them"
-    },
-    {
-      "source": "GitHub",
-      "title": "damianvtran/local-operator — An open-source AI agent hub for your own machine: build organizations of collaborating age",
-      "url": "https://github.com/damianvtran/local-operator",
-      "score": 234,
-      "topic": "AI & LLM APIs",
-      "summary": "An open-source AI agent hub for your own machine: build organizations of collaborating agents that message each other, run in the background around the clock, and share your existing AI subscriptions."
+      "summary": "C++/CUDA single-GPU inference engine for leading local AI models on the RTX 5090; grew from NInfer"
     },
     {
       "source": "Hacker News",
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "score": 87,
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "score": 367,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (26 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (107 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "score": 39,
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "score": 65,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (3 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (13 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "url": "https://pixelart.studio/",
+      "score": 26,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (15 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "score": 8,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (1 comments) relevant to developer builders."
     }
   ]
 }
