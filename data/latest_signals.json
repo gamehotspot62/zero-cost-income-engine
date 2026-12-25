@@ -1,112 +1,128 @@
 {
-  "fetched_at": "2026-12-25T13:26:47.722174+00:00",
+  "fetched_at": "2026-12-25T22:39:22.734299+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 13,
+  "signal_count": 17,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-      "url": "https://github.com/stablyai/orca",
-      "score": 212693,
-      "topic": "AI & LLM APIs",
-      "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
-    },
-    {
-      "source": "GitHub",
-      "title": "BerriAI/litellm — The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (o",
-      "url": "https://github.com/BerriAI/litellm",
-      "score": 65943,
-      "topic": "AI & LLM APIs",
-      "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropi"
-    },
-    {
-      "source": "GitHub",
-      "title": "infinitary-labs/infinitary-apps — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iP",
-      "url": "https://github.com/infinitary-labs/infinitary-apps",
-      "score": 1894,
-      "topic": "AI & LLM APIs",
-      "summary": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion."
-    },
-    {
-      "source": "GitHub",
-      "title": "kvmem/kvmem — KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI ",
-      "url": "https://github.com/kvmem/kvmem",
-      "score": 1831,
-      "topic": "AI & LLM APIs",
-      "summary": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1708,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (610 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "dreamhunter2333/chatgpt-tarot-divination — AI 算命占卜｜塔罗牌、紫微斗数、生辰八字、邵子神数、姓名评分、起名、姻缘、周公解梦、梅花易数，支持多轮追问对话与签文长图分享",
-      "url": "https://github.com/dreamhunter2333/chatgpt-tarot-divination",
-      "score": 1060,
-      "topic": "AI & LLM APIs",
-      "summary": "AI 算命占卜｜塔罗牌、紫微斗数、生辰八字、邵子神数、姓名评分、起名、姻缘、周公解梦、梅花易数，支持多轮追问对话与签文长图分享"
-    },
-    {
-      "source": "GitHub",
-      "title": "Hash-Studios/Prism — Prism is an open-source Flutter wallpapers and home screen setups app for Android and iOS,",
-      "url": "https://github.com/Hash-Studios/Prism",
-      "score": 685,
-      "topic": "AI & LLM APIs",
-      "summary": "Prism is an open-source Flutter wallpapers and home screen setups app for Android and iOS, with community uploads, curated collections, and AI wallpaper generation."
-    },
-    {
-      "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 479,
-      "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
-    },
-    {
-      "source": "GitHub",
-      "title": "Wallawalla47/Infernix — C++/CUDA single-GPU inference engine for leading local AI models on the RTX 5090; grew fro",
-      "url": "https://github.com/Wallawalla47/Infernix",
-      "score": 381,
-      "topic": "AI & LLM APIs",
-      "summary": "C++/CUDA single-GPU inference engine for leading local AI models on the RTX 5090; grew from NInfer"
-    },
-    {
-      "source": "Hacker News",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "score": 367,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (107 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "score": 65,
+      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
+      "url": "https://github.com/morluto/rea",
+      "score": 510789,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (13 comments) relevant to developer builders."
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
+    },
+    {
+      "source": "GitHub",
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 112172,
+      "topic": "Automation & Workflows",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
+    },
+    {
+      "source": "GitHub",
+      "title": "CherryHQ/cherry-studio — Open-source AI workspace for multi-model chat and workflow automation. Build AI agents wit",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "score": 54818,
+      "topic": "AI & LLM APIs",
+      "summary": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use."
+    },
+    {
+      "source": "GitHub",
+      "title": "manaflow-ai/cmux — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI codin",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "score": 29325,
+      "topic": "AI & LLM APIs",
+      "summary": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability."
+    },
+    {
+      "source": "GitHub",
+      "title": "bex-co/bex — The open-source Render alternative — AI-native. Git push → build → deploy on your own infr",
+      "url": "https://github.com/bex-co/bex",
+      "score": 2344,
+      "topic": "AI & LLM APIs",
+      "summary": "The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users."
+    },
+    {
+      "source": "GitHub",
+      "title": "midudev/runonweb.ai — SDK to use local models on web easy",
+      "url": "https://github.com/midudev/runonweb.ai",
+      "score": 821,
+      "topic": "AI & LLM APIs",
+      "summary": "SDK to use local models on web easy"
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "url": "https://pixelart.studio/",
-      "score": 26,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (15 comments) relevant to developer builders."
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "score": 538,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (180 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Ruby 4.1.0 Released",
-      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-      "score": 8,
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "score": 495,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (1 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (165 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "tolkonepiu/best-of-mcp-servers — 🏆  A ranked list of MCP servers. Updated weekly.",
+      "url": "https://github.com/tolkonepiu/best-of-mcp-servers",
+      "score": 444,
+      "topic": "Automation & Workflows",
+      "summary": "🏆  A ranked list of MCP servers. Updated weekly."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "score": 241,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (92 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "score": 223,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (156 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "edgehero/pi-dispatch — The open-source control plane for autonomous software engineering.  Run coding agents on y",
+      "url": "https://github.com/edgehero/pi-dispatch",
+      "score": 206,
+      "topic": "Cloud Hosting & Edge",
+      "summary": "The open-source control plane for autonomous software engineering.  Run coding agents on your infrastructure, under your policies, within your budget."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "score": 66,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (0 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "score": 59,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (41 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "score": 58,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (14 comments) relevant to developer builders."
     }
   ]
 }
