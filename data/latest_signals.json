@@ -1,120 +1,128 @@
 {
-  "fetched_at": "2026-12-26T12:44:43.289969+00:00",
+  "fetched_at": "2026-12-26T21:40:30.508336+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 14,
+  "signal_count": 15,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 214482,
+      "score": 215152,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "home-assistant/core — :house_with_garden: Open source home automation that puts local control and privacy first.",
-      "url": "https://github.com/home-assistant/core",
-      "score": 93276,
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 113255,
       "topic": "Automation & Workflows",
-      "summary": ":house_with_garden: Open source home automation that puts local control and privacy first."
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
-      "url": "https://github.com/openbot-hub/openbot",
-      "score": 19526,
+      "title": "future-agi/future-agi — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent",
+      "url": "https://github.com/future-agi/future-agi",
+      "score": 6424,
       "topic": "AI & LLM APIs",
-      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
+      "summary": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0."
     },
     {
       "source": "GitHub",
-      "title": "BasedHardware/omi — AI that sees your screen, listens to your conversations and tells you what to do",
-      "url": "https://github.com/BasedHardware/omi",
-      "score": 14248,
+      "title": "deepcoldy/botmux — Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode",
+      "url": "https://github.com/deepcoldy/botmux",
+      "score": 2535,
       "topic": "AI & LLM APIs",
-      "summary": "AI that sees your screen, listens to your conversations and tells you what to do"
+      "summary": "Bridge Feishu/Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-streaming CLI session"
     },
     {
       "source": "GitHub",
-      "title": "Swayingleaves/novanova-studio — [NovaNova Studio] 一个 Agent 驱动的集 AI图片生成、AI视频生成、无限画布、自定义模型 API 、AI漫剧、AI短剧、小说解析剧本、小说转短剧、3D导演台",
-      "url": "https://github.com/Swayingleaves/novanova-studio",
-      "score": 1316,
+      "title": "airlift/aircompressor — A port of Snappy, LZO, LZ4, and Zstandard  to Java",
+      "url": "https://github.com/airlift/aircompressor",
+      "score": 651,
       "topic": "AI & LLM APIs",
-      "summary": "[NovaNova Studio] 一个 Agent 驱动的集 AI图片生成、AI视频生成、无限画布、自定义模型 API 、AI漫剧、AI短剧、小说解析剧本、小说转短剧、3D导演台、用户管理、积分管理于一体的全流程开源平台"
+      "summary": "A port of Snappy, LZO, LZ4, and Zstandard  to Java"
+    },
+    {
+      "source": "GitHub",
+      "title": "RooAGI/Membrick — Persistent memory layer for AI coding agents — current-state retrieval that knows what is ",
+      "url": "https://github.com/RooAGI/Membrick",
+      "score": 599,
+      "topic": "AI & LLM APIs",
+      "summary": "Persistent memory layer for AI coding agents — current-state retrieval that knows what is still true. Claude Code, Codex, Gemini CLI."
     },
     {
       "source": "Hacker News",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "score": 1224,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (425 comments) relevant to developer builders."
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "score": 571,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (236 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "score": 1191,
-      "topic": "Automation & Workflows",
-      "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "score": 683,
+      "title": "synapseorch-ai/synapse-ai — SynapseOrch: AI workflows that follow the plan. Describe a job, approve the steps, run the",
+      "url": "https://github.com/synapseorch-ai/synapse-ai",
+      "score": 345,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (210 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "score": 473,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (712 comments) relevant to developer builders."
+      "summary": "SynapseOrch: AI workflows that follow the plan. Describe a job, approve the steps, run them on any model, local or cloud. MCP server included. Open source (AGPL-3.0)."
     },
     {
       "source": "GitHub",
-      "title": "ChanMeng666/archlang — Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned pl",
-      "url": "https://github.com/ChanMeng666/archlang",
-      "score": 471,
+      "title": "getcmdr/cmdr — An extremely fast, keyboard-driven two-pane file manager for macOS, written in Rust. Sourc",
+      "url": "https://github.com/getcmdr/cmdr",
+      "score": 306,
       "topic": "AI & LLM APIs",
-      "summary": "Floor plans as code. Your AI writes ArchLang; the compiler draws a precise, dimensioned plan (SVG, DXF, PDF) and tells it what's wrong. Open source, MIT."
-    },
-    {
-      "source": "GitHub",
-      "title": "allocnode/oh-my-sage — 🛠️ 米家自动化极客版 AI Agent (SKILL & MCP)- 用自然语言创建复杂自动化规则          ",
-      "url": "https://github.com/allocnode/oh-my-sage",
-      "score": 207,
-      "topic": "AI & LLM APIs",
-      "summary": "🛠️ 米家自动化极客版 AI Agent (SKILL & MCP)- 用自然语言创建复杂自动化规则          "
+      "summary": "An extremely fast, keyboard-driven two-pane file manager for macOS, written in Rust. Source-available, free for personal use, with fully optional AI."
     },
     {
       "source": "Hacker News",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "score": 190,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (23 comments) relevant to developer builders."
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "score": 178,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (32 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "score": 88,
+      "score": 154,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (98 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (175 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "score": 62,
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "score": 113,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (16 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "score": 101,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (30 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "score": 68,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (19 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "score": 46,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (7 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (1 comments) relevant to developer builders."
     }
   ]
 }
