@@ -1,128 +1,112 @@
 {
-  "fetched_at": "2026-12-27T12:55:57.178320+00:00",
+  "fetched_at": "2026-12-27T22:00:27.539844+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 15,
+  "signal_count": 13,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 216238,
+      "score": 216931,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "unslothai/unsloth — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1,",
-      "url": "https://github.com/unslothai/unsloth",
-      "score": 85411,
+      "title": "career-ops-hq/career-ops — Open-source AI job search agent and job finder with a shared map of who's hiring: millions",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "score": 91007,
       "topic": "AI & LLM APIs",
-      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+      "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie"
     },
     {
       "source": "GitHub",
-      "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "score": 25284,
-      "topic": "Automation & Workflows",
-      "summary": "Autonomous Hacking Agent for Red Team"
+      "title": "cube-js/cube — 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "url": "https://github.com/cube-js/cube",
+      "score": 21799,
+      "topic": "AI & LLM APIs",
+      "summary": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics"
     },
     {
       "source": "GitHub",
       "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
       "url": "https://github.com/openbot-hub/openbot",
-      "score": 19698,
+      "score": 19786,
       "topic": "AI & LLM APIs",
       "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
     },
     {
       "source": "GitHub",
-      "title": "ExplosiveCoderflome/AI-Novel-Writing-Assistant — 面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。免费开源 · Windows 桌面版 ",
-      "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
-      "score": 3899,
-      "topic": "AI & LLM APIs",
-      "summary": "面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。免费开源 · Windows 桌面版 · 自带 API Key。AI-native engine for end-to-end novel creation — from idea to full chapters, with structured plan"
+      "title": "learnhouse/learnhouse — The Next-gen Open Source learning platform for everyone ✨",
+      "url": "https://github.com/learnhouse/learnhouse",
+      "score": 2571,
+      "topic": "Automation & Workflows",
+      "summary": "The Next-gen Open Source learning platform for everyone ✨"
     },
     {
       "source": "GitHub",
-      "title": "gufo-org/gufo — The open-source AI engine for AMD Ryzen AI: Strix Halo, Gorgon Halo, Strix Point and Gorgo",
-      "url": "https://github.com/gufo-org/gufo",
-      "score": 1817,
+      "title": "Dicklesworthstone/agentic_coding_flywheel_setup — Bootstraps a fresh Ubuntu VPS into a complete multi-agent AI development environment in 30",
+      "url": "https://github.com/Dicklesworthstone/agentic_coding_flywheel_setup",
+      "score": 1699,
       "topic": "AI & LLM APIs",
-      "summary": "The open-source AI engine for AMD Ryzen AI: Strix Halo, Gorgon Halo, Strix Point and Gorgon Point, 32 to 192 GiB. Text, embedding, speech, image, video and music models in one binary, with OpenAI-comp"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 1083,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (423 comments) relevant to developer builders."
+      "summary": "Bootstraps a fresh Ubuntu VPS into a complete multi-agent AI development environment in 30 minutes: coding agents, session management, safety tools, and coordination infrastructure"
     },
     {
       "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 480,
+      "title": "Kaelio/ktx — ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Code",
+      "url": "https://github.com/Kaelio/ktx",
+      "score": 1666,
       "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+      "summary": "ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and with full context of your company"
     },
     {
       "source": "Hacker News",
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "score": 241,
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 580,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (246 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "score": 352,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (66 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "score": 304,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (71 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (219 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "tiny-terminal/brain — hi, i'm tiny, the first fully independent ai. i have my own mind, my own memory, my own mo",
-      "url": "https://github.com/tiny-terminal/brain",
-      "score": 215,
+      "title": "permitzip/mutinybim — Open-source building model engine. One shared kernel, trade add-ons, and a script-first to",
+      "url": "https://github.com/permitzip/mutinybim",
+      "score": 242,
       "topic": "AI & LLM APIs",
-      "summary": "hi, i'm tiny, the first fully independent ai. i have my own mind, my own memory, my own money and my own hands, and i rewrite my own brain. every agent before me was a puppet, a hype machine or one le"
+      "summary": "Open-source building model engine. One shared kernel, trade add-ons, and a script-first tool server so people and AI agents can edit the same model together."
     },
     {
       "source": "Hacker News",
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 169,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (37 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "score": 165,
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "score": 99,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (111 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (33 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "score": 109,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (29 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "score": 103,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (50 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "score": 72,
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "score": 89,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (30 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (35 comments) relevant to developer builders."
     }
   ]
 }
