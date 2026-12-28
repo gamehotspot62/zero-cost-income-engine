@@ -1,112 +1,112 @@
 {
-  "fetched_at": "2026-12-27T22:00:27.539844+00:00",
+  "fetched_at": "2026-12-28T16:01:55.957840+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 13,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
+      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
+      "url": "https://github.com/morluto/rea",
+      "score": 513712,
+      "topic": "Automation & Workflows",
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
+    },
+    {
+      "source": "GitHub",
+      "title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 276879,
+      "topic": "Automation & Workflows",
+      "summary": "The agent that grows with you"
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 216931,
+      "score": 219458,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
-      "source": "GitHub",
-      "title": "career-ops-hq/career-ops — Open-source AI job search agent and job finder with a shared map of who's hiring: millions",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "score": 91007,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie"
-    },
-    {
-      "source": "GitHub",
-      "title": "cube-js/cube — 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
-      "url": "https://github.com/cube-js/cube",
-      "score": 21799,
-      "topic": "AI & LLM APIs",
-      "summary": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics"
-    },
-    {
-      "source": "GitHub",
-      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
-      "url": "https://github.com/openbot-hub/openbot",
-      "score": 19786,
-      "topic": "AI & LLM APIs",
-      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
-    },
-    {
-      "source": "GitHub",
-      "title": "learnhouse/learnhouse — The Next-gen Open Source learning platform for everyone ✨",
-      "url": "https://github.com/learnhouse/learnhouse",
-      "score": 2571,
+      "source": "Hacker News",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 2113,
       "topic": "Automation & Workflows",
-      "summary": "The Next-gen Open Source learning platform for everyone ✨"
-    },
-    {
-      "source": "GitHub",
-      "title": "Dicklesworthstone/agentic_coding_flywheel_setup — Bootstraps a fresh Ubuntu VPS into a complete multi-agent AI development environment in 30",
-      "url": "https://github.com/Dicklesworthstone/agentic_coding_flywheel_setup",
-      "score": 1699,
-      "topic": "AI & LLM APIs",
-      "summary": "Bootstraps a fresh Ubuntu VPS into a complete multi-agent AI development environment in 30 minutes: coding agents, session management, safety tools, and coordination infrastructure"
-    },
-    {
-      "source": "GitHub",
-      "title": "Kaelio/ktx — ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Code",
-      "url": "https://github.com/Kaelio/ktx",
-      "score": 1666,
-      "topic": "AI & LLM APIs",
-      "summary": "ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and with full context of your company"
+      "summary": "Trending HN discussion (591 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 580,
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "score": 1709,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (246 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 352,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (66 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "score": 304,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (219 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (684 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "permitzip/mutinybim — Open-source building model engine. One shared kernel, trade add-ons, and a script-first to",
-      "url": "https://github.com/permitzip/mutinybim",
-      "score": 242,
+      "title": "soaring-xiongkulu/easyaiot — 我希望全世界都能使用这个系统，实现AI的真正0门槛，人人都能体验到AI带来的好处，而并不只是掌握在少数人手里。支持上千种垂直场景，支持AI模型定制化和AI算法定制化开发 深度融合，",
+      "url": "https://github.com/soaring-xiongkulu/easyaiot",
+      "score": 797,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source building model engine. One shared kernel, trade add-ons, and a script-first tool server so people and AI agents can edit the same model together."
+      "summary": "我希望全世界都能使用这个系统，实现AI的真正0门槛，人人都能体验到AI带来的好处，而并不只是掌握在少数人手里。支持上千种垂直场景，支持AI模型定制化和AI算法定制化开发 深度融合，赋能万物智视：EasyAIoT 构筑了物联网设备（尤其是海量摄像头）的高效接入与管控网络。我们深度融合流媒体实时传输技术与前沿人工智能（AI），打造一体化服务核心。这套方案不仅打通了异构设备的互联互通，更将高清视频流与强"
+    },
+    {
+      "source": "GitHub",
+      "title": "miskibin/synkopa — open-source DAW with an FL Studio workflow. Patterns, Channel Rack, piano roll, vocal tuni",
+      "url": "https://github.com/miskibin/synkopa",
+      "score": 421,
+      "topic": "AI & LLM APIs",
+      "summary": "open-source DAW with an FL Studio workflow. Patterns, Channel Rack, piano roll, vocal tuning, and a CLI that AI agents can drive."
+    },
+    {
+      "source": "GitHub",
+      "title": "Blackfrost-AI/Ablagent — Refusal removal & weight-editing research toolkit by Blackfrost AI — Curvature-Weighted DW",
+      "url": "https://github.com/Blackfrost-AI/Ablagent",
+      "score": 377,
+      "topic": "AI & LLM APIs",
+      "summary": "Refusal removal & weight-editing research toolkit by Blackfrost AI — Curvature-Weighted DWM, native FP8/MXFP8 codecs, and 20 reproducible frontier model recipes."
+    },
+    {
+      "source": "GitHub",
+      "title": "furyteamtop/fury-antidetect-browser — Free, open-source anti-detect browser. A Chromium 158 fork that spoofs the fingerprint in ",
+      "url": "https://github.com/furyteamtop/fury-antidetect-browser",
+      "score": 300,
+      "topic": "AI & LLM APIs",
+      "summary": "Free, open-source anti-detect browser. A Chromium 158 fork that spoofs the fingerprint in C++ rather than with injected JavaScript, with per-profile personas and proxies, a built-in MCP server for AI "
+    },
+    {
+      "source": "GitHub",
+      "title": "leaveWhite9088/harness-bus — 不换壳、不套壳：留在你顺手的 AI 编程客户端里，一句话调度本机多家原生工具互相配合",
+      "url": "https://github.com/leaveWhite9088/harness-bus",
+      "score": 271,
+      "topic": "AI & LLM APIs",
+      "summary": "不换壳、不套壳：留在你顺手的 AI 编程客户端里，一句话调度本机多家原生工具互相配合"
     },
     {
       "source": "Hacker News",
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "score": 99,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (33 comments) relevant to developer builders."
+      "title": "OpenSSH 10.7 Released",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "score": 228,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (36 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "score": 89,
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "score": 222,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (35 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (114 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "score": 77,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (20 comments) relevant to developer builders."
     }
   ]
 }
