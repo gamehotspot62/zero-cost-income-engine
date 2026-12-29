@@ -1,112 +1,128 @@
 {
-  "fetched_at": "2026-12-29T01:39:51.674804+00:00",
+  "fetched_at": "2026-12-29T14:49:15.540032+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 13,
+  "signal_count": 18,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
       "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "url": "https://github.com/openclaw/openclaw",
-      "score": 397000,
+      "score": 397018,
       "topic": "AI & LLM APIs",
       "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
     },
     {
       "source": "GitHub",
+      "title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 277230,
+      "topic": "Automation & Workflows",
+      "summary": "The agent that grows with you"
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 220188,
+      "score": 222298,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "thedotmack/claude-mem — Persistent Context Across Sessions for Every Agent –  Captures everything your agent does ",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "score": 124454,
+      "title": "unslothai/unsloth — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1,",
+      "url": "https://github.com/unslothai/unsloth",
+      "score": 85700,
       "topic": "AI & LLM APIs",
-      "summary": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla"
+      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
     },
     {
       "source": "GitHub",
-      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 115633,
-      "topic": "Automation & Workflows",
-      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
-    },
-    {
-      "source": "GitHub",
-      "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "score": 28331,
-      "topic": "Automation & Workflows",
-      "summary": "Autonomous Hacking Agent for Red Team"
+      "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games a",
+      "url": "https://github.com/shinyobjectz/raea",
+      "score": 7242,
+      "topic": "AI & LLM APIs",
+      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows."
     },
     {
       "source": "Hacker News",
       "title": "Time to DeClaude",
       "url": "https://de-claude.net/",
-      "score": 1184,
+      "score": 1896,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (238 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (473 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "metadist/synaplan — Own the flow: open-source AI platform for your knowledge, models and channels! Access it o",
+      "url": "https://github.com/metadist/synaplan",
+      "score": 1705,
+      "topic": "AI & LLM APIs",
+      "summary": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side."
     },
     {
       "source": "Hacker News",
-      "title": "Check if Claude's trojan ran on your device",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 668,
+      "score": 1056,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (224 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (350 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "score": 597,
+      "score": 925,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (295 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (411 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "score": 915,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (651 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 480,
+      "title": "NeverSight/NeverD — The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP]",
+      "url": "https://github.com/NeverSight/NeverD",
+      "score": 579,
       "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+      "summary": "The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP]"
     },
     {
       "source": "Hacker News",
       "title": "What will enter the public domain in 2027?",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 284,
+      "score": 537,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (85 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "guuguo/antigravity-zh-launcher — Non-intrusive multi-language launcher for Google Antigravity (日本語/한국어/한글/繁體中文/中文/9 languag",
-      "url": "https://github.com/guuguo/antigravity-zh-launcher",
-      "score": 277,
-      "topic": "AI & LLM APIs",
-      "summary": "Non-intrusive multi-language launcher for Google Antigravity (日本語/한국어/한글/繁體中文/中文/9 languages, AI thinking localization) | Antigravity 多语言无损启动器"
-    },
-    {
-      "source": "GitHub",
-      "title": "LanternOps/breeze — Open-source, self-hosted RMM and PSA for MSPs and internal IT teams. Manage Windows, macOS",
-      "url": "https://github.com/LanternOps/breeze",
-      "score": 220,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source, self-hosted RMM and PSA for MSPs and internal IT teams. Manage Windows, macOS, and Linux devices, automate patching, and resolve tickets with optional AI."
+      "summary": "Trending HN discussion (196 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Lockfree Programming: A Mental Model",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "score": 37,
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "score": 341,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (199 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "score": 273,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (100 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "Sarthzk/internship-tracker — Auto-updated tech internships in India from 240+ company career pages, with Telegram alert",
+      "url": "https://github.com/Sarthzk/internship-tracker",
+      "score": 246,
+      "topic": "Automation & Workflows",
+      "summary": "Auto-updated tech internships in India from 240+ company career pages, with Telegram alerts. Serverless on GitHub Actions."
     }
   ]
 }
