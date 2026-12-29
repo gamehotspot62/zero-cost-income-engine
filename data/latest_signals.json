@@ -1,128 +1,112 @@
 {
-  "fetched_at": "2026-12-29T14:49:15.540032+00:00",
+  "fetched_at": "2026-12-29T23:20:00.278452+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 18,
+  "signal_count": 13,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "url": "https://github.com/openclaw/openclaw",
-      "score": 397018,
-      "topic": "AI & LLM APIs",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
-    },
-    {
-      "source": "GitHub",
-      "title": "NousResearch/hermes-agent — The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 277230,
+      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
+      "url": "https://github.com/morluto/rea",
+      "score": 515574,
       "topic": "Automation & Workflows",
-      "summary": "The agent that grows with you"
+      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
     },
     {
       "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 222298,
+      "score": 222882,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "unslothai/unsloth — Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1,",
-      "url": "https://github.com/unslothai/unsloth",
-      "score": 85700,
-      "topic": "AI & LLM APIs",
-      "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+      "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 117046,
+      "topic": "Automation & Workflows",
+      "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "shinyobjectz/raea — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games a",
-      "url": "https://github.com/shinyobjectz/raea",
-      "score": 7242,
+      "title": "omnigent-ai/omnigent — Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, C",
+      "url": "https://github.com/omnigent-ai/omnigent",
+      "score": 11985,
       "topic": "AI & LLM APIs",
-      "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "score": 1896,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (473 comments) relevant to developer builders."
+      "summary": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and c"
     },
     {
       "source": "GitHub",
-      "title": "metadist/synaplan — Own the flow: open-source AI platform for your knowledge, models and channels! Access it o",
-      "url": "https://github.com/metadist/synaplan",
-      "score": 1705,
+      "title": "open-pencil/open-pencil — AI-native design editor. Open-source Figma alternative.",
+      "url": "https://github.com/open-pencil/open-pencil",
+      "score": 11771,
       "topic": "AI & LLM APIs",
-      "summary": "Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud & ownCloud. Local and cloud models side by side."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "score": 1056,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (350 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "score": 925,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (411 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 915,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (651 comments) relevant to developer builders."
+      "summary": "AI-native design editor. Open-source Figma alternative."
     },
     {
       "source": "GitHub",
-      "title": "NeverSight/NeverD — The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP]",
-      "url": "https://github.com/NeverSight/NeverD",
-      "score": 579,
-      "topic": "AI & LLM APIs",
-      "summary": "The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP]"
-    },
-    {
-      "source": "Hacker News",
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 537,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (196 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "score": 341,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (199 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "score": 273,
+      "title": "kirodotdev/KiroCrew — A persistent workspace for development work that self-improves and continues beyond one se",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "score": 5583,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (100 comments) relevant to developer builders."
+      "summary": "A persistent workspace for development work that self-improves and continues beyond one session."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "score": 1441,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (736 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "Sarthzk/internship-tracker — Auto-updated tech internships in India from 240+ company career pages, with Telegram alert",
-      "url": "https://github.com/Sarthzk/internship-tracker",
-      "score": 246,
+      "title": "automateyournetwork/netclaw — An AI agent that claws through your network",
+      "url": "https://github.com/automateyournetwork/netclaw",
+      "score": 775,
+      "topic": "AI & LLM APIs",
+      "summary": "An AI agent that claws through your network"
+    },
+    {
+      "source": "Hacker News",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "score": 494,
       "topic": "Automation & Workflows",
-      "summary": "Auto-updated tech internships in India from 240+ company career pages, with Telegram alerts. Serverless on GitHub Actions."
+      "summary": "Trending HN discussion (171 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "permitzip/mutinybim — Open-source building model engine. One shared kernel, trade add-ons, and a script-first to",
+      "url": "https://github.com/permitzip/mutinybim",
+      "score": 250,
+      "topic": "AI & LLM APIs",
+      "summary": "Open-source building model engine. One shared kernel, trade add-ons, and a script-first tool server so people and AI agents can edit the same model together."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "score": 166,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (122 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "score": 47,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (27 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "score": 19,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (3 comments) relevant to developer builders."
     }
   ]
 }
