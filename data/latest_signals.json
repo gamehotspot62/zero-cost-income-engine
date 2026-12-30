@@ -1,110 +1,110 @@
 {
-  "fetched_at": "2026-12-29T23:20:00.278452+00:00",
+  "fetched_at": "2026-12-30T13:56:43.881005+00:00",
   "ingestion_mode": "live-web",
   "signal_count": 13,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "morluto/rea — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to nat",
-      "url": "https://github.com/morluto/rea",
-      "score": 515574,
-      "topic": "Automation & Workflows",
-      "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
-    },
-    {
-      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 222882,
+      "score": 225083,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
+      "title": "n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 216039,
+      "topic": "AI & LLM APIs",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    },
+    {
+      "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 117046,
+      "score": 117877,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "omnigent-ai/omnigent — Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, C",
-      "url": "https://github.com/omnigent-ai/omnigent",
-      "score": 11985,
-      "topic": "AI & LLM APIs",
-      "summary": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and c"
+      "title": "ClickHouse/ClickHouse — ClickHouse® is a real-time analytics database management system",
+      "url": "https://github.com/ClickHouse/ClickHouse",
+      "score": 51826,
+      "topic": "Serverless Databases",
+      "summary": "ClickHouse® is a real-time analytics database management system"
     },
     {
       "source": "GitHub",
-      "title": "open-pencil/open-pencil — AI-native design editor. Open-source Figma alternative.",
-      "url": "https://github.com/open-pencil/open-pencil",
-      "score": 11771,
+      "title": "Skyvern-AI/skyvern — Automate browser based workflows with AI",
+      "url": "https://github.com/Skyvern-AI/skyvern",
+      "score": 23790,
       "topic": "AI & LLM APIs",
-      "summary": "AI-native design editor. Open-source Figma alternative."
+      "summary": "Automate browser based workflows with AI"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "score": 803,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (315 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "kirodotdev/KiroCrew — A persistent workspace for development work that self-improves and continues beyond one se",
-      "url": "https://github.com/kirodotdev/KiroCrew",
-      "score": 5583,
-      "topic": "Automation & Workflows",
-      "summary": "A persistent workspace for development work that self-improves and continues beyond one session."
+      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
+      "url": "https://github.com/Override92/AiSList",
+      "score": 548,
+      "topic": "AI & LLM APIs",
+      "summary": "Filter list for Ai Slop channels on YouTube"
     },
     {
       "source": "Hacker News",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "score": 1441,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "score": 542,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (736 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (351 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "automateyournetwork/netclaw — An AI agent that claws through your network",
-      "url": "https://github.com/automateyournetwork/netclaw",
-      "score": 775,
+      "title": "decocms/studio — Open-source context layer for AI agents and organizations. Create connections and MCPs, an",
+      "url": "https://github.com/decocms/studio",
+      "score": 424,
       "topic": "AI & LLM APIs",
-      "summary": "An AI agent that claws through your network"
-    },
-    {
-      "source": "Hacker News",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "score": 494,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (171 comments) relevant to developer builders."
+      "summary": "Open-source context layer for AI agents and organizations. Create connections and MCPs, and give your agents governed access wherever they run."
     },
     {
       "source": "GitHub",
-      "title": "permitzip/mutinybim — Open-source building model engine. One shared kernel, trade add-ons, and a script-first to",
-      "url": "https://github.com/permitzip/mutinybim",
-      "score": 250,
-      "topic": "AI & LLM APIs",
-      "summary": "Open-source building model engine. One shared kernel, trade add-ons, and a script-first tool server so people and AI agents can edit the same model together."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 166,
+      "title": "OskarGroth/ZeroKit — An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
+      "url": "https://github.com/OskarGroth/ZeroKit",
+      "score": 387,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (122 comments) relevant to developer builders."
+      "summary": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "url": "https://melb.now/",
-      "score": 47,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (27 comments) relevant to developer builders."
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "score": 120,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (77 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "score": 19,
+      "title": "Why is it so hard to buy things that work? (2022)",
+      "url": "https://danluu.com/nothing-works/",
+      "score": 73,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (46 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "score": 8,
       "topic": "AI & LLM APIs",
       "summary": "Trending HN discussion (3 comments) relevant to developer builders."
     }
