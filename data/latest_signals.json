@@ -1,112 +1,128 @@
 {
-  "fetched_at": "2026-12-30T13:56:43.881005+00:00",
+  "fetched_at": "2026-12-30T23:27:20.513673+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 13,
+  "signal_count": 15,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
+      "title": "NousResearch/hermes-agent — The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "score": 278187,
+      "topic": "Automation & Workflows",
+      "summary": "The agent that grows with you"
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 225083,
+      "score": 225813,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual buildin",
-      "url": "https://github.com/n8n-io/n8n",
-      "score": 216039,
-      "topic": "AI & LLM APIs",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
-    },
-    {
-      "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 117877,
+      "score": 118417,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "ClickHouse/ClickHouse — ClickHouse® is a real-time analytics database management system",
-      "url": "https://github.com/ClickHouse/ClickHouse",
-      "score": 51826,
-      "topic": "Serverless Databases",
-      "summary": "ClickHouse® is a real-time analytics database management system"
+      "title": "heygen-com/hyperframes — Open-source AI video editor: edit your footage, create and remake any video with Claude Co",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "score": 117041,
+      "topic": "AI & LLM APIs",
+      "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
     },
     {
       "source": "GitHub",
-      "title": "Skyvern-AI/skyvern — Automate browser based workflows with AI",
-      "url": "https://github.com/Skyvern-AI/skyvern",
-      "score": 23790,
-      "topic": "AI & LLM APIs",
-      "summary": "Automate browser based workflows with AI"
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "score": 803,
+      "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "score": 32021,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (315 comments) relevant to developer builders."
+      "summary": "Autonomous Hacking Agent for Red Team"
     },
     {
       "source": "GitHub",
-      "title": "Override92/AiSList — Filter list for Ai Slop channels on YouTube",
-      "url": "https://github.com/Override92/AiSList",
-      "score": 548,
+      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
+      "url": "https://github.com/openbot-hub/openbot",
+      "score": 20630,
       "topic": "AI & LLM APIs",
-      "summary": "Filter list for Ai Slop channels on YouTube"
+      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
     },
     {
       "source": "Hacker News",
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "score": 542,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (351 comments) relevant to developer builders."
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 815,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (406 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "decocms/studio — Open-source context layer for AI agents and organizations. Create connections and MCPs, an",
-      "url": "https://github.com/decocms/studio",
-      "score": 424,
+      "title": "avibe-bot/avibe — Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with des",
+      "url": "https://github.com/avibe-bot/avibe",
+      "score": 666,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source context layer for AI agents and organizations. Create connections and MCPs, and give your agents governed access wherever they run."
+      "summary": "Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with desktop apps for Mac and Windows, an iPhone app, and a command line for Linux. Vibey, its built-in AI partner, wo"
+    },
+    {
+      "source": "Hacker News",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 626,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (132 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "OskarGroth/ZeroKit — An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-      "url": "https://github.com/OskarGroth/ZeroKit",
-      "score": 387,
-      "topic": "Automation & Workflows",
-      "summary": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "score": 120,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (77 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Why is it so hard to buy things that work? (2022)",
-      "url": "https://danluu.com/nothing-works/",
-      "score": 73,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (46 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-      "score": 8,
+      "title": "Goldentrii/AgentRecall-X — Correction-first persistent memory for AI agents. MCP server + SDK + CLI. Compounds across",
+      "url": "https://github.com/Goldentrii/AgentRecall-X",
+      "score": 380,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (3 comments) relevant to developer builders."
+      "summary": "Correction-first persistent memory for AI agents. MCP server + SDK + CLI. Compounds across sessions."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "score": 339,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (112 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "score": 88,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (14 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "score": 81,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (14 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "score": 47,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (24 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "AI is taking away my vacation",
+      "url": "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation",
+      "score": 7,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (0 comments) relevant to developer builders."
     }
   ]
 }
