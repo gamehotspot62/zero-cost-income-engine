@@ -1,128 +1,128 @@
 {
-  "fetched_at": "2026-12-31T14:11:44.123780+00:00",
+  "fetched_at": "2026-12-31T23:20:37.258364+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 17,
+  "signal_count": 16,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "NousResearch/hermes-agent — The agent that grows with you",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 278499,
-      "topic": "Automation & Workflows",
-      "summary": "The agent that grows with you"
-    },
-    {
-      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 227734,
+      "score": 228240,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "source": "GitHub",
-      "title": "Significant-Gravitas/AutoGPT — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use t",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "score": 188849,
-      "topic": "AI & LLM APIs",
-      "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access."
-    },
-    {
-      "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 119085,
+      "score": 119519,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
-      "title": "tangency-labs/solidcraft — SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web,",
-      "url": "https://github.com/tangency-labs/solidcraft",
-      "score": 23805,
-      "topic": "Automation & Workflows",
-      "summary": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP."
+      "title": "mahseema/awesome-ai-tools — A curated list of Artificial Intelligence Top Tools",
+      "url": "https://github.com/mahseema/awesome-ai-tools",
+      "score": 6782,
+      "topic": "AI & LLM APIs",
+      "summary": "A curated list of Artificial Intelligence Top Tools"
     },
     {
       "source": "GitHub",
-      "title": "agentes-chat/agentes-chat — Open-source, self-hosted Slack alternative where your team and AI agents work together in ",
-      "url": "https://github.com/agentes-chat/agentes-chat",
-      "score": 2530,
+      "title": "chrisryugj/kordoc — 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채",
+      "url": "https://github.com/chrisryugj/kordoc",
+      "score": 3441,
       "topic": "AI & LLM APIs",
-      "summary": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and "
+      "summary": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, "
+    },
+    {
+      "source": "GitHub",
+      "title": "RustXNG/RustXNG — Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON AP",
+      "url": "https://github.com/RustXNG/RustXNG",
+      "score": 1790,
+      "topic": "AI & LLM APIs",
+      "summary": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text."
     },
     {
       "source": "Hacker News",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 1223,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "score": 1240,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (560 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (440 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "Sagargupta16/awesome-mcp-servers — A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-      "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-      "score": 1210,
-      "topic": "AI & LLM APIs",
-      "summary": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources"
+      "title": "RavelloH/InsightFlare — A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudfla",
+      "url": "https://github.com/RavelloH/InsightFlare",
+      "score": 804,
+      "topic": "Cloud Hosting & Edge",
+      "summary": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare."
     },
     {
       "source": "Hacker News",
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 720,
+      "score": 551,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (274 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 638,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (180 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (520 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "CoWork-OS/CoWork-OS — Free, open-source Claude Cowork alternative: a desktop AI agent for macOS and Windows that",
-      "url": "https://github.com/CoWork-OS/CoWork-OS",
-      "score": 596,
+      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
+      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+      "score": 481,
       "topic": "AI & LLM APIs",
-      "summary": "Free, open-source Claude Cowork alternative: a desktop AI agent for macOS and Windows that runs on your machine with any model, local or cloud."
+      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
     },
     {
       "source": "Hacker News",
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "score": 301,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "score": 420,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (317 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (90 comments) relevant to developer builders."
     },
     {
-      "source": "Hacker News",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "score": 151,
+      "source": "GitHub",
+      "title": "InftyAI/Awesome-LLMOps — 🎉 An awesome & curated list of best LLMOps tools.",
+      "url": "https://github.com/InftyAI/Awesome-LLMOps",
+      "score": 278,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (52 comments) relevant to developer builders."
+      "summary": "🎉 An awesome & curated list of best LLMOps tools."
     },
     {
       "source": "Hacker News",
       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
       "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "score": 127,
+      "score": 258,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (40 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (79 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "4chan has now banned real pornography site-wide",
-      "url": "https://news.ycombinator.com/item?id=51131916",
-      "score": 93,
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "score": 126,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (91 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "score": 47,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (20 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "score": 25,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (72 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
     }
   ]
 }
