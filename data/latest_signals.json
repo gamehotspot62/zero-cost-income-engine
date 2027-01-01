@@ -1,22 +1,14 @@
 {
-  "fetched_at": "2027-01-01T14:46:19.321563+00:00",
+  "fetched_at": "2027-01-01T23:26:15.216988+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 13,
+  "signal_count": 15,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
-      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "url": "https://github.com/openclaw/openclaw",
-      "score": 397236,
-      "topic": "AI & LLM APIs",
-      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
-    },
-    {
-      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 229313,
+      "score": 229833,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
@@ -24,7 +16,7 @@
       "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 120048,
+      "score": 120483,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
@@ -32,81 +24,105 @@
       "source": "GitHub",
       "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "score": 33669,
+      "score": 34164,
       "topic": "Automation & Workflows",
       "summary": "Autonomous Hacking Agent for Red Team"
     },
     {
       "source": "GitHub",
-      "title": "mahseema/awesome-ai-tools — A curated list of Artificial Intelligence Top Tools",
-      "url": "https://github.com/mahseema/awesome-ai-tools",
-      "score": 6786,
+      "title": "openbot-hub/openbot — OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and G",
+      "url": "https://github.com/openbot-hub/openbot",
+      "score": 20965,
       "topic": "AI & LLM APIs",
-      "summary": "A curated list of Artificial Intelligence Top Tools"
+      "summary": "OpenBot — Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace."
     },
     {
       "source": "GitHub",
-      "title": "hashgraph-online/awesome-ai-plugins — A curated list of the best awesome AI plugins for AI assistants including Claude Code, Ope",
-      "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
-      "score": 1394,
+      "title": "archestra-ai/archestra — Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator",
+      "url": "https://github.com/archestra-ai/archestra",
+      "score": 4515,
       "topic": "AI & LLM APIs",
-      "summary": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/p"
+      "summary": "Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator"
     },
     {
       "source": "GitHub",
-      "title": "ChrisChen667788/wind-comic — Self-hosted AI video studio for short dramas and motion comics. Block scenes in 3D, reuse ",
-      "url": "https://github.com/ChrisChen667788/wind-comic",
-      "score": 788,
+      "title": "ashhart/TensorFold — LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "url": "https://github.com/ashhart/TensorFold",
+      "score": 2933,
       "topic": "AI & LLM APIs",
-      "summary": "Self-hosted AI video studio for short dramas and motion comics. Block scenes in 3D, reuse characters and props, retake a shot and export a subtitled cut. Try the demo without API keys. 开源 AI 短剧与漫剧工作台。"
-    },
-    {
-      "source": "Hacker News",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "url": "https://thelastshelf.org/",
-      "score": 785,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (169 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "score": 724,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (165 comments) relevant to developer builders."
+      "summary": "LLM Inference Engine for Metal, CUDA and Vulkan."
     },
     {
       "source": "GitHub",
-      "title": "avibe-bot/avibe — Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with des",
-      "url": "https://github.com/avibe-bot/avibe",
-      "score": 667,
+      "title": "Jwuthri/Tracely-ai — Trace-native CI/CD for AI agents — production failures become regression tests that block ",
+      "url": "https://github.com/Jwuthri/Tracely-ai",
+      "score": 1118,
       "topic": "AI & LLM APIs",
-      "summary": "Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with desktop apps for Mac and Windows, an iPhone app, and a command line for Linux. Vibey, its built-in AI partner, wo"
+      "summary": "Trace-native CI/CD for AI agents — production failures become regression tests that block the PR. Auto-detect, cluster, freeze into hermetic cases, replay in CI for $0."
     },
     {
       "source": "Hacker News",
       "title": "localhost has automatic subdomains",
       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "score": 186,
+      "score": 830,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (45 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (191 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "score": 159,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "score": 601,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (200 comments) relevant to developer builders."
+    },
+    {
+      "source": "GitHub",
+      "title": "G-man3207/Hemoglobin — A web browser built from scratch in Blood, native to both humans and AI agents. No Chromiu",
+      "url": "https://github.com/G-man3207/Hemoglobin",
+      "score": 259,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (95 comments) relevant to developer builders."
+      "summary": "A web browser built from scratch in Blood, native to both humans and AI agents. No Chromium, WebKit or Gecko. Linux first."
     },
     {
       "source": "Hacker News",
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "score": 118,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "score": 254,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (52 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (164 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "score": 233,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (81 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "score": 117,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (87 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "score": 82,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (19 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 71,
+      "topic": "AI & LLM APIs",
+      "summary": "Trending HN discussion (99 comments) relevant to developer builders."
     }
   ]
 }
