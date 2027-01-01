@@ -1,14 +1,22 @@
 {
-  "fetched_at": "2026-12-31T23:20:37.258364+00:00",
+  "fetched_at": "2027-01-01T14:46:19.321563+00:00",
   "ingestion_mode": "live-web",
-  "signal_count": 16,
+  "signal_count": 13,
   "errors": [],
   "signals": [
     {
       "source": "GitHub",
+      "title": "openclaw/openclaw — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "url": "https://github.com/openclaw/openclaw",
+      "score": 397236,
+      "topic": "AI & LLM APIs",
+      "summary": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 "
+    },
+    {
+      "source": "GitHub",
       "title": "stablyai/orca — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
       "url": "https://github.com/stablyai/orca",
-      "score": 228240,
+      "score": 229313,
       "topic": "AI & LLM APIs",
       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
@@ -16,113 +24,89 @@
       "source": "GitHub",
       "title": "pingdotgg/t3code — The best way to control Claude Code, Codex and more from any computer or phone",
       "url": "https://github.com/pingdotgg/t3code",
-      "score": 119519,
+      "score": 120048,
       "topic": "Automation & Workflows",
       "summary": "The best way to control Claude Code, Codex and more from any computer or phone"
     },
     {
       "source": "GitHub",
+      "title": "BitterSecurity/Decepticon — Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "score": 33669,
+      "topic": "Automation & Workflows",
+      "summary": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "source": "GitHub",
       "title": "mahseema/awesome-ai-tools — A curated list of Artificial Intelligence Top Tools",
       "url": "https://github.com/mahseema/awesome-ai-tools",
-      "score": 6782,
+      "score": 6786,
       "topic": "AI & LLM APIs",
       "summary": "A curated list of Artificial Intelligence Top Tools"
     },
     {
       "source": "GitHub",
-      "title": "chrisryugj/kordoc — 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채",
-      "url": "https://github.com/chrisryugj/kordoc",
-      "score": 3441,
+      "title": "hashgraph-online/awesome-ai-plugins — A curated list of the best awesome AI plugins for AI assistants including Claude Code, Ope",
+      "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
+      "score": 1394,
       "topic": "AI & LLM APIs",
-      "summary": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, "
+      "summary": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/p"
     },
     {
       "source": "GitHub",
-      "title": "RustXNG/RustXNG — Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON AP",
-      "url": "https://github.com/RustXNG/RustXNG",
-      "score": 1790,
+      "title": "ChrisChen667788/wind-comic — Self-hosted AI video studio for short dramas and motion comics. Block scenes in 3D, reuse ",
+      "url": "https://github.com/ChrisChen667788/wind-comic",
+      "score": 788,
       "topic": "AI & LLM APIs",
-      "summary": "Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text."
+      "summary": "Self-hosted AI video studio for short dramas and motion comics. Block scenes in 3D, reuse characters and props, retake a shot and export a subtitled cut. Try the demo without API keys. 开源 AI 短剧与漫剧工作台。"
     },
     {
       "source": "Hacker News",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 1240,
-      "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (440 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "RavelloH/InsightFlare — A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudfla",
-      "url": "https://github.com/RavelloH/InsightFlare",
-      "score": 804,
-      "topic": "Cloud Hosting & Edge",
-      "summary": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 551,
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "score": 785,
       "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (520 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (169 comments) relevant to developer builders."
+    },
+    {
+      "source": "Hacker News",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "score": 724,
+      "topic": "Automation & Workflows",
+      "summary": "Trending HN discussion (165 comments) relevant to developer builders."
     },
     {
       "source": "GitHub",
-      "title": "zapplyjobs/awesome-ml-internships-2027 — Live AI and machine learning internships for students, refreshed through the Zapply job pi",
-      "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
-      "score": 481,
+      "title": "avibe-bot/avibe — Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with des",
+      "url": "https://github.com/avibe-bot/avibe",
+      "score": 667,
       "topic": "AI & LLM APIs",
-      "summary": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline."
+      "summary": "Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with desktop apps for Mac and Windows, an iPhone app, and a command line for Linux. Vibey, its built-in AI partner, wo"
     },
     {
       "source": "Hacker News",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "score": 420,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "score": 186,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (90 comments) relevant to developer builders."
-    },
-    {
-      "source": "GitHub",
-      "title": "InftyAI/Awesome-LLMOps — 🎉 An awesome & curated list of best LLMOps tools.",
-      "url": "https://github.com/InftyAI/Awesome-LLMOps",
-      "score": 278,
-      "topic": "AI & LLM APIs",
-      "summary": "🎉 An awesome & curated list of best LLMOps tools."
+      "summary": "Trending HN discussion (45 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "score": 258,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (79 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "score": 126,
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "score": 159,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (91 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (95 comments) relevant to developer builders."
     },
     {
       "source": "Hacker News",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "score": 47,
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "score": 118,
       "topic": "AI & LLM APIs",
-      "summary": "Trending HN discussion (20 comments) relevant to developer builders."
-    },
-    {
-      "source": "Hacker News",
-      "title": "Ask HN: Good Alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "score": 25,
-      "topic": "Automation & Workflows",
-      "summary": "Trending HN discussion (10 comments) relevant to developer builders."
+      "summary": "Trending HN discussion (52 comments) relevant to developer builders."
     }
   ]
 }
